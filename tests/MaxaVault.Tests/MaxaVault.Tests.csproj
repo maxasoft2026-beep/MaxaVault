@@ -1,0 +1,34 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.4" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Фалшив 30-секунден клип (генерирани картинки) за тестовете на филм-контейнера. -->
+    <None Include="TestData\**" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Вграденият ffmpeg – от папката на програмата (тестовете на MaxaVault.Media). -->
+    <None Include="..\..\src\MaxaVault.App\ffmpeg\ffmpeg.exe;..\..\src\MaxaVault.App\ffmpeg\ffprobe.exe"
+          Link="ffmpeg\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" Condition="Exists('..\..\src\MaxaVault.App\ffmpeg\ffmpeg.exe')" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\MaxaVault.Core\MaxaVault.Core.csproj" />
+    <ProjectReference Include="..\..\src\MaxaVault.Cleanup\MaxaVault.Cleanup.csproj" />
+    <ProjectReference Include="..\..\src\MaxaVault.Office\MaxaVault.Office.csproj" />
+    <ProjectReference Include="..\..\src\MaxaVault.Media\MaxaVault.Media.csproj" />
+  </ItemGroup>
+
+</Project>

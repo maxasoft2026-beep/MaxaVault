@@ -1,0 +1,236 @@
+<Window x:Class="MaxaVault.App.Views.WizardWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:l="clr-namespace:MaxaVault.App.Localization"
+        xmlns:c="clr-namespace:MaxaVault.App.Controls"
+        Title="{l:T Wiz_Title}" Width="560" Height="520" ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner" ShowInTaskbar="False">
+    <Window.Resources>
+        <Style x:Key="Head" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="17"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Margin" Value="0,0,0,12"/>
+        </Style>
+        <Style x:Key="Note" TargetType="TextBlock">
+            <Setter Property="Opacity" Value="0.7"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="Margin" Value="0,4,0,8"/>
+        </Style>
+        <Style x:Key="Row" TargetType="StackPanel">
+            <Setter Property="Orientation" Value="Horizontal"/>
+            <Setter Property="Margin" Value="0,0,0,8"/>
+        </Style>
+    </Window.Resources>
+
+    <DockPanel Margin="16">
+        <!-- Долу: стъпка N от 6 + бутони -->
+        <DockPanel DockPanel.Dock="Bottom" Margin="0,12,0,0">
+            <TextBlock x:Name="StepText" VerticalAlignment="Center" Opacity="0.6"/>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <Button x:Name="BackButton" Content="{l:T Wiz_Back}" Padding="16,6" Margin="0,0,8,0" Click="Back_Click"/>
+                <Button x:Name="NextButton" Content="{l:T Wiz_Next}" Padding="16,6" Margin="0,0,8,0" IsDefault="True" Click="Next_Click"/>
+                <Button x:Name="CancelButton" Content="{l:T Btn_Cancel}" Padding="16,6" IsCancel="True"/>
+            </StackPanel>
+        </DockPanel>
+        <TextBlock x:Name="ErrorText" DockPanel.Dock="Bottom" Foreground="{StaticResource PanicBrush}"
+                   TextWrapping="Wrap" Visibility="Collapsed"/>
+
+        <Grid>
+            <!-- 1. Вид -->
+            <StackPanel x:Name="Page1">
+                <TextBlock Text="{l:T Wiz_P1}" Style="{StaticResource Head}"/>
+                <StackPanel Style="{StaticResource Row}">
+                    <RadioButton x:Name="KindNormal" GroupName="Kind" Content="{l:T Kind_Normal_File}" IsChecked="True"/>
+                    <c:HelpMark Key="Help_KindNormal"/>
+                </StackPanel>
+                <StackPanel Style="{StaticResource Row}">
+                    <RadioButton x:Name="KindGame" GroupName="Kind" Content="{l:T Kind_Game}"/>
+                    <c:HelpMark Key="Help_KindGame"/>
+                </StackPanel>
+                <StackPanel Style="{StaticResource Row}">
+                    <RadioButton x:Name="KindVhd" GroupName="Kind" Content="{l:T Kind_Vhd}"/>
+                    <c:HelpMark Key="Help_KindVhd"/>
+                </StackPanel>
+                <StackPanel Style="{StaticResource Row}">
+                    <RadioButton x:Name="KindArchive" GroupName="Kind" Content="{l:T Kind_Archive}"/>
+                    <c:HelpMark Key="Help_KindArchive"/>
+                </StackPanel>
+                <StackPanel Style="{StaticResource Row}">
+                    <RadioButton x:Name="KindMovie" GroupName="Kind" Content="{l:T Kind_Movie}"/>
+                    <c:HelpMark Key="Help_KindMovie"/>
+                </StackPanel>
+                <!-- Б6: цяла флашка – отделен прозорец (FlashWindow) -->
+                <StackPanel Style="{StaticResource Row}">
+                    <RadioButton x:Name="KindFlash" GroupName="Kind" Content="{l:T Kind_Flash}"/>
+                    <c:HelpMark Key="Help_KindFlash"/>
+                </StackPanel>
+                <Separator Margin="0,8"/>
+                <StackPanel Style="{StaticResource Row}">
+                    <CheckBox x:Name="HiddenBox" Content="{l:T Wiz_WithHidden}" FontWeight="SemiBold"/>
+                    <c:HelpMark Key="Help_Hidden"/>
+                </StackPanel>
+                <TextBlock Text="{l:T Wiz_HiddenNote}" Style="{StaticResource Note}"/>
+            </StackPanel>
+
+            <!-- 2. Място и име -->
+            <StackPanel x:Name="Page2" Visibility="Collapsed">
+                <TextBlock Text="{l:T Wiz_P2}" Style="{StaticResource Head}"/>
+                <!-- Филм-контейнер: първо филмът (източник) -->
+                <StackPanel x:Name="MovieSourcePanel" Visibility="Collapsed" Margin="0,0,0,10">
+                    <TextBlock Text="{l:T Film_Source}" Margin="0,0,0,4"/>
+                    <DockPanel>
+                        <c:HelpMark DockPanel.Dock="Right" Key="Help_FilmSource"/>
+                        <Button x:Name="BrowseMovieButton" DockPanel.Dock="Right" Content="{l:T Btn_Browse}" Padding="10,4" Margin="6,0,0,0" Click="BrowseMovie_Click"/>
+                        <TextBox x:Name="MovieBox" VerticalContentAlignment="Center" IsReadOnly="True"/>
+                    </DockPanel>
+                    <TextBlock x:Name="MovieInfoText" Style="{StaticResource Note}"/>
+                </StackPanel>
+                <TextBlock Text="{l:T Wiz_File}" Margin="0,0,0,4"/>
+                <DockPanel Margin="0,0,0,8">
+                    <c:HelpMark DockPanel.Dock="Right" Key="Help_WizFile"/>
+                    <Button DockPanel.Dock="Right" Content="{l:T Btn_Browse}" Padding="10,4" Margin="6,0,0,0" Click="BrowseSave_Click"/>
+                    <TextBox x:Name="FileBox" VerticalContentAlignment="Center" TextChanged="FileBox_TextChanged"/>
+                </DockPanel>
+                <TextBlock Text="{l:T Wiz_NameIdeas}" Margin="0,4,0,4"/>
+                <WrapPanel x:Name="NameIdeas"/>
+                <TextBlock x:Name="FreeSpaceText" Style="{StaticResource Note}"/>
+            </StackPanel>
+
+            <!-- 3. Размер -->
+            <StackPanel x:Name="Page3" Visibility="Collapsed">
+                <TextBlock Text="{l:T Wiz_P3}" Style="{StaticResource Head}"/>
+                <!-- Филм-контейнер: размер на контейнера и общ размер на файла -->
+                <StackPanel x:Name="FilmSizePanel" Visibility="Collapsed">
+                    <!-- Избор: филмът без прекомпресиране (пренася се, качеството остава) или прекомпресиран -->
+                    <StackPanel x:Name="FilmModePanel" Margin="0,0,0,8">
+                        <StackPanel Style="{StaticResource Row}" Margin="0,0,0,4">
+                            <RadioButton x:Name="FilmKeepBox" GroupName="FilmMode" Content="{l:T Film_ModeKeep}" IsChecked="True" Checked="FilmMode_Changed"/>
+                            <c:HelpMark Key="Help_FilmModeKeep"/>
+                        </StackPanel>
+                        <StackPanel Style="{StaticResource Row}">
+                            <RadioButton x:Name="FilmTranscodeBox" GroupName="FilmMode" Content="{l:T Film_ModeTranscode}" Checked="FilmMode_Changed"/>
+                            <c:HelpMark Key="Help_FilmModeTranscode"/>
+                        </StackPanel>
+                    </StackPanel>
+                    <StackPanel Style="{StaticResource Row}">
+                        <TextBlock Text="{l:T Film_ContainerSize}" Width="200" VerticalAlignment="Center"/>
+                        <TextBox x:Name="FilmContainerBox" Width="90" Text="1" TextChanged="FilmSize_Changed"/>
+                        <ComboBox x:Name="FilmContainerUnit" Width="70" Margin="6,0,0,0" SelectedIndex="1" SelectionChanged="FilmSize_Changed">
+                            <ComboBoxItem Content="MB"/>
+                            <ComboBoxItem Content="GB"/>
+                        </ComboBox>
+                        <c:HelpMark Key="Help_FilmContainerSize"/>
+                    </StackPanel>
+                    <StackPanel Style="{StaticResource Row}">
+                        <TextBlock Text="{l:T Film_TotalSize}" Width="200" VerticalAlignment="Center"/>
+                        <TextBox x:Name="FilmTotalBox" Width="90" TextChanged="FilmSize_Changed"/>
+                        <ComboBox x:Name="FilmTotalUnit" Width="70" Margin="6,0,0,0" SelectedIndex="1" SelectionChanged="FilmSize_Changed">
+                            <ComboBoxItem Content="MB"/>
+                            <ComboBoxItem Content="GB"/>
+                        </ComboBox>
+                        <c:HelpMark Key="Help_FilmTotalSize"/>
+                    </StackPanel>
+                    <TextBlock x:Name="FilmPlanText" TextWrapping="Wrap" Margin="0,4,0,4"/>
+                    <TextBlock x:Name="FilmWarnText" TextWrapping="Wrap" Foreground="{StaticResource PanicBrush}"/>
+                </StackPanel>
+                <StackPanel x:Name="SizeRow" Style="{StaticResource Row}">
+                    <TextBlock Text="{l:T Wiz_Size}" Width="200" VerticalAlignment="Center"/>
+                    <TextBox x:Name="SizeBox" Width="90" Text="1"/>
+                    <ComboBox x:Name="SizeUnit" Width="70" Margin="6,0,0,0" SelectedIndex="1">
+                        <ComboBoxItem Content="MB"/>
+                        <ComboBoxItem Content="GB"/>
+                    </ComboBox>
+                    <c:HelpMark Key="Help_Size"/>
+                </StackPanel>
+                <StackPanel x:Name="HiddenSizeRow" Style="{StaticResource Row}">
+                    <TextBlock Text="{l:T Wiz_HiddenSize}" Width="200" VerticalAlignment="Center"/>
+                    <TextBox x:Name="HiddenSizeBox" Width="90" Text="500"/>
+                    <ComboBox x:Name="HiddenSizeUnit" Width="70" Margin="6,0,0,0" SelectedIndex="0">
+                        <ComboBoxItem Content="MB"/>
+                        <ComboBoxItem Content="GB"/>
+                    </ComboBox>
+                    <c:HelpMark Key="Help_HiddenSize"/>
+                </StackPanel>
+                <TextBlock x:Name="NaturalNote" Text="{l:T Wiz_NaturalNote}" Style="{StaticResource Note}"/>
+            </StackPanel>
+
+            <!-- 4. Парола -->
+            <StackPanel x:Name="Page4" Visibility="Collapsed">
+                <TextBlock x:Name="P4Head" Text="{l:T Wiz_P4}" Style="{StaticResource Head}"/>
+                <TextBlock Text="{l:T Open_Password}" Margin="0,0,0,4"/>
+                <DockPanel Margin="0,0,0,8">
+                    <c:HelpMark DockPanel.Dock="Right" Key="Help_NewPassword"/>
+                    <PasswordBox x:Name="Pw1" PasswordChanged="Pw_Changed"/>
+                </DockPanel>
+                <TextBlock Text="{l:T Wiz_Confirm}" Margin="0,0,0,4"/>
+                <PasswordBox x:Name="Pw1b" Margin="0,0,0,8"/>
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,12">
+                    <ProgressBar x:Name="Strength1" Width="160" Height="8" Maximum="4"/>
+                    <TextBlock x:Name="Strength1Text" Margin="10,0,0,0" VerticalAlignment="Center"/>
+                </StackPanel>
+                <TextBlock x:Name="Stats1" Style="{StaticResource Note}" Margin="0,-6,0,2"/>
+                <TextBlock x:Name="Tips1" TextWrapping="Wrap" Margin="0,0,0,10"/>
+                <DockPanel Margin="0,0,0,4">
+                    <c:HelpMark DockPanel.Dock="Right" Key="Help_Keyfiles"/>
+                    <Button DockPanel.Dock="Right" Content="{l:T Btn_AddKeyfile}" Padding="10,2" Click="AddKeyfile_Click"/>
+                    <TextBlock Text="{l:T Open_Keyfiles}" VerticalAlignment="Center"/>
+                </DockPanel>
+                <ListBox x:Name="KeyfileList" Height="50" MouseDoubleClick="Keyfile_DoubleClick"/>
+                <!-- Б4д: ключов файл на флашка за важните контейнери -->
+                <TextBlock x:Name="KeyfileTip" Text="{l:T Wiz_KeyfileTip}" Style="{StaticResource Note}"/>
+            </StackPanel>
+
+            <!-- 5. Парола на скрития -->
+            <StackPanel x:Name="Page5" Visibility="Collapsed">
+                <TextBlock Text="{l:T Wiz_P5}" Style="{StaticResource Head}"/>
+                <TextBlock Text="{l:T Open_Password}" Margin="0,0,0,4"/>
+                <DockPanel Margin="0,0,0,8">
+                    <c:HelpMark DockPanel.Dock="Right" Key="Help_HiddenPassword"/>
+                    <PasswordBox x:Name="Pw2" PasswordChanged="Pw_Changed"/>
+                </DockPanel>
+                <TextBlock Text="{l:T Wiz_Confirm}" Margin="0,0,0,4"/>
+                <PasswordBox x:Name="Pw2b" Margin="0,0,0,8"/>
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,12">
+                    <ProgressBar x:Name="Strength2" Width="160" Height="8" Maximum="4"/>
+                    <TextBlock x:Name="Strength2Text" Margin="10,0,0,0" VerticalAlignment="Center"/>
+                </StackPanel>
+                <TextBlock x:Name="Stats2" Style="{StaticResource Note}" Margin="0,-6,0,2"/>
+                <TextBlock x:Name="Tips2" TextWrapping="Wrap" Margin="0,0,0,10"/>
+                <TextBlock Text="{l:T Wiz_HiddenPwNote}" Style="{StaticResource Note}"/>
+            </StackPanel>
+
+            <!-- 6. Ключ за възстановяване -->
+            <StackPanel x:Name="Page6" Visibility="Collapsed">
+                <TextBlock Text="{l:T Wiz_P6}" Style="{StaticResource Head}"/>
+                <DockPanel Margin="0,0,0,8">
+                    <c:HelpMark DockPanel.Dock="Right" Key="Help_Recovery" VerticalAlignment="Top"/>
+                    <CheckBox x:Name="RecoveryBox" IsChecked="True" Checked="Recovery_Changed" Unchecked="Recovery_Changed">
+                        <TextBlock Text="{l:T Wiz_MakeRecovery}" TextWrapping="Wrap"/>
+                    </CheckBox>
+                </DockPanel>
+                <StackPanel x:Name="RecoveryPanel">
+                    <TextBlock x:Name="RecoveryLabel1" Text="{l:T Wiz_RecoveryMain}" Margin="0,4,0,2"/>
+                    <TextBox x:Name="RecoveryKey1" IsReadOnly="True" FontFamily="Consolas" FontSize="18"
+                             IsTabStop="False" ContextMenu="{x:Null}"/>
+                    <TextBlock x:Name="RecoveryLabel2" Text="{l:T Wiz_RecoveryHidden}" Margin="0,8,0,2"/>
+                    <TextBox x:Name="RecoveryKey2" IsReadOnly="True" FontFamily="Consolas" FontSize="18"
+                             IsTabStop="False" ContextMenu="{x:Null}"/>
+                    <CheckBox x:Name="WrittenBox" Content="{l:T Wiz_Written}" Margin="0,10,0,0"/>
+                </StackPanel>
+                <DockPanel x:Name="DecoyRow" Margin="0,14,0,0">
+                    <c:HelpMark DockPanel.Dock="Right" Key="Help_Decoy" VerticalAlignment="Top"/>
+                    <CheckBox x:Name="DecoyBox" IsChecked="True">
+                        <TextBlock Text="{l:T Wiz_OpenDecoy}" TextWrapping="Wrap"/>
+                    </CheckBox>
+                </DockPanel>
+            </StackPanel>
+
+            <!-- Създаване -->
+            <StackPanel x:Name="PageWork" Visibility="Collapsed" VerticalAlignment="Center">
+                <TextBlock x:Name="WorkText" Text="{l:T Wiz_Working}" Style="{StaticResource Head}" TextWrapping="Wrap"/>
+                <ProgressBar x:Name="WorkBar" Height="10" Maximum="1"/>
+                <TextBlock Text="{l:T Wiz_DontClose}" Style="{StaticResource Note}"/>
+            </StackPanel>
+        </Grid>
+    </DockPanel>
+</Window>

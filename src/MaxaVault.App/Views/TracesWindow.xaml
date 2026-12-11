@@ -1,0 +1,26 @@
+<Window x:Class="MaxaVault.App.Views.TracesWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:l="clr-namespace:MaxaVault.App.Localization"
+        Title="{l:T Traces_Title}" Width="760" Height="460" MinWidth="500" MinHeight="300"
+        WindowStartupLocation="CenterOwner" ShowInTaskbar="False">
+    <DockPanel Margin="12">
+        <TextBlock DockPanel.Dock="Top" x:Name="InfoText" TextWrapping="Wrap" Margin="0,0,0,8"/>
+        <DockPanel DockPanel.Dock="Bottom" Margin="0,10,0,0">
+            <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+                <Button x:Name="CleanButton" Content="{l:T Traces_Clean}" Padding="16,6" Margin="0,0,8,0" Click="Clean_Click"/>
+                <Button Content="{l:T Btn_Close}" Padding="16,6" IsCancel="True"/>
+            </StackPanel>
+            <TextBlock x:Name="StatusText" VerticalAlignment="Center" TextWrapping="Wrap" Opacity="0.75"/>
+        </DockPanel>
+        <ListView x:Name="List">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="{l:T Traces_ColKind}" Width="200" DisplayMemberBinding="{Binding Category}"/>
+                    <GridViewColumn Header="{l:T Traces_ColWhat}" Width="260" DisplayMemberBinding="{Binding Detail}"/>
+                    <GridViewColumn Header="{l:T Traces_ColWhere}" Width="260" DisplayMemberBinding="{Binding Location}"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+    </DockPanel>
+</Window>

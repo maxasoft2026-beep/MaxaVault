@@ -1,0 +1,13 @@
+bin/
+obj/
+publish/
+publish_*/
+release/
+test-sandbox/
+.vs/
+*.user
+*.suo
+src/MaxaVault.App/ffmpeg/*.exe
+.env*
+*.pfx
+*.p12

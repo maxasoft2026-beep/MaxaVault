@@ -1,0 +1,49 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\MaxaVault.Core\MaxaVault.Core.csproj" />
+    <ProjectReference Include="..\MaxaVault.Cleanup\MaxaVault.Cleanup.csproj" />
+    <ProjectReference Include="..\MaxaVault.Office\MaxaVault.Office.csproj" />
+    <ProjectReference Include="..\MaxaVault.OfficeHelper\MaxaVault.OfficeHelper.csproj" />
+    <ProjectReference Include="..\MaxaVault.Media\MaxaVault.Media.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>MaxaVault</AssemblyName>
+    <RootNamespace>MaxaVault.App</RootNamespace>
+    <!-- Администраторски права: нужни за монтиране и за почистване на следите. -->
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- Само български и английски във v1. -->
+    <SatelliteResourceLanguages>bg</SatelliteResourceLanguages>
+    <!-- Светла/тъмна тема по Windows (Fluent ThemeMode в WPF – още с пометка „експериментално“). -->
+    <NoWarn>$(NoWarn);WPF0001</NoWarn>
+    <!-- Само за иконата в лентата (NotifyIcon). -->
+    <UseWindowsForms>true</UseWindowsForms>
+    <!-- Иконата и логото са като на MaxaBlock (решение на Оги, 28.11.2026); правят се с tools\make-icon.ps1. -->
+    <ApplicationIcon>Assets\maxavault.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\maxavault.ico" />
+    <Resource Include="Assets\logo.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Драйверът на VeraCrypt 1.26.31 (подписан от Microsoft) – за преносимия режим и инсталатора. -->
+    <None Include="driver\veracrypt.sys" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="licenses\**" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <!-- ffmpeg (BtbN, win64, LGPL): само за разработката и тестовете (bin\Debug). От v1.3.0 НЕ влиза в
+         готовите файлове – програмата го тегли при нужда (Ffmpeg.DownloadAsync) или ползва намерения. -->
+    <None Include="ffmpeg\*.exe" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Never" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Да няма объркване между WPF и WinForms (Application, MessageBox ...). -->
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+  </ItemGroup>
+
+</Project>

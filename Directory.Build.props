@@ -1,0 +1,17 @@
+﻿<Project>
+  <!-- Общи настройки за всички проекти на MaxaVault. Номерът на версията се сменя само тук. -->
+  <PropertyGroup>
+    <Version>1.5.3</Version>
+    <Product>MaxaVault</Product>
+    <Company>MaxaSoft</Company>
+    <Authors>MaxaSoft</Authors>
+    <Copyright>© 2026 MaxaSoft. MIT License. Uses the VeraCrypt engine (Apache License 2.0 / TrueCrypt License 3.0).</Copyright>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <!-- Без телеметрия и без пътища от компютъра в готовите файлове. -->
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildThisFileDirectory)=MaxaVault\</PathMap>
+  </PropertyGroup>
+</Project>

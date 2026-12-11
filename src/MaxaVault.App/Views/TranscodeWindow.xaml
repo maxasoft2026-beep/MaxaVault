@@ -1,0 +1,33 @@
+<Window x:Class="MaxaVault.App.Views.TranscodeWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:l="clr-namespace:MaxaVault.App.Localization"
+        xmlns:c="clr-namespace:MaxaVault.App.Controls"
+        Title="{l:T Tr_Title}" Width="520" SizeToContent="Height" ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner" ShowInTaskbar="False">
+    <!-- Б1: предупреждение преди прекомпресиране, оценка на времето с проби от самия филм, избор на натоварването. -->
+    <StackPanel Margin="16">
+        <TextBlock Text="{l:T Tr_Warning}" TextWrapping="Wrap" Margin="0,0,0,12"/>
+        <TextBlock x:Name="MeasureText" Text="{l:T Tr_Measuring}" Opacity="0.7" TextWrapping="Wrap" Margin="0,0,0,6"/>
+        <ProgressBar x:Name="MeasureBar" Height="6" IsIndeterminate="True" Margin="0,0,0,12"/>
+
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+            <RadioButton x:Name="FastBox" GroupName="Load" VerticalAlignment="Center"/>
+            <c:HelpMark Key="Help_LoadFast"/>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+            <RadioButton x:Name="BalancedBox" GroupName="Load" IsChecked="True" VerticalAlignment="Center"/>
+            <c:HelpMark Key="Help_LoadBalanced"/>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+            <RadioButton x:Name="GentleBox" GroupName="Load" VerticalAlignment="Center"/>
+            <c:HelpMark Key="Help_LoadGentle"/>
+        </StackPanel>
+
+        <TextBlock Text="{l:T Tr_Note}" Opacity="0.7" TextWrapping="Wrap" Margin="0,4,0,12"/>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button x:Name="StartButton" Content="{l:T Tr_Start}" Padding="16,6" Margin="0,0,8,0" IsDefault="True" Click="Start_Click"/>
+            <Button Content="{l:T Btn_Cancel}" Padding="16,6" IsCancel="True"/>
+        </StackPanel>
+    </StackPanel>
+</Window>

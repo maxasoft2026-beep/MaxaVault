@@ -1,0 +1,12 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Четене и прекомпресиране на филма за филм-контейнера с ВГРАДЕН ffmpeg (LGPL, папка ffmpeg\ до програмата).
+    Решение на Оги (28.11.2026): кодерът на Windows не чете H.265/HEVC, AV1, 10 бита, DTS и др.
+    Вече не е нужен Windows SDK (Microsoft.Windows.SDK.NET.dll отпада от готовите файлове).
+  -->
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+  </PropertyGroup>
+
+</Project>

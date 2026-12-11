@@ -1,0 +1,98 @@
+﻿<Window x:Class="MaxaVault.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:l="clr-namespace:MaxaVault.App.Localization"
+        xmlns:c="clr-namespace:MaxaVault.App.Controls"
+        Title="MaxaVault"
+        Height="440" Width="560" MinHeight="340" MinWidth="460"
+        WindowStartupLocation="CenterScreen">
+    <DockPanel Margin="12">
+        <!-- Горе: само Настройки и Помощ -->
+        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,10">
+            <Button Content="{l:T Menu_Settings}" Padding="12,4" Margin="0,0,6,0" Click="Settings_Click"/>
+            <Button Content="{l:T Menu_Help}" Padding="12,4" Click="Help_Click"/>
+        </StackPanel>
+
+        <!-- Долу: версия и подпис -->
+        <TextBlock x:Name="StatusText" DockPanel.Dock="Bottom" Margin="0,8,0,0" Opacity="0.65"/>
+
+        <!-- Бутоните -->
+        <DockPanel DockPanel.Dock="Bottom" Margin="0,10,0,0">
+            <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+                <Button x:Name="PanicButton" Padding="18,7" FontWeight="Bold"
+                        Background="{StaticResource PanicBrush}" Foreground="White"
+                        Content="{l:T Btn_Panic}" Click="Panic_Click"/>
+                <c:HelpMark Key="Help_Panic"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <Button x:Name="OpenCloseButton" Padding="16,7" Margin="0,0,8,0" MinWidth="100"
+                        Content="{l:T Btn_Open}" Click="OpenClose_Click"/>
+                <Button x:Name="NewButton" Padding="16,7" Content="{l:T Btn_NewContainer}" Click="New_Click"/>
+            </StackPanel>
+        </DockPanel>
+
+        <!-- Списък с контейнерите -->
+        <Grid>
+            <ListView x:Name="List" SelectionMode="Single" SelectionChanged="List_SelectionChanged"
+                      MouseDoubleClick="List_DoubleClick" HorizontalContentAlignment="Stretch">
+                <ListView.ContextMenu>
+                    <ContextMenu>
+                        <MenuItem Header="{l:T Menu_RemoveFromList}" Click="RemoveFromList_Click"/>
+                    </ContextMenu>
+                </ListView.ContextMenu>
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <Grid Margin="2,4">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="44"/>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+                            <!-- Отворен: зелена буква. Затворен: катинар. -->
+                            <Border Width="34" Height="34" CornerRadius="6" HorizontalAlignment="Left">
+                                <Border.Style>
+                                    <Style TargetType="Border">
+                                        <Setter Property="Background" Value="Transparent"/>
+                                        <Style.Triggers>
+                                            <DataTrigger Binding="{Binding IsMounted}" Value="True">
+                                                <Setter Property="Background" Value="{StaticResource MountedBrush}"/>
+                                            </DataTrigger>
+                                        </Style.Triggers>
+                                    </Style>
+                                </Border.Style>
+                                <Grid>
+                                    <TextBlock Text="{Binding LetterText}" Foreground="White" FontWeight="Bold" FontSize="15"
+                                               HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                    <TextBlock Text="&#xE72E;" FontFamily="Segoe MDL2 Assets" FontSize="20"
+                                               HorizontalAlignment="Center" VerticalAlignment="Center">
+                                        <TextBlock.Style>
+                                            <Style TargetType="TextBlock">
+                                                <Setter Property="Visibility" Value="Collapsed"/>
+                                                <Style.Triggers>
+                                                    <DataTrigger Binding="{Binding IsMounted}" Value="False">
+                                                        <Setter Property="Visibility" Value="Visible"/>
+                                                    </DataTrigger>
+                                                </Style.Triggers>
+                                            </Style>
+                                        </TextBlock.Style>
+                                    </TextBlock>
+                                </Grid>
+                            </Border>
+                            <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                                <TextBlock Text="{Binding FileName}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
+                                <TextBlock Text="{Binding Folder}" Opacity="0.6" FontSize="11" TextTrimming="CharacterEllipsis"/>
+                            </StackPanel>
+                            <StackPanel Grid.Column="2" VerticalAlignment="Center" Margin="10,0,4,0">
+                                <TextBlock Text="{Binding KindText}" HorizontalAlignment="Right"/>
+                                <TextBlock Text="{Binding SizeText}" Opacity="0.6" FontSize="11" HorizontalAlignment="Right"/>
+                            </StackPanel>
+                        </Grid>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+            <TextBlock x:Name="EmptyText" Text="{l:T List_Empty}" TextWrapping="Wrap" TextAlignment="Center"
+                       HorizontalAlignment="Center" VerticalAlignment="Center" Opacity="0.6" Margin="30"
+                       IsHitTestVisible="False"/>
+        </Grid>
+    </DockPanel>
+</Window>

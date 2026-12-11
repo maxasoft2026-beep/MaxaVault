@@ -1,0 +1,14 @@
+<Window x:Class="MaxaVault.App.Views.LanguageWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="MaxaVault" SizeToContent="WidthAndHeight" ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen">
+    <!-- Езикът още не е избран – затова надписите са на английски, а езиците – със собствените си имена. -->
+    <StackPanel Margin="24" MinWidth="300">
+        <TextBlock Text="Choose language" FontSize="16" Margin="0,0,0,16"/>
+        <ListBox x:Name="LangList" MinHeight="200" DisplayMemberPath="Name" MouseDoubleClick="Ok_Click"/>
+        <Button Content="OK" Padding="24,6" Margin="0,12,0,0" HorizontalAlignment="Right" IsDefault="True" Click="Ok_Click"/>
+        <TextBlock Text="The language can be changed later in Settings."
+                   Margin="0,16,0,0" Opacity="0.7" TextWrapping="Wrap"/>
+    </StackPanel>
+</Window>

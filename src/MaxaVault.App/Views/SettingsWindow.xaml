@@ -1,0 +1,134 @@
+<Window x:Class="MaxaVault.App.Views.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:l="clr-namespace:MaxaVault.App.Localization"
+        xmlns:c="clr-namespace:MaxaVault.App.Controls"
+        Title="{l:T Settings_Title}" Width="560" Height="520" ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner" ShowInTaskbar="False">
+    <Window.Resources>
+        <Style x:Key="Row" TargetType="StackPanel">
+            <Setter Property="Orientation" Value="Horizontal"/>
+            <Setter Property="Margin" Value="0,0,0,12"/>
+        </Style>
+    </Window.Resources>
+    <DockPanel Margin="12">
+        <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,12,0,0">
+            <Button Content="{l:T Btn_Save}" Padding="18,6" Margin="0,0,8,0" IsDefault="True" Click="Save_Click"/>
+            <Button Content="{l:T Btn_Cancel}" Padding="18,6" IsCancel="True"/>
+        </StackPanel>
+
+        <TabControl>
+            <!-- 1. Общи -->
+            <TabItem Header="{l:T Tab_General}">
+                <StackPanel Margin="12">
+                    <StackPanel Style="{StaticResource Row}">
+                        <TextBlock Text="{l:T Set_Language}" VerticalAlignment="Center" Width="180"/>
+                        <ComboBox x:Name="LanguageBox" Width="140"/>
+                        <c:HelpMark Key="Help_Language"/>
+                    </StackPanel>
+                    <StackPanel Style="{StaticResource Row}">
+                        <CheckBox x:Name="CloseOnSleepBox" Content="{l:T Set_CloseOnSleep}" VerticalAlignment="Center"/>
+                        <c:HelpMark Key="Help_CloseOnSleep"/>
+                    </StackPanel>
+                    <TextBlock Text="{l:T Set_AlwaysCloseOnShutdown}" Opacity="0.65" TextWrapping="Wrap"/>
+                </StackPanel>
+            </TabItem>
+
+            <!-- 2. Паника -->
+            <TabItem Header="{l:T Tab_Panic}">
+                <StackPanel Margin="12">
+                    <StackPanel Style="{StaticResource Row}">
+                        <CheckBox x:Name="SaveOnPanicBox" Content="{l:T Set_SaveOnPanic}" VerticalAlignment="Center"/>
+                        <c:HelpMark Key="Help_SaveOnPanic"/>
+                    </StackPanel>
+                    <StackPanel Style="{StaticResource Row}">
+                        <CheckBox x:Name="ExitOnPanicBox" Content="{l:T Set_ExitOnPanic}" VerticalAlignment="Center"/>
+                        <c:HelpMark Key="Help_ExitOnPanic"/>
+                    </StackPanel>
+                    <StackPanel Style="{StaticResource Row}">
+                        <TextBlock Text="{l:T Set_PanicHotkey}" VerticalAlignment="Center" Width="180"/>
+                        <TextBox x:Name="PanicHotkeyBox" Width="170" IsReadOnly="True" PreviewKeyDown="Hotkey_PreviewKeyDown"/>
+                        <c:HelpMark Key="Help_Hotkey"/>
+                    </StackPanel>
+                    <StackPanel Style="{StaticResource Row}">
+                        <CheckBox x:Name="EmptyBinBox" Content="{l:T Set_EmptyBin}" VerticalAlignment="Center"/>
+                        <c:HelpMark Key="Help_EmptyBin"/>
+                    </StackPanel>
+                    <StackPanel Style="{StaticResource Row}">
+                        <CheckBox x:Name="SecureWipeBox" Content="{l:T Set_SecureWipe}" VerticalAlignment="Center"/>
+                        <c:HelpMark Key="Help_SecureWipe"/>
+                    </StackPanel>
+                </StackPanel>
+            </TabItem>
+
+            <!-- 3. Замъгляване -->
+            <TabItem Header="{l:T Tab_Blur}">
+                <StackPanel Margin="12">
+                    <StackPanel Style="{StaticResource Row}">
+                        <TextBlock Text="{l:T Set_BlurHotkey}" VerticalAlignment="Center" Width="180"/>
+                        <TextBox x:Name="BlurHotkeyBox" Width="170" IsReadOnly="True" PreviewKeyDown="Hotkey_PreviewKeyDown"/>
+                        <c:HelpMark Key="Help_Blur"/>
+                    </StackPanel>
+                    <TextBlock Text="{l:T Set_BlurInfo}" Opacity="0.65" TextWrapping="Wrap"/>
+                </StackPanel>
+            </TabItem>
+
+            <!-- 4. Автозапис -->
+            <TabItem Header="{l:T Tab_Autosave}">
+                <StackPanel Margin="12">
+                    <StackPanel Style="{StaticResource Row}">
+                        <CheckBox x:Name="AutosaveBox" Content="{l:T Set_Autosave}" VerticalAlignment="Center"/>
+                        <c:HelpMark Key="Help_Autosave"/>
+                    </StackPanel>
+                    <StackPanel Style="{StaticResource Row}">
+                        <TextBlock Text="{l:T Set_AutosaveInterval}" VerticalAlignment="Center" Width="180"/>
+                        <ComboBox x:Name="IntervalBox" Width="90">
+                            <ComboBoxItem Content="1"/>
+                            <ComboBoxItem Content="2"/>
+                            <ComboBoxItem Content="5"/>
+                            <ComboBoxItem Content="10"/>
+                        </ComboBox>
+                        <TextBlock Text="{l:T Set_Minutes}" VerticalAlignment="Center" Margin="6,0,0,0"/>
+                    </StackPanel>
+                    <StackPanel Style="{StaticResource Row}">
+                        <CheckBox x:Name="AutoRecoverBox" Content="{l:T Set_DisableAutoRecover}" VerticalAlignment="Center"/>
+                        <c:HelpMark Key="Help_AutoRecover"/>
+                    </StackPanel>
+                </StackPanel>
+            </TabItem>
+
+            <!-- 5. Сигурност -->
+            <TabItem Header="{l:T Tab_Security}">
+                <StackPanel Margin="12">
+                    <StackPanel Style="{StaticResource Row}">
+                        <CheckBox x:Name="PagefileBox" Content="{l:T Set_ClearPagefile}" VerticalAlignment="Center"/>
+                        <c:HelpMark Key="Help_Pagefile"/>
+                    </StackPanel>
+                    <StackPanel Style="{StaticResource Row}">
+                        <CheckBox x:Name="CleanTracesBox" Content="{l:T Set_CleanTraces}" VerticalAlignment="Center"/>
+                        <c:HelpMark Key="Help_CleanTraces"/>
+                    </StackPanel>
+                    <StackPanel Style="{StaticResource Row}">
+                        <CheckBox x:Name="SecureDesktopBox" Content="{l:T Set_SecureDesktop}" VerticalAlignment="Center"/>
+                        <c:HelpMark Key="Help_SecureDesktop"/>
+                    </StackPanel>
+                    <StackPanel Style="{StaticResource Row}">
+                        <CheckBox x:Name="ClearClipboardBox" Content="{l:T Set_ClearClipboard}" VerticalAlignment="Center"/>
+                        <c:HelpMark Key="Help_ClearClipboard"/>
+                    </StackPanel>
+                    <StackPanel Style="{StaticResource Row}">
+                        <CheckBox x:Name="CheckAntivirusBox" Content="{l:T Set_CheckAntivirus}" VerticalAlignment="Center"/>
+                        <c:HelpMark Key="Help_CheckAntivirus"/>
+                    </StackPanel>
+                    <TextBlock x:Name="AntivirusText" Opacity="0.75" TextWrapping="Wrap" Margin="0,0,0,8"/>
+                    <TextBlock x:Name="SignatureText" Opacity="0.75" TextWrapping="Wrap" Margin="0,0,0,8"/>
+                    <StackPanel Style="{StaticResource Row}">
+                        <Button Content="{l:T Set_ShowTraces}" Padding="12,4" Click="ShowTraces_Click"/>
+                        <c:HelpMark Key="Help_ShowTraces"/>
+                    </StackPanel>
+                    <TextBlock Text="{l:T Set_NoMemory}" Opacity="0.65" TextWrapping="Wrap"/>
+                </StackPanel>
+            </TabItem>
+        </TabControl>
+    </DockPanel>
+</Window>

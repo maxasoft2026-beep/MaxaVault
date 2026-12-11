@@ -1,0 +1,1039 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Български текстове. Ключовете трябва да съвпадат със Strings.resx (проверява се от тест). -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>MaxaVault</value>
+  </data>
+  <data name="Menu_Settings" xml:space="preserve">
+    <value>Настройки</value>
+  </data>
+  <data name="Menu_Help" xml:space="preserve">
+    <value>Помощ</value>
+  </data>
+  <data name="Menu_RemoveFromList" xml:space="preserve">
+    <value>Махни от списъка</value>
+  </data>
+  <data name="Btn_Open" xml:space="preserve">
+    <value>Отвори</value>
+  </data>
+  <data name="Btn_Close" xml:space="preserve">
+    <value>Затвори</value>
+  </data>
+  <data name="Btn_NewContainer" xml:space="preserve">
+    <value>Нов контейнер</value>
+  </data>
+  <data name="Btn_Panic" xml:space="preserve">
+    <value>ПАНИКА</value>
+  </data>
+  <data name="Btn_Browse" xml:space="preserve">
+    <value>Избери…</value>
+  </data>
+  <data name="Btn_AddKeyfile" xml:space="preserve">
+    <value>Добави…</value>
+  </data>
+  <data name="Btn_Cancel" xml:space="preserve">
+    <value>Отказ</value>
+  </data>
+  <data name="Btn_Save" xml:space="preserve">
+    <value>Запази</value>
+  </data>
+  <data name="List_Empty" xml:space="preserve">
+    <value>Няма контейнери. Натиснете „Отвори“. Програмата не помни контейнерите след затваряне.</value>
+  </data>
+  <data name="Lang_Label" xml:space="preserve">
+    <value>Език:</value>
+  </data>
+  <data name="Status_Version" xml:space="preserve">
+    <value>Версия {0} {1}</value>
+  </data>
+  <data name="Kind_Closed" xml:space="preserve">
+    <value>Затворен</value>
+  </data>
+  <data name="Kind_Normal" xml:space="preserve">
+    <value>Отворен</value>
+  </data>
+  <data name="Kind_Hidden" xml:space="preserve">
+    <value>Отворен (скрит)</value>
+  </data>
+  <data name="Err_NoDriver" xml:space="preserve">
+    <value>Драйверът за криптиране не е намерен. Инсталирайте MaxaVault отново.</value>
+  </data>
+  <data name="Err_SettingsSave" xml:space="preserve">
+    <value>Настройките не можаха да се запишат.</value>
+  </data>
+  <data name="Ask_ForceClose" xml:space="preserve">
+    <value>На диска {0} има отворени файлове или програми. Да се затвори насила? Незаписаните промени ще се загубят.</value>
+  </data>
+  <data name="Err_CloseFailed" xml:space="preserve">
+    <value>Контейнерът не можа да се затвори (код {0}).</value>
+  </data>
+  <data name="Info_WizardLater" xml:space="preserve">
+    <value>Съветникът за нов контейнер идва в следващата версия.</value>
+  </data>
+  <data name="Ask_CloseOnExit" xml:space="preserve">
+    <value>Има отворени контейнери ({0}).
+
+Да – затвори ги и излез.
+Не – остави ги отворени; програмата остава като икона долу вдясно, за да ги затвори при изключване на Windows.
+Отказ – върни се.</value>
+  </data>
+  <data name="Open_Title" xml:space="preserve">
+    <value>Отваряне на контейнер</value>
+  </data>
+  <data name="Open_File" xml:space="preserve">
+    <value>Контейнер (файл):</value>
+  </data>
+  <data name="Open_Password" xml:space="preserve">
+    <value>Парола:</value>
+  </data>
+  <data name="Open_Keyfiles" xml:space="preserve">
+    <value>Ключови файлове (по избор):</value>
+  </data>
+  <data name="Open_Letter" xml:space="preserve">
+    <value>Буква на диска:</value>
+  </data>
+  <data name="Open_ReadOnly" xml:space="preserve">
+    <value>Само за четене</value>
+  </data>
+  <data name="Open_Advanced" xml:space="preserve">
+    <value>Разширени</value>
+  </data>
+  <data name="Open_ProtectHidden" xml:space="preserve">
+    <value>Защити скрития контейнер (парола на скрития):</value>
+  </data>
+  <data name="Open_Pim" xml:space="preserve">
+    <value>PIM (само за контейнери от VeraCrypt):</value>
+  </data>
+  <data name="Open_Progress" xml:space="preserve">
+    <value>Отваряне… (около 5 секунди, при скрит контейнер – около 10)</value>
+  </data>
+  <data name="Filter_All" xml:space="preserve">
+    <value>Всички файлове</value>
+  </data>
+  <data name="Err_FileNotFound" xml:space="preserve">
+    <value>Файлът не е намерен.</value>
+  </data>
+  <data name="Err_NoLetter" xml:space="preserve">
+    <value>Няма свободна буква на диск.</value>
+  </data>
+  <data name="Err_BadPim" xml:space="preserve">
+    <value>PIM трябва да е цяло число (0 или повече).</value>
+  </data>
+  <data name="Err_EmptyPassword" xml:space="preserve">
+    <value>Въведете парола.</value>
+  </data>
+  <data name="Err_Keyfile" xml:space="preserve">
+    <value>Ключовият файл не може да се прочете.</value>
+  </data>
+  <data name="Err_WrongPassword" xml:space="preserve">
+    <value>Грешна парола или ключов файл – или файлът не е контейнер.</value>
+  </data>
+  <data name="Err_AlreadyMounted" xml:space="preserve">
+    <value>Този контейнер вече е отворен.</value>
+  </data>
+  <data name="Err_LetterInUse" xml:space="preserve">
+    <value>Буквата е заета. Изберете друга.</value>
+  </data>
+  <data name="Err_FileInUse" xml:space="preserve">
+    <value>Файлът се ползва от друга програма.</value>
+  </data>
+  <data name="Err_DriverLoad" xml:space="preserve">
+    <value>Драйверът за криптиране не можа да се зареди ({0}). Контейнерите няма да се отварят.</value>
+  </data>
+  <data name="Err_DriverVersion" xml:space="preserve">
+    <value>Драйверът за криптиране е с неподходяща версия. Инсталирайте MaxaVault отново.</value>
+  </data>
+  <data name="Err_MountFailed" xml:space="preserve">
+    <value>Контейнерът не можа да се отвори.</value>
+  </data>
+  <data name="Help_Panic" xml:space="preserve">
+    <value>1) Записва и затваря файловете от контейнера в Excel и Word (най-много 5 сек; другите програми – опит с Ctrl+S). 2) Затваря насила програмите, които още държат файлове от контейнера. 3) Затваря всички контейнери. 4) Трие временните копия на Office и следите, изпразва кошчето и изчиства клипборда. Записът може да се изключи в „Настройки“ → „Паника“ – тогава всичко става веднага.</value>
+  </data>
+  <data name="Help_OpenFile" xml:space="preserve">
+    <value>Файлът на контейнера. Програмата не помни избрания файл след затваряне и не го добавя в „Последни“ на Windows.</value>
+  </data>
+  <data name="Help_Password" xml:space="preserve">
+    <value>Паролата на контейнера. Ако въведете паролата на скрития контейнер, отваря се скритият. Паролата не се помни и се изтрива от паметта веднага след отварянето.</value>
+  </data>
+  <data name="Help_Keyfiles" xml:space="preserve">
+    <value>Ако контейнерът е създаден с ключов файл, изберете същия файл (например снимка). Без него контейнерът не се отваря. Двойно щракване маха файл от списъка. Риск: ако ключовият файл се промени или загуби, контейнерът не може да се отвори.</value>
+  </data>
+  <data name="Help_Letter" xml:space="preserve">
+    <value>Под тази буква контейнерът ще се вижда като диск в „Този компютър“.</value>
+  </data>
+  <data name="Help_ReadOnly" xml:space="preserve">
+    <value>Файловете могат да се гледат, но не и да се променят. Полезно, ако само проверявате нещо.</value>
+  </data>
+  <data name="Help_ProtectHidden" xml:space="preserve">
+    <value>Ако отваряте външната част (примамката) и ще пишете в нея, въведете и паролата на скрития контейнер – така записът няма да презапише скритите файлове. Ако някой ви гледа, не я въвеждайте – тогава просто не пишете във външната част.</value>
+  </data>
+  <data name="Help_Pim" xml:space="preserve">
+    <value>Оставете празно за контейнери на MaxaVault. За контейнер, създаден с VeraCrypt без PIM, въведете 0; ако е с PIM – неговото число.</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Настройки</value>
+  </data>
+  <data name="Tab_General" xml:space="preserve">
+    <value>Общи</value>
+  </data>
+  <data name="Tab_Panic" xml:space="preserve">
+    <value>Паника</value>
+  </data>
+  <data name="Tab_Blur" xml:space="preserve">
+    <value>Замъгляване</value>
+  </data>
+  <data name="Tab_Autosave" xml:space="preserve">
+    <value>Автозапис</value>
+  </data>
+  <data name="Tab_Security" xml:space="preserve">
+    <value>Сигурност</value>
+  </data>
+  <data name="Set_Language" xml:space="preserve">
+    <value>Език на програмата:</value>
+  </data>
+  <data name="Help_Language" xml:space="preserve">
+    <value>Езикът се сменя веднага, без рестарт. Езици: английски, български, немски, френски, испански, италиански, португалски, полски.</value>
+  </data>
+  <data name="Set_CloseOnSleep" xml:space="preserve">
+    <value>Затваряй контейнерите при заспиване и хибернация</value>
+  </data>
+  <data name="Help_CloseOnSleep" xml:space="preserve">
+    <value>При заспиване на компютъра контейнерите се затварят. По-сигурно (ако някой вземе лаптопа), но след събуждане трябва да ги отворите отново. Незаписаните промени се губят.</value>
+  </data>
+  <data name="Set_AlwaysCloseOnShutdown" xml:space="preserve">
+    <value>При изключване или рестарт на Windows контейнерите винаги се затварят.</value>
+  </data>
+  <data name="Set_SaveOnPanic" xml:space="preserve">
+    <value>Записвай файловете от контейнера преди паниката</value>
+  </data>
+  <data name="Help_SaveOnPanic" xml:space="preserve">
+    <value>При паника програмата първо записва отворените файлове от контейнера (Excel и Word – надеждно, други програми – опит) за най-много 5 секунди и чак тогава затваря. Ако е изключено, паниката затваря веднага, без запис.</value>
+  </data>
+  <data name="Set_PanicHotkey" xml:space="preserve">
+    <value>Горещ клавиш за паника:</value>
+  </data>
+  <data name="Help_Hotkey" xml:space="preserve">
+    <value>Щракнете в полето и натиснете комбинацията (с Ctrl, Alt или Win). Delete изчиства. Ако комбинацията се ползва от друга програма, ще получите предупреждение.</value>
+  </data>
+  <data name="Set_SecureWipe" xml:space="preserve">
+    <value>Сигурно изтриване при изпразване на кошчето</value>
+  </data>
+  <data name="Help_SecureWipe" xml:space="preserve">
+    <value>Файловете от кошчето се презаписват, преди да се изтрият. По-бавно. На SSD сигурното изтриване не е гарантирано.</value>
+  </data>
+  <data name="Set_BlurHotkey" xml:space="preserve">
+    <value>Горещ клавиш за замъгляване:</value>
+  </data>
+  <data name="Help_Blur" xml:space="preserve">
+    <value>Замъглява само прозорците с файлове от контейнера – например когато някой застане зад вас. Същата комбинация ги отмъглява.</value>
+  </data>
+  <data name="Set_BlurInfo" xml:space="preserve">
+    <value>Плаващият бутон: едно щракване замъглява/отмъглява, двойно – паника.</value>
+  </data>
+  <data name="Set_Autosave" xml:space="preserve">
+    <value>Автозапис на файловете от контейнера</value>
+  </data>
+  <data name="Help_Autosave" xml:space="preserve">
+    <value>Програмата сама записва отворените файлове от контейнера на мястото им в контейнера. Пазят се последните 3 версии на всеки файл. Ако пишете в клетка, изчаква. Новите, никога незаписвани файлове не се записват автоматично.</value>
+  </data>
+  <data name="Set_AutosaveInterval" xml:space="preserve">
+    <value>Интервал:</value>
+  </data>
+  <data name="Set_Minutes" xml:space="preserve">
+    <value>мин</value>
+  </data>
+  <data name="Set_DisableAutoRecover" xml:space="preserve">
+    <value>Изключвай AutoRecover на Office, докато има отворен контейнер</value>
+  </data>
+  <data name="Help_AutoRecover" xml:space="preserve">
+    <value>AutoRecover на Excel и Word пази копия на файловете на диск C:, извън контейнера. Изключва се само докато има отворен контейнер и се връща след затварянето. Вместо него работи автозаписът на MaxaVault.</value>
+  </data>
+  <data name="Set_ClearPagefile" xml:space="preserve">
+    <value>Изчиствай pagefile при изключване на Windows</value>
+  </data>
+  <data name="Help_Pagefile" xml:space="preserve">
+    <value>Windows понякога записва части от паметта (и от отворени файлове) в pagefile на диска. С тази опция той се изчиства при изключване. Изключването става по-бавно (до няколко минути).</value>
+  </data>
+  <data name="Set_CleanTraces" xml:space="preserve">
+    <value>Почиствай следите от контейнера в Windows</value>
+  </data>
+  <data name="Help_CleanTraces" xml:space="preserve">
+    <value>Трие записите за буквата на контейнера и файловете от него: „Последни“ на Windows и Office, Jump Lists, диалози „Отвори/Запиши“, адресна лента, shellbags (разгледани папки), Prefetch, записи на Mount Manager. Чисти, докато контейнерът е отворен, след затварянето и при изход. Останалите ви файлове и записи не се пипат. Миниатюри: докато има отворен контейнер, Windows не ги записва в кеша (виждат се, но не се пазят); след затварянето целият кеш на миниатюрите и иконите се изтрива (Windows го прави наново; заетите файлове – при следващото пускане на Windows).</value>
+  </data>
+  <data name="Set_NoMemory" xml:space="preserve">
+    <value>Програмата не помни пароли, контейнери и файлове и не води логове. Тук се пазят само тези настройки.</value>
+  </data>
+  <data name="Err_SameHotkey" xml:space="preserve">
+    <value>Горещите клавиши за паника и замъгляване трябва да са различни.</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>Помощ и информация</value>
+  </data>
+  <data name="About_Help" xml:space="preserve">
+    <value>Изберете контейнер и натиснете „Отвори“ – той се появява като диск. „Затвори“ го заключва отново. Червеният бутон ПАНИКА затваря всичко веднага. До всяка настройка има (?) с обяснение.</value>
+  </data>
+  <data name="About_EngineTitle" xml:space="preserve">
+    <value>Двигател и лиценз</value>
+  </data>
+  <data name="About_Donate" xml:space="preserve">
+    <value>Подкрепи MaxaVault</value>
+  </data>
+  <data name="About_DonateSoon" xml:space="preserve">
+    <value> (скоро)</value>
+  </data>
+  <data name="Warn_HotkeyBusy" xml:space="preserve">
+    <value>Горещият клавиш {0} се ползва от друга програма и не работи за MaxaVault. Изберете друга комбинация в „Настройки“ → „Паника“.</value>
+  </data>
+  <data name="Set_EmptyBin" xml:space="preserve">
+    <value>Изпразвай кошчето при паника</value>
+  </data>
+  <data name="Help_EmptyBin" xml:space="preserve">
+    <value>При паника кошчето на Windows се изпразва (на всички дискове) – там може да има изтрити файлове от контейнера или копия. Внимание: изтриват се и другите неща в кошчето.</value>
+  </data>
+  <data name="Traces_Title" xml:space="preserve">
+    <value>Следи от контейнерите в Windows</value>
+  </data>
+  <data name="Traces_Clean" xml:space="preserve">
+    <value>Почисти</value>
+  </data>
+  <data name="Traces_ColKind" xml:space="preserve">
+    <value>Вид</value>
+  </data>
+  <data name="Traces_ColWhat" xml:space="preserve">
+    <value>Какво</value>
+  </data>
+  <data name="Traces_ColWhere" xml:space="preserve">
+    <value>Къде</value>
+  </data>
+  <data name="Traces_Scanning" xml:space="preserve">
+    <value>Търсене…</value>
+  </data>
+  <data name="Traces_Info" xml:space="preserve">
+    <value>Търсят се следи за буквите на контейнерите: {0}. Нищо не се трие, докато не натиснете „Почисти“. Останалите ви файлове и записи не се пипат.</value>
+  </data>
+  <data name="Traces_None" xml:space="preserve">
+    <value>Не са намерени следи.</value>
+  </data>
+  <data name="Traces_Found" xml:space="preserve">
+    <value>Намерени за почистване: {0}.</value>
+  </data>
+  <data name="Traces_FoundInfo" xml:space="preserve">
+    <value>Само за сведение: {0} (Jump List на непозната програма – махнете записа ръчно с десен бутон върху програмата в лентата).</value>
+  </data>
+  <data name="Traces_Done" xml:space="preserve">
+    <value>Почистени: {0}. Неуспешни: {1}.</value>
+  </data>
+  <data name="Set_ShowTraces" xml:space="preserve">
+    <value>Покажи следите…</value>
+  </data>
+  <data name="Help_ShowTraces" xml:space="preserve">
+    <value>Показва какви следи от контейнерите има сега в Windows – и от минали сесии. Първо само списък; триенето е след „Почисти“.</value>
+  </data>
+  <data name="Tray_Show" xml:space="preserve">
+    <value>Покажи</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Затвори всички контейнери и излез</value>
+  </data>
+  <data name="Wiz_Title" xml:space="preserve">
+    <value>Нов контейнер</value>
+  </data>
+  <data name="Wiz_Back" xml:space="preserve">
+    <value>Назад</value>
+  </data>
+  <data name="Wiz_Next" xml:space="preserve">
+    <value>Напред</value>
+  </data>
+  <data name="Wiz_Create" xml:space="preserve">
+    <value>Създай</value>
+  </data>
+  <data name="Wiz_Step" xml:space="preserve">
+    <value>Стъпка {0} от {1}</value>
+  </data>
+  <data name="Wiz_P1" xml:space="preserve">
+    <value>Какъв контейнер да бъде?</value>
+  </data>
+  <data name="Kind_Normal_File" xml:space="preserve">
+    <value>Обикновен файл</value>
+  </data>
+  <data name="Kind_Game" xml:space="preserve">
+    <value>Маскиран като данни на игра</value>
+  </data>
+  <data name="Kind_Vhd" xml:space="preserve">
+    <value>Маскиран като образ на виртуален диск</value>
+  </data>
+  <data name="Kind_Archive" xml:space="preserve">
+    <value>Маскиран като архив</value>
+  </data>
+  <data name="Kind_Movie" xml:space="preserve">
+    <value>Филм-контейнер</value>
+  </data>
+  <data name="Help_KindNormal" xml:space="preserve">
+    <value>Обикновен криптиран файл с неутрално име (например backup.dat). Кога: за всекидневни лични файлове на собствения компютър. Вътре всичко е криптирано, но файлът изглежда като случайни данни – специалист може да предположи, че е контейнер. Най-бързият и прост вид.</value>
+  </data>
+  <data name="Help_KindMovie" xml:space="preserve">
+    <value>Файл, който се пуска във всеки плейър като истински филм, а с MaxaVault и паролата се отваря като контейнер. Кога: когато файлът трябва да издържи и по-внимателен поглед – наистина се пуска. Избирате истински филм – оригиналът не се пипа, прави се нов файл .mp4 (името задължително завършва на .mp4). Ако филмът трябва да се прекомпресира, създаването може да трае час и повече. Филмът вече е „примамката“, затова отделен скрит контейнер не се добавя. Внимание: ако филмът се пренапише от друга програма (редактор, конвертор), контейнерът се губи. Ако някога го отваряте със самия VeraCrypt, изберете SHA-512 и PIM 1415 – иначе VeraCrypt опитва всички алгоритми и отварянето трае много минути.</value>
+  </data>
+  <data name="Wiz_P4Film" xml:space="preserve">
+    <value>Парола на контейнера във филма</value>
+  </data>
+  <data name="Film_Source" xml:space="preserve">
+    <value>Филм:</value>
+  </data>
+  <data name="Help_FilmSource" xml:space="preserve">
+    <value>Изберете истински филм (MP4, MKV, AVI, MOV, WMV и др. – също H.265/HEVC, AV1, 10 бита). Оригиналът не се променя. Трябва ffmpeg (изтегля се първия път, с ваше съгласие). Вие избирате дали филмът да се прекомпресира или да запази качеството си. Субтитрите, главите и данните за заглавието не се пренасят. Новият файл получава датите на оригиналния филм.</value>
+  </data>
+  <data name="Film_Filter" xml:space="preserve">
+    <value>Филми</value>
+  </data>
+  <data name="Film_Probing" xml:space="preserve">
+    <value>Чета филма…</value>
+  </data>
+  <data name="Film_Info" xml:space="preserve">
+    <value>Продължителност {0}, кадър {1}, размер {2}</value>
+  </data>
+  <data name="Film_ErrProbe" xml:space="preserve">
+    <value>Този файл не може да се прочете като филм.</value>
+  </data>
+  <data name="Film_ErrNoSource" xml:space="preserve">
+    <value>Изберете филм.</value>
+  </data>
+  <data name="Film_ErrSameFile" xml:space="preserve">
+    <value>Новият файл трябва да е различен от оригиналния филм.</value>
+  </data>
+  <data name="Film_ContainerSize" xml:space="preserve">
+    <value>Размер на контейнера:</value>
+  </data>
+  <data name="Help_FilmContainerSize" xml:space="preserve">
+    <value>Колко място за вашите файлове да има вътре във филма.</value>
+  </data>
+  <data name="Film_TotalSize" xml:space="preserve">
+    <value>Общ размер на файла:</value>
+  </data>
+  <data name="Help_FilmTotalSize" xml:space="preserve">
+    <value>Колко да е голям готовият файл (програмата го прави точно с този размер). Най-правдоподобно е около размера на оригинала. Каквото остане след контейнера, отива за филма – ако не стига, филмът се прекомпресира с по-нисък битрейт.</value>
+  </data>
+  <data name="Film_PlanCopy" xml:space="preserve">
+    <value>За филма остават {0}. Филмът се побира без прекомпресиране – качеството не се променя.</value>
+  </data>
+  <data name="Film_PlanTranscode" xml:space="preserve">
+    <value>За филма остават {0}. Филмът ще се прекомпресира: видео около {1} kbit/s (препоръчително поне {2} kbit/s за тази резолюция).</value>
+  </data>
+  <data name="Film_WarnImpossible" xml:space="preserve">
+    <value>Не остава достатъчно място за филма. Намалете контейнера или увеличете общия размер.</value>
+  </data>
+  <data name="Film_WarnLowQuality" xml:space="preserve">
+    <value>Внимание: битрейтът е нисък – филмът ще изглежда зле, а това може да е подозрително.</value>
+  </data>
+  <data name="Film_WarnRatio" xml:space="preserve">
+    <value>Внимание: контейнерът е голяма част от файла (над 25 %). Специалист с анализатор на MP4 по-лесно ще забележи несъответствието. Препоръчително е до 20 %.</value>
+  </data>
+  <data name="Film_ErrImpossible" xml:space="preserve">
+    <value>Размерите не стават – вижте бележката по-горе.</value>
+  </data>
+  <data name="Film_AskContinue" xml:space="preserve">
+    <value>Да продължа ли въпреки това?</value>
+  </data>
+  <data name="Film_StageTranscode" xml:space="preserve">
+    <value>Прекомпресиране на филма: {0} %, остават около {1}. Можете да откажете с „Отказ“.</value>
+  </data>
+  <data name="Film_StageRemux" xml:space="preserve">
+    <value>Пренасяне на филма в MP4 (без прекомпресиране): {0} %, остават около {1}. Може да спрете с „Отказ“.</value>
+  </data>
+  <data name="Film_ErrNoFfmpeg" xml:space="preserve">
+    <value>ffmpeg липсва или е повреден – изберете филма отново, за да се изтегли.</value>
+  </data>
+  <data name="Film_Done" xml:space="preserve">
+    <value>Филм-контейнерът е готов. Пуска се в плейър като обикновен филм, а в MaxaVault се отваря с паролата.</value>
+  </data>
+  <data name="Wiz_WithHidden" xml:space="preserve">
+    <value>Със скрит контейнер вътре (примамка + истински файлове)</value>
+  </data>
+  <data name="Help_Hidden" xml:space="preserve">
+    <value>Контейнерът има две пароли. Първата отваря външната част – примамка с правдоподобни лични файлове, която можете да покажете при натиск. Втората отваря скрития контейнер с истинските файлове. Никой не може да докаже, че скритият съществува. Кога: ако някой може да ви принуди да кажете парола. Риск: запис във външната част без защита на скрития може да презапише скритите файлове.</value>
+  </data>
+  <data name="Wiz_HiddenNote" xml:space="preserve">
+    <value>Внимание: запис във външната част може да презапише скритите файлове, ако не е включена защитата. Затова след създаването програмата отваря външната част със защита – сложете примамката тогава. По-късно пишете във външната част само със защита („Отвори“ → „Разширени“).</value>
+  </data>
+  <data name="Wiz_P2" xml:space="preserve">
+    <value>Къде да бъде и как да се казва?</value>
+  </data>
+  <data name="Wiz_File" xml:space="preserve">
+    <value>Файл на контейнера:</value>
+  </data>
+  <data name="Help_WizFile" xml:space="preserve">
+    <value>Изберете неутрално име без думи като „таен“ или „криптиран“. Съществуващ файл никога не се презаписва.</value>
+  </data>
+  <data name="Wiz_NameIdeas" xml:space="preserve">
+    <value>Предложения за име:</value>
+  </data>
+  <data name="Wiz_FreeSpace" xml:space="preserve">
+    <value>Свободно място на {0} – {1}</value>
+  </data>
+  <data name="Wiz_P3" xml:space="preserve">
+    <value>Колко голям?</value>
+  </data>
+  <data name="Wiz_Size" xml:space="preserve">
+    <value>Размер на контейнера:</value>
+  </data>
+  <data name="Help_Size" xml:space="preserve">
+    <value>Целият размер се заема веднага на диска. Програмата прави размера „некръгъл“ (± до 3 %), за да не издава контейнер. Създаването на голям контейнер отнема време – файлът се пълни със случайни данни.</value>
+  </data>
+  <data name="Wiz_HiddenSize" xml:space="preserve">
+    <value>Размер на скрития контейнер:</value>
+  </data>
+  <data name="Help_HiddenSize" xml:space="preserve">
+    <value>Скритият е в края на контейнера. Най-много 70 % от размера, за да остане място за примамката.</value>
+  </data>
+  <data name="Wiz_NaturalNote" xml:space="preserve">
+    <value>Минимум 10 MB. Точният размер ще бъде малко различен (естествен, некръгъл).</value>
+  </data>
+  <data name="Wiz_P4" xml:space="preserve">
+    <value>Парола</value>
+  </data>
+  <data name="Wiz_P4Outer" xml:space="preserve">
+    <value>Парола на външната част (примамката)</value>
+  </data>
+  <data name="Wiz_Confirm" xml:space="preserve">
+    <value>Повторете паролата:</value>
+  </data>
+  <data name="Help_NewPassword" xml:space="preserve">
+    <value>Препоръка: поне 20 знака, например изречение с цифри. Забравена парола НЕ МОЖЕ да се възстанови – освен с ключа за възстановяване от последната стъпка.</value>
+  </data>
+  <data name="Wiz_P5" xml:space="preserve">
+    <value>Парола на скрития контейнер</value>
+  </data>
+  <data name="Help_HiddenPassword" xml:space="preserve">
+    <value>Различна от паролата на примамката. Тази парола никога не се казва на никого.</value>
+  </data>
+  <data name="Wiz_HiddenPwNote" xml:space="preserve">
+    <value>Ключовите файлове от предишната стъпка важат и за скрития контейнер.</value>
+  </data>
+  <data name="Wiz_P6" xml:space="preserve">
+    <value>Ключ за възстановяване</value>
+  </data>
+  <data name="Wiz_MakeRecovery" xml:space="preserve">
+    <value>Създай ключ за възстановяване (препоръчително)</value>
+  </data>
+  <data name="Help_Recovery" xml:space="preserve">
+    <value>Ако забравите паролата, с този ключ задавате нова. Ключът е вграден в самия контейнер и остава валиден и след смяна на паролата. Запишете го на хартия – не в компютъра. Риск: който намери листа и контейнера, влиза.</value>
+  </data>
+  <data name="Wiz_RecoveryMain" xml:space="preserve">
+    <value>Ключ за възстановяване – запишете го на хартия:</value>
+  </data>
+  <data name="Wiz_RecoveryOuter" xml:space="preserve">
+    <value>Ключ за външната част (примамката):</value>
+  </data>
+  <data name="Wiz_RecoveryHidden" xml:space="preserve">
+    <value>Ключ за скрития контейнер (пазете го отделно):</value>
+  </data>
+  <data name="Wiz_Written" xml:space="preserve">
+    <value>Записах ключа (ключовете) на хартия</value>
+  </data>
+  <data name="Wiz_OpenDecoy" xml:space="preserve">
+    <value>След създаването отвори външната част със защита, за да сложа примамката</value>
+  </data>
+  <data name="Help_Decoy" xml:space="preserve">
+    <value>Примамката трябва да изглежда използвана: сложете лични файлове с правдоподобен размер (снимки, документи). Сега програмата знае и двете пароли и пази скрития контейнер, докато пишете.</value>
+  </data>
+  <data name="Wiz_Working" xml:space="preserve">
+    <value>Създаване…</value>
+  </data>
+  <data name="Wiz_DontClose" xml:space="preserve">
+    <value>Моля, не изключвайте компютъра.</value>
+  </data>
+  <data name="Wiz_ErrFolder" xml:space="preserve">
+    <value>Папката не съществува.</value>
+  </data>
+  <data name="Wiz_ErrExists" xml:space="preserve">
+    <value>Такъв файл вече има. Изберете друго име – съществуващ файл никога не се презаписва.</value>
+  </data>
+  <data name="Wiz_ErrSize" xml:space="preserve">
+    <value>Въведете размер поне 10 MB.</value>
+  </data>
+  <data name="Wiz_ErrNoSpace" xml:space="preserve">
+    <value>Няма достатъчно място на диска (свободно: {0}).</value>
+  </data>
+  <data name="Wiz_ErrHiddenSize" xml:space="preserve">
+    <value>Размерът на скрития трябва да е между 5 MB и {0}.</value>
+  </data>
+  <data name="Wiz_ErrTooLong" xml:space="preserve">
+    <value>Паролата е твърде дълга (най-много 128 байта).</value>
+  </data>
+  <data name="Wiz_ErrMismatch" xml:space="preserve">
+    <value>Двете пароли не съвпадат.</value>
+  </data>
+  <data name="Wiz_ErrSameAsOuter" xml:space="preserve">
+    <value>Паролата на скрития трябва да е различна от паролата на примамката.</value>
+  </data>
+  <data name="Wiz_AskWeak" xml:space="preserve">
+    <value>Паролата е слаба и може да бъде разбита. Да продължа ли все пак?</value>
+  </data>
+  <data name="Wiz_ErrWritten" xml:space="preserve">
+    <value>Потвърдете, че сте записали ключа – или махнете отметката.</value>
+  </data>
+  <data name="Strength_Weak" xml:space="preserve">
+    <value>Слаба</value>
+  </data>
+  <data name="Strength_Medium" xml:space="preserve">
+    <value>Средна</value>
+  </data>
+  <data name="Strength_Strong" xml:space="preserve">
+    <value>Силна</value>
+  </data>
+  <data name="Strength_VeryStrong" xml:space="preserve">
+    <value>Много силна</value>
+  </data>
+  <data name="Wiz_StageFill" xml:space="preserve">
+    <value>Създаване на файла и форматиране…</value>
+  </data>
+  <data name="Wiz_StageRecovery" xml:space="preserve">
+    <value>Записване на ключа за възстановяване…</value>
+  </data>
+  <data name="Wiz_StageDecoy" xml:space="preserve">
+    <value>Отваряне на външната част със защита…</value>
+  </data>
+  <data name="Wiz_Failed" xml:space="preserve">
+    <value>Контейнерът не беше създаден.</value>
+  </data>
+  <data name="Wiz_Done" xml:space="preserve">
+    <value>Контейнерът е създаден. Отворете го с „Отвори“.</value>
+  </data>
+  <data name="Wiz_DoneDecoy" xml:space="preserve">
+    <value>Контейнерът е създаден. Външната част е отворена със защита – сложете примамката и я затворете.</value>
+  </data>
+  <data name="Help_KindGame" xml:space="preserve">
+    <value>Контейнерът изглежда като файл с данни на игра (например textures_02.pak) и програмата предлага да е в папката на игра (Steam, Epic, C:\Games). Кога: ако има инсталирани игри – там големите непознати файлове са нещо обичайно. Рискове: обновяване, проверка на файловете или деинсталиране на играта може да изтрие или замени непознатия файл – пазете копие. Специалист може да забележи, че файлът не е от играта.</value>
+  </data>
+  <data name="Help_KindVhd" xml:space="preserve">
+    <value>Контейнерът изглежда като образ на виртуален диск (например old_laptop.vhdx) – стар бекъп или виртуална машина. Кога: за големи контейнери (няколко ГБ), защото такива образи обикновено са големи. Рискове: ако някой щракне два пъти върху .vhdx, Windows ще опита да го прикачи и ще каже, че е повреден. Специалист може да провери, че вътре няма истински диск.</value>
+  </data>
+  <data name="Help_KindArchive" xml:space="preserve">
+    <value>Контейнерът изглежда като архив (например photos_2019.7z). Кога: за средни размери, в папка с документи или бекъпи. Рискове: архиваторът (7-Zip, WinRAR) ще каже, че архивът е повреден – правдоподобно за стар архив, но любопитен човек може да се усъмни. Никога не го „поправяйте“ с архиватор – това унищожава контейнера.</value>
+  </data>
+  <data name="Film_ErrExtension" xml:space="preserve">
+    <value>Филм-контейнерът трябва да е с разширение .mp4 (вътре винаги е MP4). Друго разширение, например .mkv, издава файла още при първата проверка.</value>
+  </data>
+  <data name="Tr_Title" xml:space="preserve">
+    <value>Прекомпресиране на филма</value>
+  </data>
+  <data name="Tr_Warning" xml:space="preserve">
+    <value>Филмът трябва да се прекомпресира. Това натоварва процесора дълго време. На слаб или стар компютър (особено стар лаптоп със запрашено охлаждане) е по-добре да не се прави: може да прегрее и да се рестартира или изключи по средата.</value>
+  </data>
+  <data name="Tr_Measuring" xml:space="preserve">
+    <value>Измерване на скоростта с кратка проба от филма…</value>
+  </data>
+  <data name="Tr_Measured" xml:space="preserve">
+    <value>Очаквано време (измерено на този компютър с този филм):</value>
+  </data>
+  <data name="Tr_MeasureFailed" xml:space="preserve">
+    <value>Скоростта не можа да се измери.</value>
+  </data>
+  <data name="Tr_Fast" xml:space="preserve">
+    <value>Бързо – {0} (всички {2} ядра, ~100 %)</value>
+  </data>
+  <data name="Tr_Balanced" xml:space="preserve">
+    <value>Балансирано – {0} ({1} от {2} ядра; компютърът остава използваем)</value>
+  </data>
+  <data name="Tr_Gentle" xml:space="preserve">
+    <value>Щадящо – {0} ({1} от {2} ядра, нисък приоритет; за стари компютри)</value>
+  </data>
+  <data name="Tr_TimeHM" xml:space="preserve">
+    <value>~{0} ч {1} мин</value>
+  </data>
+  <data name="Tr_TimeM" xml:space="preserve">
+    <value>~{0} мин</value>
+  </data>
+  <data name="Tr_Note" xml:space="preserve">
+    <value>По време на работа ще виждате напредъка и оставащото време и можете да спрете по всяко време. Оригиналният филм не се променя.</value>
+  </data>
+  <data name="Tr_Start" xml:space="preserve">
+    <value>Започни</value>
+  </data>
+  <data name="Help_LoadFast" xml:space="preserve">
+    <value>Ползва целия процесор. Най-кратко време, но междувременно компютърът е бавен и се нагрява. Само за компютър с добро охлаждане.</value>
+  </data>
+  <data name="Help_LoadBalanced" xml:space="preserve">
+    <value>Ползва около половината процесор с по-нисък приоритет. Трае по-дълго, но можете да продължите да работите. Препоръчително.</value>
+  </data>
+  <data name="Help_LoadGentle" xml:space="preserve">
+    <value>Ползва около четвърт от процесора с най-нисък приоритет. Трае най-дълго, но най-малко нагрява компютъра. За стари лаптопи.</value>
+  </data>
+  <data name="Film_WarnName" xml:space="preserve">
+    <value>Името съдържа думи, които не отговарят на съдържанието: {0}. Вътре филмът винаги е H.264 + AAC в MP4 – програма като MediaInfo показва несъответствието веднага.
+
+Да остане ли това име въпреки това?</value>
+  </data>
+  <data name="Set_SecureDesktop" xml:space="preserve">
+    <value>Паролите се пишат на защитен екран</value>
+  </data>
+  <data name="Help_SecureDesktop" xml:space="preserve">
+    <value>След „Отвори“ екранът се сменя с отделен, защитен работен плот (като прозореца на UAC в Windows) и паролата се пише там. Обикновените кейлогъри и програми за снимане на екрана работят на нормалния ви работен плот и не я виждат. НЕ пази от вирус с администраторски права. Екранът се затваря сам след 2 минути.</value>
+  </data>
+  <data name="Open_SecureNote" xml:space="preserve">
+    <value>Паролата се въвежда на защитен екран, след като натиснете „Отвори“.</value>
+  </data>
+  <data name="Open_HiddenSecureNote" xml:space="preserve">
+    <value>Паролата на скрития контейнер също се пита на защитения екран.</value>
+  </data>
+  <data name="Err_SecureDesktop" xml:space="preserve">
+    <value>Защитеният екран не е достъпен – въведете паролата тук.</value>
+  </data>
+  <data name="Sec_Info" xml:space="preserve">
+    <value>Защитен екран: другите програми не виждат какво пишете тук. Enter – отваряне, Esc – отказ.</value>
+  </data>
+  <data name="Set_ClearClipboard" xml:space="preserve">
+    <value>Изчиствай клипборда при паника и при изход</value>
+  </data>
+  <data name="Help_ClearClipboard" xml:space="preserve">
+    <value>В клипборда може да има текст, копиран от файл в контейнера. Изчиства се при паника и при изход от програмата. Парола, поставена в поле за парола, винаги се маха от клипборда веднага. Полетата за парола не могат да се копират.</value>
+  </data>
+  <data name="Set_CheckAntivirus" xml:space="preserve">
+    <value>Проверявай антивируса при пускане</value>
+  </data>
+  <data name="Help_CheckAntivirus" xml:space="preserve">
+    <value>Пита Windows кой антивирус е регистриран (Defender, Kaspersky, ESET, Avast и др.) и дали е включен и обновен. Ако не е – само предупреждение. MaxaVault не е антивирус: кейлогър или вирус на компютъра вижда какво правите, каквато и да е програмата.</value>
+  </data>
+  <data name="Av_Unknown" xml:space="preserve">
+    <value>Антивирус: не може да се провери на този Windows.</value>
+  </data>
+  <data name="Av_None" xml:space="preserve">
+    <value>Антивирус: няма регистриран в Windows.</value>
+  </data>
+  <data name="Av_Label" xml:space="preserve">
+    <value>Антивирус:</value>
+  </data>
+  <data name="Av_Off" xml:space="preserve">
+    <value>изключен</value>
+  </data>
+  <data name="Av_Old" xml:space="preserve">
+    <value>остарял</value>
+  </data>
+  <data name="Av_Ok" xml:space="preserve">
+    <value>включен и обновен</value>
+  </data>
+  <data name="Av_Warn" xml:space="preserve">
+    <value>Няма включен и обновен антивирус. Кейлогър или вирус може да види паролите и файловете ви. Включете или обновете антивируса, преди да ползвате контейнери.</value>
+  </data>
+  <data name="Sig_Valid" xml:space="preserve">
+    <value>Цифров подпис на MaxaVault: валиден.</value>
+  </data>
+  <data name="Sig_Unsigned" xml:space="preserve">
+    <value>Цифров подпис на MaxaVault: тази версия не е подписана – подмяна на програмата не може да се открие. Сваляйте само от официалния сайт.</value>
+  </data>
+  <data name="Sig_Invalid" xml:space="preserve">
+    <value>Цифров подпис на MaxaVault: НЕВАЛИДЕН – програмата е променена след подписването.</value>
+  </data>
+  <data name="Sig_Unknown" xml:space="preserve">
+    <value>Цифров подпис на MaxaVault: не може да се провери.</value>
+  </data>
+  <data name="Sig_InvalidWarn" xml:space="preserve">
+    <value>Цифровият подпис на MaxaVault е НЕВАЛИДЕН – файловете на програмата са променени след подписването. Не въвеждайте пароли. Свалете MaxaVault отново от официалния сайт.</value>
+  </data>
+  <data name="Wiz_KeyfileTip" xml:space="preserve">
+    <value>За важни контейнери: добавете ключов файл от флашка, която пазите отделно – тогава само паролата не стига.</value>
+  </data>
+  <data name="Wiz_KeyfileLocal" xml:space="preserve">
+    <value>Ключовият файл е на този компютър. По-сигурно е на флашка, която пазите отделно.</value>
+  </data>
+  <data name="Film_ModeKeep" xml:space="preserve">
+    <value>Без прекомпресиране – филмът запазва качеството си</value>
+  </data>
+  <data name="Film_ModeTranscode" xml:space="preserve">
+    <value>С прекомпресиране – до общия размер, който избера</value>
+  </data>
+  <data name="Help_FilmModeKeep" xml:space="preserve">
+    <value>Видеото се пренася в MP4 непроменено (H.264, HEVC/H.265 или AV1) – бързо (минути) и без загуба. Готовият файл е колкото филма плюс контейнера. HEVC се пуска във VLC, PotPlayer, на телевизори и в Windows с безплатното разширение HEVC. Звук, който MP4 не приема (DTS, TrueHD), става AAC; 5.1 остава 5.1.</value>
+  </data>
+  <data name="Help_FilmModeTranscode" xml:space="preserve">
+    <value>Филмът се прекомпресира в H.264, така че готовият файл да е точно с избрания размер (например колкото оригинала). Пуска се навсякъде, но трае дълго (около час на този компютър) и качеството е малко по-ниско.</value>
+  </data>
+  <data name="Film_ErrProbeEmpty" xml:space="preserve">
+    <value>Вграденият ffmpeg не върна данни. Възможно е антивирусът да го спира – разрешете папката на MaxaVault (ffmpeg\ffmpeg.exe и ffprobe.exe) в антивируса и опитайте пак.</value>
+  </data>
+  <data name="Set_ExitOnPanic" xml:space="preserve">
+    <value>Изход от програмата след паника</value>
+  </data>
+  <data name="Help_ExitOnPanic" xml:space="preserve">
+    <value>След паника MaxaVault затваря и себе си, така че на екрана не остава следа, че е работила. Ако е изключено – програмата остава отворена след затварянето на контейнерите.</value>
+  </data>
+  <data name="Film_ErrContained" xml:space="preserve">
+    <value>Антивирусът е изолирал вградения ffmpeg (например „Auto-Containment“ на COMODO): той работи, но файловете му отиват в изолацията на антивируса (C:\VTRoot), а не там, където MaxaVault ги чака. Добавете папката на MaxaVault (C:\Program Files\MaxaVault или преносимата папка) в доверените програми или в изключенията от изолацията на антивируса и опитайте пак.</value>
+  </data>
+  <data name="Pw_Lower" xml:space="preserve">
+    <value>малки букви</value>
+  </data>
+  <data name="Pw_Upper" xml:space="preserve">
+    <value>главни</value>
+  </data>
+  <data name="Pw_Digits" xml:space="preserve">
+    <value>цифри</value>
+  </data>
+  <data name="Pw_Symbols" xml:space="preserve">
+    <value>символи</value>
+  </data>
+  <data name="Pw_Other" xml:space="preserve">
+    <value>кирилица/други</value>
+  </data>
+  <data name="Pw_TimeInstant" xml:space="preserve">
+    <value>веднага</value>
+  </data>
+  <data name="Pw_TimeSec" xml:space="preserve">
+    <value>{0} сек</value>
+  </data>
+  <data name="Pw_TimeMin" xml:space="preserve">
+    <value>{0} мин</value>
+  </data>
+  <data name="Pw_TimeHour" xml:space="preserve">
+    <value>{0} ч</value>
+  </data>
+  <data name="Pw_TimeDay" xml:space="preserve">
+    <value>{0} дни</value>
+  </data>
+  <data name="Pw_TimeYear" xml:space="preserve">
+    <value>{0} години</value>
+  </data>
+  <data name="Pw_TimeHuge" xml:space="preserve">
+    <value>над милиард години</value>
+  </data>
+  <data name="Ff_Title" xml:space="preserve">
+    <value>ffmpeg за филм-контейнера</value>
+  </data>
+  <data name="Ff_Intro" xml:space="preserve">
+    <value>За филм-контейнер трябва ffmpeg – безплатна програма за видео (лиценз LGPL). Тя не е включена в MaxaVault, а самата MaxaVault не се свързва с интернет.</value>
+  </data>
+  <data name="Ff_Note" xml:space="preserve">
+    <value>MaxaVault приема само точно тази версия: файлът се проверява по контролна сума, а друга версия или подменен файл се отказва. ffmpeg, който вече е на компютъра, не се ползва (може да е друга версия или подменен).</value>
+  </data>
+  <data name="Ff_Failed" xml:space="preserve">
+    <value>Файлът не можа да се постави.</value>
+  </data>
+  <data name="Ff_Step1" xml:space="preserve">
+    <value>1. Изтеглете проверената версия на ffmpeg с браузъра (един файл, около {0}).</value>
+  </data>
+  <data name="Ff_OpenPage" xml:space="preserve">
+    <value>Отвори страницата за изтегляне</value>
+  </data>
+  <data name="Ff_Step2" xml:space="preserve">
+    <value>2. Когато изтеглянето свърши, изберете файла. MaxaVault го проверява и го слага до програмата.</value>
+  </data>
+  <data name="Ff_PickFile" xml:space="preserve">
+    <value>Избери изтегления файл…</value>
+  </data>
+  <data name="Ff_AfterOpen" xml:space="preserve">
+    <value>Изтеглянето започна в браузъра. Когато свърши, натиснете „Избери изтегления файл…“.</value>
+  </data>
+  <data name="Ff_Checking" xml:space="preserve">
+    <value>Проверка на файла…</value>
+  </data>
+  <data name="Ff_WrongFile" xml:space="preserve">
+    <value>Това не е очакваният файл на ffmpeg (контролната сума не съвпада) – може да е друга версия или подменен, затова MaxaVault няма да го ползва. Изтеглете го отново с бутона „Отвори страницата за изтегляне“.</value>
+  </data>
+  <data name="Fl_Title" xml:space="preserve">
+    <value>Криптиране на флашка</value>
+  </data>
+  <data name="Fl_Head" xml:space="preserve">
+    <value>Криптиране на цялата флашка</value>
+  </data>
+  <data name="Fl_Disk" xml:space="preserve">
+    <value>Флашка:</value>
+  </data>
+  <data name="Fl_Refresh" xml:space="preserve">
+    <value>Обнови</value>
+  </data>
+  <data name="Fl_NoDisk" xml:space="preserve">
+    <value>Няма флашка или карта с памет. Поставете и натиснете „Обнови“. Вътрешните и системните дискове никога не се показват.</value>
+  </data>
+  <data name="Fl_Portable" xml:space="preserve">
+    <value>Създай малък некриптиран дял с преносимия MaxaVault</value>
+  </data>
+  <data name="Help_FlPortable" xml:space="preserve">
+    <value>Да – флашката получава малък некриптиран дял (около 320 МБ) с MaxaVault, копиран от тази инсталация (същата версия, без интернет), и криптиран дял за всичко останало. Удобно: флашката се отваря на всеки компютър. Но издава, че е криптирана с MaxaVault. Не – криптира се цялата флашка и не остава видима следа от MaxaVault (за отваряне трябва MaxaVault на компютъра).</value>
+  </data>
+  <data name="Fl_Quick" xml:space="preserve">
+    <value>Бързо (без изтриване на старите данни)</value>
+  </data>
+  <data name="Help_FlQuick" xml:space="preserve">
+    <value>Изключено (препоръчително): първо цялата флашка се пълни със случайни данни – старите файлове се унищожават и никой не може да познае колко от флашката се ползва. Бавно (около 1–2 минути на ГБ). Включено: пише се само началото и краят – бързо, но старото съдържание остава четимо в неизползваното място, докато не се презапише.</value>
+  </data>
+  <data name="Fl_Start" xml:space="preserve">
+    <value>Криптирай флашката</value>
+  </data>
+  <data name="Fl_Confirm" xml:space="preserve">
+    <value>ВСИЧКО на {0} ще бъде изтрито. Това не може да се върне. Продължаване?</value>
+  </data>
+  <data name="Fl_Stage_partition" xml:space="preserve">
+    <value>Създаване на дяловете…</value>
+  </data>
+  <data name="Fl_Stage_copy" xml:space="preserve">
+    <value>Копиране на преносимия MaxaVault…</value>
+  </data>
+  <data name="Fl_Stage_fill" xml:space="preserve">
+    <value>Криптиране (пълнене със случайни данни)…</value>
+  </data>
+  <data name="Fl_Stage_format" xml:space="preserve">
+    <value>Форматиране на криптираната част…</value>
+  </data>
+  <data name="Fl_Done" xml:space="preserve">
+    <value>Флашката е криптирана. Отваряйте я с „Отвори“ → „Флашка…“.</value>
+  </data>
+  <data name="Fl_DonePortable" xml:space="preserve">
+    <value>Флашката е криптирана. В малкия ѝ дял е преносимият MaxaVault; криптираната част се отваря с „Отвори“ → „Флашка…“.</value>
+  </data>
+  <data name="Fl_Failed" xml:space="preserve">
+    <value>Флашката не можа да се криптира.</value>
+  </data>
+  <data name="Fl_Whole" xml:space="preserve">
+    <value>цялата флашка</value>
+  </data>
+  <data name="Fl_PartitionN" xml:space="preserve">
+    <value>дял {0} ({1})</value>
+  </data>
+  <data name="Fl_NoneToOpen" xml:space="preserve">
+    <value>Не е намерена флашка с криптирана част.</value>
+  </data>
+  <data name="Fl_UpdatePortable" xml:space="preserve">
+    <value>На флашката има по-стар преносим MaxaVault ({0}) от този ({1}). Да се обнови ли преносимата версия на флашката?</value>
+  </data>
+  <data name="Fl_Updated" xml:space="preserve">
+    <value>Преносимата версия на флашката е обновена.</value>
+  </data>
+  <data name="Fl_UpdateFailed" xml:space="preserve">
+    <value>Преносимата версия не можа да се обнови.</value>
+  </data>
+  <data name="Item_Flash" xml:space="preserve">
+    <value>Флашка ({0})</value>
+  </data>
+  <data name="Btn_Flash" xml:space="preserve">
+    <value>Флашка…</value>
+  </data>
+  <data name="Kind_Flash" xml:space="preserve">
+    <value>Цяла флашка</value>
+  </data>
+  <data name="Help_KindFlash" xml:space="preserve">
+    <value>Криптира цялата флашка или карта с памет (всичко на нея се изтрива). Избирате дали да има малък некриптиран дял с преносимия MaxaVault. Отваря се като всеки контейнер – „Отвори“ → „Флашка…“ – и със самия VeraCrypt.</value>
+  </data>
+  <data name="Fl_HiddenPercent" xml:space="preserve">
+    <value>Размер на скрития (дял от криптираната част):</value>
+  </data>
+  <data name="Fl_Stage_recovery" xml:space="preserve">
+    <value>Записване на ключа(овете) за възстановяване…</value>
+  </data>
+  <data name="Fl_Stage_decoy" xml:space="preserve">
+    <value>Отваряне на външната част със защита…</value>
+  </data>
+  <data name="Pw_Stats2" xml:space="preserve">
+    <value>{0} знака · {1}</value>
+  </data>
+  <data name="Pw_CrackHead" xml:space="preserve">
+    <value>Време за разбиване (средно, приблизително):</value>
+  </data>
+  <data name="Pw_CrackOneGpu" xml:space="preserve">
+    <value>1 видеокарта – {0}</value>
+  </data>
+  <data name="Pw_CrackFarm" xml:space="preserve">
+    <value>1000 видеокарти – {0}</value>
+  </data>
+  <data name="Pw_CrackState" xml:space="preserve">
+    <value>държава с огромни ресурси – {0}</value>
+  </data>
+  <data name="Pw_KeyfileNote" xml:space="preserve">
+    <value>С ключов файл разбиването на паролата е практически невъзможно – ако ключовият файл се пази отделно от контейнера.</value>
+  </data>
+  <data name="Pw_Approx" xml:space="preserve">
+    <value>Оценката е приблизителна. Нищо въведено не се записва.</value>
+  </data>
+  <data name="Zx_StraightRows" xml:space="preserve">
+    <value>Поредица от съседни клавиши се познава лесно.</value>
+  </data>
+  <data name="Zx_ShortKeyboard" xml:space="preserve">
+    <value>Кратки поредици от клавиши се познават лесно.</value>
+  </data>
+  <data name="Zx_LongerKeyboard" xml:space="preserve">
+    <value>Ако ползвате поредица от клавиши – по-дълга и с повече завои.</value>
+  </data>
+  <data name="Zx_RepeatsPattern" xml:space="preserve">
+    <value>Повторения като „абвабвабв“ са само малко по-трудни от „абв“.</value>
+  </data>
+  <data name="Zx_RepeatsChar" xml:space="preserve">
+    <value>Повторения като „ааа“ се познават лесно.</value>
+  </data>
+  <data name="Zx_AvoidRepeats" xml:space="preserve">
+    <value>Избягвайте повторени думи и знаци.</value>
+  </data>
+  <data name="Zx_Sequences" xml:space="preserve">
+    <value>Поредици като abc или 6543 се познават лесно.</value>
+  </data>
+  <data name="Zx_AvoidSequences" xml:space="preserve">
+    <value>Избягвайте поредици.</value>
+  </data>
+  <data name="Zx_RecentYears" xml:space="preserve">
+    <value>Последните години се познават лесно.</value>
+  </data>
+  <data name="Zx_AvoidRecentYears" xml:space="preserve">
+    <value>Избягвайте последните години.</value>
+  </data>
+  <data name="Zx_AvoidYearsYou" xml:space="preserve">
+    <value>Избягвайте години, свързани с вас.</value>
+  </data>
+  <data name="Zx_AvoidDates" xml:space="preserve">
+    <value>Избягвайте дати и години, свързани с вас.</value>
+  </data>
+  <data name="Zx_Dates" xml:space="preserve">
+    <value>Датите често се познават лесно.</value>
+  </data>
+  <data name="Zx_Top10" xml:space="preserve">
+    <value>Това е една от 10-те най-чести пароли.</value>
+  </data>
+  <data name="Zx_Top100" xml:space="preserve">
+    <value>Това е една от 100-те най-чести пароли.</value>
+  </data>
+  <data name="Zx_VeryCommon" xml:space="preserve">
+    <value>Това е много честа парола.</value>
+  </data>
+  <data name="Zx_SimilarCommon" xml:space="preserve">
+    <value>Това прилича на често използвана парола.</value>
+  </data>
+  <data name="Zx_SingleWord" xml:space="preserve">
+    <value>Една дума сама по себе си се познава лесно.</value>
+  </data>
+  <data name="Zx_NamesAlone" xml:space="preserve">
+    <value>Имена и фамилии сами по себе си се познават лесно.</value>
+  </data>
+  <data name="Zx_CommonNames" xml:space="preserve">
+    <value>Честите имена и фамилии се познават лесно.</value>
+  </data>
+  <data name="Zx_FewWords" xml:space="preserve">
+    <value>Ползвайте няколко думи, избягвайте известни изрази.</value>
+  </data>
+  <data name="Zx_NoNeedSymbols" xml:space="preserve">
+    <value>Не са нужни символи, цифри или главни букви – дължината е по-важна.</value>
+  </data>
+  <data name="Zx_AddWords" xml:space="preserve">
+    <value>Добавете още една-две думи – редките думи са по-добри.</value>
+  </data>
+  <data name="Zx_Capitalization" xml:space="preserve">
+    <value>Главните букви не помагат много.</value>
+  </data>
+  <data name="Zx_AllUpper" xml:space="preserve">
+    <value>Само главни букви е почти толкова лесно, колкото само малки.</value>
+  </data>
+  <data name="Zx_Reversed" xml:space="preserve">
+    <value>Думи наобратно не са много по-трудни за познаване.</value>
+  </data>
+  <data name="Zx_Substitutions" xml:space="preserve">
+    <value>Предвидими замени като „@“ вместо „а“ не помагат много.</value>
+  </data>
+</root>

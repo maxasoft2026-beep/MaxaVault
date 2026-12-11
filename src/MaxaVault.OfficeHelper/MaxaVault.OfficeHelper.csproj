@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Помощник за Excel/Word БЕЗ админ права (Office с обикновени права не се вижда от програма с админ права).
+    Без прозорец (WinExe без форми). Пуска се от MaxaVault, докато има отворен контейнер.
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <AssemblyName>MaxaVault.OfficeHelper</AssemblyName>
+    <ApplicationIcon>..\MaxaVault.App\Assets\maxavault.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MaxaVault.Core\MaxaVault.Core.csproj" />
+    <ProjectReference Include="..\MaxaVault.Office\MaxaVault.Office.csproj" />
+  </ItemGroup>
+
+</Project>

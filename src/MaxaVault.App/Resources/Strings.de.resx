@@ -1,0 +1,1039 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Английски текстове (по подразбиране). Всеки ключ трябва да има превод в Strings.bg.resx. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>MaxaVault</value>
+  </data>
+  <data name="Menu_Settings" xml:space="preserve">
+    <value>Einstellungen</value>
+  </data>
+  <data name="Menu_Help" xml:space="preserve">
+    <value>Hilfe</value>
+  </data>
+  <data name="Menu_RemoveFromList" xml:space="preserve">
+    <value>Aus der Liste entfernen</value>
+  </data>
+  <data name="Btn_Open" xml:space="preserve">
+    <value>Öffnen</value>
+  </data>
+  <data name="Btn_Close" xml:space="preserve">
+    <value>Schließen</value>
+  </data>
+  <data name="Btn_NewContainer" xml:space="preserve">
+    <value>Neuer Container</value>
+  </data>
+  <data name="Btn_Panic" xml:space="preserve">
+    <value>PANIK</value>
+  </data>
+  <data name="Btn_Browse" xml:space="preserve">
+    <value>Durchsuchen…</value>
+  </data>
+  <data name="Btn_AddKeyfile" xml:space="preserve">
+    <value>Hinzufügen…</value>
+  </data>
+  <data name="Btn_Cancel" xml:space="preserve">
+    <value>Abbrechen</value>
+  </data>
+  <data name="Btn_Save" xml:space="preserve">
+    <value>Speichern</value>
+  </data>
+  <data name="List_Empty" xml:space="preserve">
+    <value>Keine Container. Klicken Sie auf „Öffnen“. Das Programm merkt sich nach dem Beenden keine Container.</value>
+  </data>
+  <data name="Lang_Label" xml:space="preserve">
+    <value>Sprache:</value>
+  </data>
+  <data name="Status_Version" xml:space="preserve">
+    <value>Version {0} {1}</value>
+  </data>
+  <data name="Kind_Closed" xml:space="preserve">
+    <value>Geschlossen</value>
+  </data>
+  <data name="Kind_Normal" xml:space="preserve">
+    <value>Geöffnet</value>
+  </data>
+  <data name="Kind_Hidden" xml:space="preserve">
+    <value>Geöffnet (versteckt)</value>
+  </data>
+  <data name="Err_NoDriver" xml:space="preserve">
+    <value>Der Verschlüsselungstreiber wurde nicht gefunden. Bitte installieren Sie MaxaVault neu.</value>
+  </data>
+  <data name="Err_SettingsSave" xml:space="preserve">
+    <value>Die Einstellungen konnten nicht gespeichert werden.</value>
+  </data>
+  <data name="Ask_ForceClose" xml:space="preserve">
+    <value>Auf Laufwerk {0} sind Dateien oder Programme geöffnet. Trotzdem schließen? Nicht gespeicherte Änderungen gehen verloren.</value>
+  </data>
+  <data name="Err_CloseFailed" xml:space="preserve">
+    <value>Der Container konnte nicht geschlossen werden (Code {0}).</value>
+  </data>
+  <data name="Info_WizardLater" xml:space="preserve">
+    <value>Der Assistent für neue Container kommt in der nächsten Version.</value>
+  </data>
+  <data name="Ask_CloseOnExit" xml:space="preserve">
+    <value>Es sind Container geöffnet ({0}).
+
+Ja – schließen und beenden.
+Nein – geöffnet lassen; das Programm bleibt als Symbol unten rechts, um sie beim Herunterfahren von Windows zu schließen.
+Abbrechen – zurück.</value>
+  </data>
+  <data name="Open_Title" xml:space="preserve">
+    <value>Container öffnen</value>
+  </data>
+  <data name="Open_File" xml:space="preserve">
+    <value>Container (Datei):</value>
+  </data>
+  <data name="Open_Password" xml:space="preserve">
+    <value>Passwort:</value>
+  </data>
+  <data name="Open_Keyfiles" xml:space="preserve">
+    <value>Schlüsseldateien (optional):</value>
+  </data>
+  <data name="Open_Letter" xml:space="preserve">
+    <value>Laufwerksbuchstabe:</value>
+  </data>
+  <data name="Open_ReadOnly" xml:space="preserve">
+    <value>Schreibgeschützt</value>
+  </data>
+  <data name="Open_Advanced" xml:space="preserve">
+    <value>Erweitert</value>
+  </data>
+  <data name="Open_ProtectHidden" xml:space="preserve">
+    <value>Versteckten Container schützen (verstecktes Passwort):</value>
+  </data>
+  <data name="Open_Pim" xml:space="preserve">
+    <value>PIM (nur VeraCrypt-Container):</value>
+  </data>
+  <data name="Open_Progress" xml:space="preserve">
+    <value>Wird geöffnet… (etwa 5 Sekunden, bei einem versteckten Container etwa 10)</value>
+  </data>
+  <data name="Filter_All" xml:space="preserve">
+    <value>Alle Dateien</value>
+  </data>
+  <data name="Err_FileNotFound" xml:space="preserve">
+    <value>Datei nicht gefunden.</value>
+  </data>
+  <data name="Err_NoLetter" xml:space="preserve">
+    <value>Kein freier Laufwerksbuchstabe.</value>
+  </data>
+  <data name="Err_BadPim" xml:space="preserve">
+    <value>PIM muss eine ganze Zahl sein (0 oder mehr).</value>
+  </data>
+  <data name="Err_EmptyPassword" xml:space="preserve">
+    <value>Bitte geben Sie ein Passwort ein.</value>
+  </data>
+  <data name="Err_Keyfile" xml:space="preserve">
+    <value>Die Schlüsseldatei kann nicht gelesen werden.</value>
+  </data>
+  <data name="Err_WrongPassword" xml:space="preserve">
+    <value>Falsches Passwort oder falsche Schlüsseldatei – oder die Datei ist kein Container.</value>
+  </data>
+  <data name="Err_AlreadyMounted" xml:space="preserve">
+    <value>Dieser Container ist bereits geöffnet.</value>
+  </data>
+  <data name="Err_LetterInUse" xml:space="preserve">
+    <value>Der Buchstabe ist belegt. Wählen Sie einen anderen.</value>
+  </data>
+  <data name="Err_FileInUse" xml:space="preserve">
+    <value>Die Datei wird von einem anderen Programm verwendet.</value>
+  </data>
+  <data name="Err_DriverLoad" xml:space="preserve">
+    <value>Der Verschlüsselungstreiber konnte nicht geladen werden ({0}). Container können nicht geöffnet werden.</value>
+  </data>
+  <data name="Err_DriverVersion" xml:space="preserve">
+    <value>Der Verschlüsselungstreiber hat eine nicht unterstützte Version. Bitte installieren Sie MaxaVault neu.</value>
+  </data>
+  <data name="Err_MountFailed" xml:space="preserve">
+    <value>Der Container konnte nicht geöffnet werden.</value>
+  </data>
+  <data name="Help_Panic" xml:space="preserve">
+    <value>1) Speichert und schließt die Dateien des Containers in Excel und Word (höchstens 5 s; andere Programme – ein Versuch mit Strg+S). 2) Schließt Programme zwangsweise, die noch Dateien aus dem Container offen halten. 3) Schließt alle Container. 4) Löscht temporäre Office-Kopien und Spuren, leert den Papierkorb und die Zwischenablage. Das Speichern lässt sich unter Einstellungen → Panik abschalten – dann geschieht alles sofort.</value>
+  </data>
+  <data name="Help_OpenFile" xml:space="preserve">
+    <value>Die Container-Datei. Das Programm merkt sie sich nach dem Schließen nicht und fügt sie nicht zu „Zuletzt verwendet“ von Windows hinzu.</value>
+  </data>
+  <data name="Help_Password" xml:space="preserve">
+    <value>Das Passwort des Containers. Wenn Sie das Passwort des versteckten Containers eingeben, wird der versteckte geöffnet. Das Passwort wird nicht gespeichert und direkt nach dem Öffnen aus dem Speicher gelöscht.</value>
+  </data>
+  <data name="Help_Keyfiles" xml:space="preserve">
+    <value>Wenn der Container mit einer Schlüsseldatei erstellt wurde, wählen Sie dieselbe Datei (z. B. ein Foto). Ohne sie öffnet sich der Container nicht. Doppelklick entfernt eine Datei aus der Liste. Risiko: Wird die Schlüsseldatei verändert oder geht sie verloren, kann der Container nicht geöffnet werden.</value>
+  </data>
+  <data name="Help_Letter" xml:space="preserve">
+    <value>Der Container erscheint unter diesem Buchstaben als Laufwerk in „Dieser PC“.</value>
+  </data>
+  <data name="Help_ReadOnly" xml:space="preserve">
+    <value>Dateien können angesehen, aber nicht geändert werden. Nützlich, wenn Sie nur etwas nachsehen.</value>
+  </data>
+  <data name="Help_ProtectHidden" xml:space="preserve">
+    <value>Wenn Sie den äußeren Teil (den Köder) öffnen und hineinschreiben wollen, geben Sie auch das Passwort des versteckten Containers ein – so überschreibt das Schreiben die versteckten Dateien nicht. Wenn Ihnen jemand zusieht, geben Sie es nicht ein – schreiben Sie dann einfach nicht in den äußeren Teil.</value>
+  </data>
+  <data name="Help_Pim" xml:space="preserve">
+    <value>Bei MaxaVault-Containern leer lassen. Bei einem mit VeraCrypt ohne PIM erstellten Container 0 eingeben; hat er einen PIM – dessen Zahl.</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Einstellungen</value>
+  </data>
+  <data name="Tab_General" xml:space="preserve">
+    <value>Allgemein</value>
+  </data>
+  <data name="Tab_Panic" xml:space="preserve">
+    <value>Panik</value>
+  </data>
+  <data name="Tab_Blur" xml:space="preserve">
+    <value>Unschärfe</value>
+  </data>
+  <data name="Tab_Autosave" xml:space="preserve">
+    <value>Automatisches Speichern</value>
+  </data>
+  <data name="Tab_Security" xml:space="preserve">
+    <value>Sicherheit</value>
+  </data>
+  <data name="Set_Language" xml:space="preserve">
+    <value>Programmsprache:</value>
+  </data>
+  <data name="Help_Language" xml:space="preserve">
+    <value>Die Sprache wechselt sofort, ohne Neustart. Sprachen: Englisch, Bulgarisch, Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch, Polnisch.</value>
+  </data>
+  <data name="Set_CloseOnSleep" xml:space="preserve">
+    <value>Container bei Energiesparmodus und Ruhezustand schließen</value>
+  </data>
+  <data name="Help_CloseOnSleep" xml:space="preserve">
+    <value>Beim Wechsel in den Energiesparmodus werden die Container geschlossen. Sicherer (falls jemand den Laptop mitnimmt), aber nach dem Aufwachen müssen Sie sie erneut öffnen. Nicht gespeicherte Änderungen gehen verloren.</value>
+  </data>
+  <data name="Set_AlwaysCloseOnShutdown" xml:space="preserve">
+    <value>Beim Herunterfahren oder Neustart von Windows werden die Container immer geschlossen.</value>
+  </data>
+  <data name="Set_SaveOnPanic" xml:space="preserve">
+    <value>Dateien aus dem Container vor der Panik speichern</value>
+  </data>
+  <data name="Help_SaveOnPanic" xml:space="preserve">
+    <value>Bei Panik speichert das Programm zuerst die geöffneten Dateien aus dem Container (Excel und Word – zuverlässig, andere Programme – ein Versuch), höchstens 5 Sekunden lang, und schließt dann. Ist die Option aus, schließt die Panik sofort, ohne zu speichern.</value>
+  </data>
+  <data name="Set_PanicHotkey" xml:space="preserve">
+    <value>Tastenkombination für Panik:</value>
+  </data>
+  <data name="Help_Hotkey" xml:space="preserve">
+    <value>Klicken Sie in das Feld und drücken Sie die Kombination (mit Strg, Alt oder Win). Entf löscht sie. Wenn ein anderes Programm die Kombination verwendet, werden Sie gewarnt.</value>
+  </data>
+  <data name="Set_SecureWipe" xml:space="preserve">
+    <value>Sicheres Löschen beim Leeren des Papierkorbs</value>
+  </data>
+  <data name="Help_SecureWipe" xml:space="preserve">
+    <value>Dateien im Papierkorb werden vor dem Löschen überschrieben. Langsamer. Auf einer SSD ist sicheres Löschen nicht garantiert.</value>
+  </data>
+  <data name="Set_BlurHotkey" xml:space="preserve">
+    <value>Tastenkombination für Unschärfe:</value>
+  </data>
+  <data name="Help_Blur" xml:space="preserve">
+    <value>Macht nur die Fenster mit Dateien aus dem Container unscharf – z. B. wenn jemand hinter Ihnen steht. Dieselbe Kombination macht sie wieder scharf.</value>
+  </data>
+  <data name="Set_BlurInfo" xml:space="preserve">
+    <value>Schwebende Schaltfläche: Einfachklick macht unscharf/scharf, Doppelklick – Panik.</value>
+  </data>
+  <data name="Set_Autosave" xml:space="preserve">
+    <value>Dateien aus dem Container automatisch speichern</value>
+  </data>
+  <data name="Help_Autosave" xml:space="preserve">
+    <value>Das Programm speichert die geöffneten Dateien aus dem Container an ihrem Platz im Container. Die letzten 3 Versionen jeder Datei werden aufbewahrt. Wenn Sie gerade in eine Zelle tippen, wartet es. Neue, noch nie gespeicherte Dateien werden nicht automatisch gespeichert.</value>
+  </data>
+  <data name="Set_AutosaveInterval" xml:space="preserve">
+    <value>Intervall:</value>
+  </data>
+  <data name="Set_Minutes" xml:space="preserve">
+    <value>Min.</value>
+  </data>
+  <data name="Set_DisableAutoRecover" xml:space="preserve">
+    <value>Office-AutoWiederherstellen ausschalten, solange ein Container geöffnet ist</value>
+  </data>
+  <data name="Help_AutoRecover" xml:space="preserve">
+    <value>AutoWiederherstellen von Excel und Word legt Kopien der Dateien auf Laufwerk C: ab, außerhalb des Containers. Es wird nur ausgeschaltet, solange ein Container geöffnet ist, und danach wiederhergestellt. Stattdessen arbeitet das automatische Speichern von MaxaVault.</value>
+  </data>
+  <data name="Set_ClearPagefile" xml:space="preserve">
+    <value>Auslagerungsdatei beim Herunterfahren von Windows leeren</value>
+  </data>
+  <data name="Help_Pagefile" xml:space="preserve">
+    <value>Windows schreibt manchmal Teile des Arbeitsspeichers (auch von geöffneten Dateien) in die Auslagerungsdatei auf der Festplatte. Mit dieser Option wird sie beim Herunterfahren geleert. Das Herunterfahren dauert länger (bis zu einigen Minuten).</value>
+  </data>
+  <data name="Set_CleanTraces" xml:space="preserve">
+    <value>Spuren des Containers in Windows entfernen</value>
+  </data>
+  <data name="Help_CleanTraces" xml:space="preserve">
+    <value>Entfernt Einträge zum Buchstaben des Containers und zu seinen Dateien: „Zuletzt verwendet“ von Windows und Office, Sprunglisten, Dialoge „Öffnen/Speichern“, Adressleiste, Shellbags (besuchte Ordner), Prefetch, Einträge des Mount Managers. Räumt auf, solange der Container geöffnet ist, nach dem Schließen und beim Beenden. Ihre anderen Dateien und Einträge bleiben unberührt. Miniaturansichten: Solange ein Container geöffnet ist, speichert Windows sie nicht im Cache (sie werden angezeigt, aber nicht aufbewahrt); nach dem Schließen wird der gesamte Miniatur- und Symbolcache gelöscht (Windows baut ihn neu auf; gesperrte Dateien – beim nächsten Windows-Start).</value>
+  </data>
+  <data name="Set_NoMemory" xml:space="preserve">
+    <value>Das Programm merkt sich keine Passwörter, Container oder Dateien und führt keine Protokolle. Nur diese Einstellungen werden gespeichert.</value>
+  </data>
+  <data name="Err_SameHotkey" xml:space="preserve">
+    <value>Die Tastenkombinationen für Panik und Unschärfe müssen verschieden sein.</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>Hilfe und Informationen</value>
+  </data>
+  <data name="About_Help" xml:space="preserve">
+    <value>Wählen Sie einen Container und klicken Sie auf „Öffnen“ – er erscheint als Laufwerk. „Schließen“ sperrt ihn wieder. Die rote Schaltfläche PANIK schließt alles auf einmal. Jede Einstellung hat ein (?) mit einer Erklärung.</value>
+  </data>
+  <data name="About_EngineTitle" xml:space="preserve">
+    <value>Engine und Lizenz</value>
+  </data>
+  <data name="About_Donate" xml:space="preserve">
+    <value>MaxaVault unterstützen</value>
+  </data>
+  <data name="About_DonateSoon" xml:space="preserve">
+    <value> (bald)</value>
+  </data>
+  <data name="Warn_HotkeyBusy" xml:space="preserve">
+    <value>Die Tastenkombination {0} wird von einem anderen Programm verwendet und funktioniert für MaxaVault nicht. Wählen Sie unter Einstellungen → Panik eine andere Kombination.</value>
+  </data>
+  <data name="Set_EmptyBin" xml:space="preserve">
+    <value>Papierkorb bei Panik leeren</value>
+  </data>
+  <data name="Help_EmptyBin" xml:space="preserve">
+    <value>Bei Panik wird der Windows-Papierkorb geleert (auf allen Laufwerken) – er kann gelöschte Dateien oder Kopien aus dem Container enthalten. Achtung: Alles andere im Papierkorb wird ebenfalls gelöscht.</value>
+  </data>
+  <data name="Traces_Title" xml:space="preserve">
+    <value>Spuren der Container in Windows</value>
+  </data>
+  <data name="Traces_Clean" xml:space="preserve">
+    <value>Entfernen</value>
+  </data>
+  <data name="Traces_ColKind" xml:space="preserve">
+    <value>Art</value>
+  </data>
+  <data name="Traces_ColWhat" xml:space="preserve">
+    <value>Was</value>
+  </data>
+  <data name="Traces_ColWhere" xml:space="preserve">
+    <value>Wo</value>
+  </data>
+  <data name="Traces_Scanning" xml:space="preserve">
+    <value>Suche läuft…</value>
+  </data>
+  <data name="Traces_Info" xml:space="preserve">
+    <value>Suche nach Spuren der Container-Buchstaben: {0}. Nichts wird gelöscht, bevor Sie auf „Entfernen“ klicken. Ihre anderen Dateien und Einträge bleiben unberührt.</value>
+  </data>
+  <data name="Traces_None" xml:space="preserve">
+    <value>Keine Spuren gefunden.</value>
+  </data>
+  <data name="Traces_Found" xml:space="preserve">
+    <value>Zu entfernen: {0}.</value>
+  </data>
+  <data name="Traces_FoundInfo" xml:space="preserve">
+    <value>Nur zur Information: {0} (Sprungliste eines unbekannten Programms – entfernen Sie den Eintrag manuell per Rechtsklick auf das Programm in der Taskleiste).</value>
+  </data>
+  <data name="Traces_Done" xml:space="preserve">
+    <value>Entfernt: {0}. Fehlgeschlagen: {1}.</value>
+  </data>
+  <data name="Set_ShowTraces" xml:space="preserve">
+    <value>Spuren anzeigen…</value>
+  </data>
+  <data name="Help_ShowTraces" xml:space="preserve">
+    <value>Zeigt, welche Spuren der Container jetzt in Windows vorhanden sind – auch aus früheren Sitzungen. Zuerst nur eine Liste; gelöscht wird erst nach „Entfernen“.</value>
+  </data>
+  <data name="Tray_Show" xml:space="preserve">
+    <value>Anzeigen</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Alle Container schließen und beenden</value>
+  </data>
+  <data name="Wiz_Title" xml:space="preserve">
+    <value>Neuer Container</value>
+  </data>
+  <data name="Wiz_Back" xml:space="preserve">
+    <value>Zurück</value>
+  </data>
+  <data name="Wiz_Next" xml:space="preserve">
+    <value>Weiter</value>
+  </data>
+  <data name="Wiz_Create" xml:space="preserve">
+    <value>Erstellen</value>
+  </data>
+  <data name="Wiz_Step" xml:space="preserve">
+    <value>Schritt {0} von {1}</value>
+  </data>
+  <data name="Wiz_P1" xml:space="preserve">
+    <value>Welche Art von Container?</value>
+  </data>
+  <data name="Kind_Normal_File" xml:space="preserve">
+    <value>Normale Datei</value>
+  </data>
+  <data name="Kind_Game" xml:space="preserve">
+    <value>Getarnt als Spieldaten</value>
+  </data>
+  <data name="Kind_Vhd" xml:space="preserve">
+    <value>Getarnt als Abbild einer virtuellen Festplatte</value>
+  </data>
+  <data name="Kind_Archive" xml:space="preserve">
+    <value>Getarnt als Archiv</value>
+  </data>
+  <data name="Kind_Movie" xml:space="preserve">
+    <value>Film-Container</value>
+  </data>
+  <data name="Help_KindNormal" xml:space="preserve">
+    <value>Eine gewöhnliche verschlüsselte Datei mit neutralem Namen (z. B. backup.dat). Wann: für alltägliche private Dateien auf dem eigenen Computer. Innen ist alles verschlüsselt, aber die Datei sieht wie Zufallsdaten aus – ein Fachmann kann vermuten, dass es ein Container ist. Die schnellste und einfachste Art.</value>
+  </data>
+  <data name="Help_KindMovie" xml:space="preserve">
+    <value>Eine Datei, die in jedem Player als echter Film läuft, sich aber mit MaxaVault und dem Passwort als Container öffnet. Wann: wenn die Datei auch einem genaueren Blick standhalten soll – sie läuft wirklich. Sie wählen einen echten Film – das Original bleibt unberührt, es wird eine neue .mp4-Datei erstellt (der Name muss auf .mp4 enden). Muss der Film neu kodiert werden, kann das Erstellen eine Stunde oder länger dauern. Der Film selbst ist der Köder, daher wird kein separater versteckter Container hinzugefügt. Achtung: Wenn ein anderes Programm (Editor, Konverter) den Film neu schreibt, geht der Container verloren. Wenn Sie ihn je mit VeraCrypt selbst öffnen, wählen Sie SHA-512 und PIM 1415 – sonst probiert VeraCrypt alle Algorithmen durch und das Öffnen dauert viele Minuten.</value>
+  </data>
+  <data name="Wiz_P4Film" xml:space="preserve">
+    <value>Passwort des Containers im Film</value>
+  </data>
+  <data name="Film_Source" xml:space="preserve">
+    <value>Film:</value>
+  </data>
+  <data name="Help_FilmSource" xml:space="preserve">
+    <value>Wählen Sie einen echten Film (MP4, MKV, AVI, MOV, WMV u. a. – auch H.265/HEVC, AV1, 10 Bit). Das Original wird nicht verändert. ffmpeg wird benötigt (es wird beim ersten Mal mit Ihrer Zustimmung heruntergeladen). Sie wählen, ob der Film neu kodiert wird oder seine Qualität behält. Untertitel, Kapitel und Titelangaben werden nicht übernommen. Die neue Datei erhält die Datumsangaben des Originalfilms.</value>
+  </data>
+  <data name="Film_Filter" xml:space="preserve">
+    <value>Filme</value>
+  </data>
+  <data name="Film_Probing" xml:space="preserve">
+    <value>Film wird gelesen…</value>
+  </data>
+  <data name="Film_Info" xml:space="preserve">
+    <value>Dauer {0}, Bild {1}, Größe {2}</value>
+  </data>
+  <data name="Film_ErrProbe" xml:space="preserve">
+    <value>Diese Datei kann nicht als Film gelesen werden.</value>
+  </data>
+  <data name="Film_ErrNoSource" xml:space="preserve">
+    <value>Wählen Sie einen Film.</value>
+  </data>
+  <data name="Film_ErrSameFile" xml:space="preserve">
+    <value>Die neue Datei muss sich vom Originalfilm unterscheiden.</value>
+  </data>
+  <data name="Film_ContainerSize" xml:space="preserve">
+    <value>Größe des Containers:</value>
+  </data>
+  <data name="Help_FilmContainerSize" xml:space="preserve">
+    <value>Wie viel Platz für Ihre Dateien es im Film geben soll.</value>
+  </data>
+  <data name="Film_TotalSize" xml:space="preserve">
+    <value>Gesamtgröße der Datei:</value>
+  </data>
+  <data name="Help_FilmTotalSize" xml:space="preserve">
+    <value>Wie groß die fertige Datei sein soll (das Programm macht sie genau so groß). Am glaubwürdigsten ist etwa die Größe des Originals. Was nach dem Container übrig bleibt, geht an den Film – reicht es nicht, wird der Film mit niedrigerer Bitrate neu kodiert.</value>
+  </data>
+  <data name="Film_PlanCopy" xml:space="preserve">
+    <value>Für den Film bleiben {0}. Der Film passt ohne Neukodierung – die Qualität ändert sich nicht.</value>
+  </data>
+  <data name="Film_PlanTranscode" xml:space="preserve">
+    <value>Für den Film bleiben {0}. Der Film wird neu kodiert: Video etwa {1} kbit/s (für diese Auflösung werden mindestens {2} kbit/s empfohlen).</value>
+  </data>
+  <data name="Film_WarnImpossible" xml:space="preserve">
+    <value>Für den Film bleibt nicht genug Platz. Machen Sie den Container kleiner oder die Gesamtgröße größer.</value>
+  </data>
+  <data name="Film_WarnLowQuality" xml:space="preserve">
+    <value>Achtung: Die Bitrate ist niedrig – der Film wird schlecht aussehen, was verdächtig wirken kann.</value>
+  </data>
+  <data name="Film_WarnRatio" xml:space="preserve">
+    <value>Achtung: Der Container ist ein großer Teil der Datei (über 25 %). Ein Fachmann mit einem MP4-Analysewerkzeug bemerkt die Abweichung leichter. Empfohlen sind bis zu 20 %.</value>
+  </data>
+  <data name="Film_ErrImpossible" xml:space="preserve">
+    <value>Diese Größen funktionieren nicht – siehe Hinweis oben.</value>
+  </data>
+  <data name="Film_AskContinue" xml:space="preserve">
+    <value>Trotzdem fortfahren?</value>
+  </data>
+  <data name="Film_StageTranscode" xml:space="preserve">
+    <value>Film wird neu kodiert: {0} %, noch etwa {1}. Sie können mit „Abbrechen“ anhalten.</value>
+  </data>
+  <data name="Film_StageRemux" xml:space="preserve">
+    <value>Film wird in MP4 übertragen (ohne Neukodierung): {0} %, noch etwa {1}. Sie können mit „Abbrechen“ anhalten.</value>
+  </data>
+  <data name="Film_ErrNoFfmpeg" xml:space="preserve">
+    <value>ffmpeg fehlt oder ist beschädigt – wählen Sie den Film erneut, um es herunterzuladen.</value>
+  </data>
+  <data name="Film_Done" xml:space="preserve">
+    <value>Der Film-Container ist fertig. Er läuft in einem Player wie ein gewöhnlicher Film und öffnet sich in MaxaVault mit dem Passwort.</value>
+  </data>
+  <data name="Wiz_WithHidden" xml:space="preserve">
+    <value>Mit verstecktem Container darin (Köder + echte Dateien)</value>
+  </data>
+  <data name="Help_Hidden" xml:space="preserve">
+    <value>Der Container hat zwei Passwörter. Das erste öffnet den äußeren Teil – einen Köder mit glaubwürdigen persönlichen Dateien, den Sie unter Druck zeigen können. Das zweite öffnet den versteckten Container mit den echten Dateien. Niemand kann beweisen, dass der versteckte existiert. Wann: wenn Sie jemand zwingen könnte, ein Passwort zu verraten. Risiko: Schreiben in den äußeren Teil ohne Schutz des versteckten kann die versteckten Dateien überschreiben.</value>
+  </data>
+  <data name="Wiz_HiddenNote" xml:space="preserve">
+    <value>Achtung: Schreiben in den äußeren Teil kann die versteckten Dateien überschreiben, wenn der Schutz nicht aktiv ist. Deshalb öffnet das Programm nach dem Erstellen den äußeren Teil mit Schutz – fügen Sie dann den Köder hinzu. Schreiben Sie später nur mit Schutz in den äußeren Teil („Öffnen“ → „Erweitert“).</value>
+  </data>
+  <data name="Wiz_P2" xml:space="preserve">
+    <value>Wo und unter welchem Namen?</value>
+  </data>
+  <data name="Wiz_File" xml:space="preserve">
+    <value>Container-Datei:</value>
+  </data>
+  <data name="Help_WizFile" xml:space="preserve">
+    <value>Wählen Sie einen neutralen Namen ohne Wörter wie „geheim“ oder „verschlüsselt“. Eine vorhandene Datei wird nie überschrieben.</value>
+  </data>
+  <data name="Wiz_NameIdeas" xml:space="preserve">
+    <value>Namensvorschläge:</value>
+  </data>
+  <data name="Wiz_FreeSpace" xml:space="preserve">
+    <value>Freier Speicher auf {0} – {1}</value>
+  </data>
+  <data name="Wiz_P3" xml:space="preserve">
+    <value>Wie groß?</value>
+  </data>
+  <data name="Wiz_Size" xml:space="preserve">
+    <value>Größe des Containers:</value>
+  </data>
+  <data name="Help_Size" xml:space="preserve">
+    <value>Die volle Größe wird sofort auf der Festplatte belegt. Das Programm macht die Größe „unrund“ (± bis zu 3 %), damit sie keinen Container verrät. Das Erstellen eines großen Containers dauert – die Datei wird mit Zufallsdaten gefüllt.</value>
+  </data>
+  <data name="Wiz_HiddenSize" xml:space="preserve">
+    <value>Größe des versteckten Containers:</value>
+  </data>
+  <data name="Help_HiddenSize" xml:space="preserve">
+    <value>Der versteckte liegt am Ende des Containers. Höchstens 70 % der Größe, damit Platz für den Köder bleibt.</value>
+  </data>
+  <data name="Wiz_NaturalNote" xml:space="preserve">
+    <value>Mindestens 10 MB. Die genaue Größe weicht etwas ab (natürlich, nicht rund).</value>
+  </data>
+  <data name="Wiz_P4" xml:space="preserve">
+    <value>Passwort</value>
+  </data>
+  <data name="Wiz_P4Outer" xml:space="preserve">
+    <value>Passwort des äußeren Teils (Köder)</value>
+  </data>
+  <data name="Wiz_Confirm" xml:space="preserve">
+    <value>Passwort wiederholen:</value>
+  </data>
+  <data name="Help_NewPassword" xml:space="preserve">
+    <value>Empfehlung: mindestens 20 Zeichen, z. B. ein Satz mit Ziffern. Ein vergessenes Passwort kann NICHT wiederhergestellt werden – außer mit dem Wiederherstellungsschlüssel aus dem letzten Schritt.</value>
+  </data>
+  <data name="Wiz_P5" xml:space="preserve">
+    <value>Passwort des versteckten Containers</value>
+  </data>
+  <data name="Help_HiddenPassword" xml:space="preserve">
+    <value>Anders als das Passwort des Köders. Verraten Sie dieses Passwort niemandem.</value>
+  </data>
+  <data name="Wiz_HiddenPwNote" xml:space="preserve">
+    <value>Die Schlüsseldateien aus dem vorigen Schritt gelten auch für den versteckten Container.</value>
+  </data>
+  <data name="Wiz_P6" xml:space="preserve">
+    <value>Wiederherstellungsschlüssel</value>
+  </data>
+  <data name="Wiz_MakeRecovery" xml:space="preserve">
+    <value>Wiederherstellungsschlüssel erstellen (empfohlen)</value>
+  </data>
+  <data name="Help_Recovery" xml:space="preserve">
+    <value>Wenn Sie das Passwort vergessen, legen Sie mit diesem Schlüssel ein neues fest. Der Schlüssel ist im Container selbst eingebettet und bleibt auch nach einer Passwortänderung gültig. Schreiben Sie ihn auf Papier – nicht in den Computer. Risiko: Wer das Papier und den Container findet, kommt hinein.</value>
+  </data>
+  <data name="Wiz_RecoveryMain" xml:space="preserve">
+    <value>Wiederherstellungsschlüssel – auf Papier notieren:</value>
+  </data>
+  <data name="Wiz_RecoveryOuter" xml:space="preserve">
+    <value>Schlüssel für den äußeren Teil (Köder):</value>
+  </data>
+  <data name="Wiz_RecoveryHidden" xml:space="preserve">
+    <value>Schlüssel für den versteckten Container (getrennt aufbewahren):</value>
+  </data>
+  <data name="Wiz_Written" xml:space="preserve">
+    <value>Ich habe den Schlüssel / die Schlüssel auf Papier notiert</value>
+  </data>
+  <data name="Wiz_OpenDecoy" xml:space="preserve">
+    <value>Nach dem Erstellen den äußeren Teil mit Schutz öffnen, damit ich den Köder hinzufügen kann</value>
+  </data>
+  <data name="Help_Decoy" xml:space="preserve">
+    <value>Der Köder muss benutzt aussehen: Fügen Sie persönliche Dateien glaubwürdiger Größe hinzu (Fotos, Dokumente). Gerade kennt das Programm beide Passwörter und schützt den versteckten Container, während Sie schreiben.</value>
+  </data>
+  <data name="Wiz_Working" xml:space="preserve">
+    <value>Wird erstellt…</value>
+  </data>
+  <data name="Wiz_DontClose" xml:space="preserve">
+    <value>Bitte schalten Sie den Computer nicht aus.</value>
+  </data>
+  <data name="Wiz_ErrFolder" xml:space="preserve">
+    <value>Der Ordner existiert nicht.</value>
+  </data>
+  <data name="Wiz_ErrExists" xml:space="preserve">
+    <value>Eine solche Datei existiert bereits. Wählen Sie einen anderen Namen – eine vorhandene Datei wird nie überschrieben.</value>
+  </data>
+  <data name="Wiz_ErrSize" xml:space="preserve">
+    <value>Geben Sie eine Größe von mindestens 10 MB ein.</value>
+  </data>
+  <data name="Wiz_ErrNoSpace" xml:space="preserve">
+    <value>Nicht genug Speicherplatz (frei: {0}).</value>
+  </data>
+  <data name="Wiz_ErrHiddenSize" xml:space="preserve">
+    <value>Die Größe des versteckten muss zwischen 5 MB und {0} liegen.</value>
+  </data>
+  <data name="Wiz_ErrTooLong" xml:space="preserve">
+    <value>Das Passwort ist zu lang (höchstens 128 Byte).</value>
+  </data>
+  <data name="Wiz_ErrMismatch" xml:space="preserve">
+    <value>Die beiden Passwörter stimmen nicht überein.</value>
+  </data>
+  <data name="Wiz_ErrSameAsOuter" xml:space="preserve">
+    <value>Das versteckte Passwort muss sich vom Passwort des Köders unterscheiden.</value>
+  </data>
+  <data name="Wiz_AskWeak" xml:space="preserve">
+    <value>Das Passwort ist schwach und könnte geknackt werden. Trotzdem fortfahren?</value>
+  </data>
+  <data name="Wiz_ErrWritten" xml:space="preserve">
+    <value>Bestätigen Sie, dass Sie den Schlüssel notiert haben – oder entfernen Sie das Häkchen.</value>
+  </data>
+  <data name="Strength_Weak" xml:space="preserve">
+    <value>Schwach</value>
+  </data>
+  <data name="Strength_Medium" xml:space="preserve">
+    <value>Mittel</value>
+  </data>
+  <data name="Strength_Strong" xml:space="preserve">
+    <value>Stark</value>
+  </data>
+  <data name="Strength_VeryStrong" xml:space="preserve">
+    <value>Sehr stark</value>
+  </data>
+  <data name="Wiz_StageFill" xml:space="preserve">
+    <value>Datei wird erstellt und formatiert…</value>
+  </data>
+  <data name="Wiz_StageRecovery" xml:space="preserve">
+    <value>Wiederherstellungsschlüssel wird geschrieben…</value>
+  </data>
+  <data name="Wiz_StageDecoy" xml:space="preserve">
+    <value>Äußerer Teil wird mit Schutz geöffnet…</value>
+  </data>
+  <data name="Wiz_Failed" xml:space="preserve">
+    <value>Der Container wurde nicht erstellt.</value>
+  </data>
+  <data name="Wiz_Done" xml:space="preserve">
+    <value>Der Container wurde erstellt. Öffnen Sie ihn mit „Öffnen“.</value>
+  </data>
+  <data name="Wiz_DoneDecoy" xml:space="preserve">
+    <value>Der Container wurde erstellt. Der äußere Teil ist mit Schutz geöffnet – fügen Sie den Köder hinzu und schließen Sie ihn.</value>
+  </data>
+  <data name="Help_KindGame" xml:space="preserve">
+    <value>Der Container sieht aus wie eine Spieldatendatei (z. B. textures_02.pak), und das Programm schlägt vor, ihn in den Ordner eines Spiels zu legen (Steam, Epic, C:\Games). Wann: wenn Spiele installiert sind – dort sind große unbekannte Dateien normal. Risiken: Ein Spiel-Update, eine Dateiprüfung oder das Deinstallieren des Spiels kann die unbekannte Datei löschen oder ersetzen – bewahren Sie eine Sicherungskopie auf. Ein Fachmann kann bemerken, dass die Datei nicht zum Spiel gehört.</value>
+  </data>
+  <data name="Help_KindVhd" xml:space="preserve">
+    <value>Der Container sieht aus wie das Abbild einer virtuellen Festplatte (z. B. old_laptop.vhdx) – eine alte Sicherung oder eine virtuelle Maschine. Wann: für große Container (mehrere GB), weil solche Abbilder meist groß sind. Risiken: Doppelklickt jemand auf die .vhdx, versucht Windows sie einzubinden und meldet, dass sie beschädigt ist. Ein Fachmann kann prüfen, dass darin keine echte Festplatte ist.</value>
+  </data>
+  <data name="Help_KindArchive" xml:space="preserve">
+    <value>Der Container sieht aus wie ein Archiv (z. B. photos_2019.7z). Wann: mittlere Größen, in einem Ordner mit Dokumenten oder Sicherungen. Risiken: Ein Packprogramm (7-Zip, WinRAR) meldet, das Archiv sei beschädigt – glaubwürdig für ein altes Archiv, aber eine neugierige Person kann misstrauisch werden. „Reparieren“ Sie es nie mit einem Packprogramm – das zerstört den Container.</value>
+  </data>
+  <data name="Film_ErrExtension" xml:space="preserve">
+    <value>Ein Film-Container muss die Endung .mp4 haben (innen ist es immer MP4). Eine andere Endung, z. B. .mkv, verrät die Datei bei der ersten Prüfung.</value>
+  </data>
+  <data name="Tr_Title" xml:space="preserve">
+    <value>Film neu kodieren</value>
+  </data>
+  <data name="Tr_Warning" xml:space="preserve">
+    <value>Der Film muss neu kodiert werden. Das lastet den Prozessor lange aus. Auf einem schwachen oder alten Computer (besonders einem alten Laptop mit verstaubter Kühlung) sollten Sie es besser nicht tun: Er kann überhitzen und mittendrin neu starten oder sich ausschalten.</value>
+  </data>
+  <data name="Tr_Measuring" xml:space="preserve">
+    <value>Geschwindigkeit wird mit einer kurzen Probe des Films gemessen…</value>
+  </data>
+  <data name="Tr_Measured" xml:space="preserve">
+    <value>Erwartete Zeit (gemessen auf diesem Computer mit diesem Film):</value>
+  </data>
+  <data name="Tr_MeasureFailed" xml:space="preserve">
+    <value>Die Geschwindigkeit konnte nicht gemessen werden.</value>
+  </data>
+  <data name="Tr_Fast" xml:space="preserve">
+    <value>Schnell – {0} (alle {2} Kerne, ~100 %)</value>
+  </data>
+  <data name="Tr_Balanced" xml:space="preserve">
+    <value>Ausgewogen – {0} ({1} von {2} Kernen; der Computer bleibt nutzbar)</value>
+  </data>
+  <data name="Tr_Gentle" xml:space="preserve">
+    <value>Schonend – {0} ({1} von {2} Kernen, niedrige Priorität; für alte Computer)</value>
+  </data>
+  <data name="Tr_TimeHM" xml:space="preserve">
+    <value>~{0} Std. {1} Min.</value>
+  </data>
+  <data name="Tr_TimeM" xml:space="preserve">
+    <value>~{0} Min.</value>
+  </data>
+  <data name="Tr_Note" xml:space="preserve">
+    <value>Während der Arbeit sehen Sie den Fortschritt und die verbleibende Zeit und können jederzeit anhalten. Der Originalfilm wird nicht verändert.</value>
+  </data>
+  <data name="Tr_Start" xml:space="preserve">
+    <value>Starten</value>
+  </data>
+  <data name="Help_LoadFast" xml:space="preserve">
+    <value>Nutzt den ganzen Prozessor. Kürzeste Zeit, aber der Computer ist währenddessen langsam und wird heiß. Nur für einen Computer mit guter Kühlung.</value>
+  </data>
+  <data name="Help_LoadBalanced" xml:space="preserve">
+    <value>Nutzt etwa die Hälfte des Prozessors mit niedrigerer Priorität. Dauert länger, aber Sie können weiterarbeiten. Empfohlen.</value>
+  </data>
+  <data name="Help_LoadGentle" xml:space="preserve">
+    <value>Nutzt etwa ein Viertel des Prozessors mit niedrigster Priorität. Dauert am längsten, erwärmt den Computer aber am wenigsten. Für alte Laptops.</value>
+  </data>
+  <data name="Film_WarnName" xml:space="preserve">
+    <value>Der Name enthält Wörter, die nicht zum Inhalt passen: {0}. Im Inneren ist der Film immer H.264 + AAC in MP4 – ein Werkzeug wie MediaInfo zeigt die Abweichung sofort.
+
+Diesen Namen trotzdem behalten?</value>
+  </data>
+  <data name="Set_SecureDesktop" xml:space="preserve">
+    <value>Passwörter auf einem sicheren Bildschirm eingeben</value>
+  </data>
+  <data name="Help_SecureDesktop" xml:space="preserve">
+    <value>Nach „Öffnen“ wechselt der Bildschirm zu einem separaten, geschützten Desktop (wie die UAC-Abfrage von Windows), und das Passwort wird dort eingegeben. Gewöhnliche Keylogger und Bildschirmaufnahme-Programme laufen auf Ihrem normalen Desktop und sehen es nicht. Schützt NICHT vor einem Virus mit Administratorrechten. Der Bildschirm schließt sich nach 2 Minuten von selbst.</value>
+  </data>
+  <data name="Open_SecureNote" xml:space="preserve">
+    <value>Das Passwort wird nach „Öffnen“ auf einem sicheren Bildschirm eingegeben.</value>
+  </data>
+  <data name="Open_HiddenSecureNote" xml:space="preserve">
+    <value>Das Passwort des versteckten Containers wird ebenfalls auf dem sicheren Bildschirm abgefragt.</value>
+  </data>
+  <data name="Err_SecureDesktop" xml:space="preserve">
+    <value>Der sichere Bildschirm ist nicht verfügbar – geben Sie das Passwort hier ein.</value>
+  </data>
+  <data name="Sec_Info" xml:space="preserve">
+    <value>Sicherer Bildschirm: Andere Programme sehen nicht, was Sie hier tippen. Enter – öffnen, Esc – abbrechen.</value>
+  </data>
+  <data name="Set_ClearClipboard" xml:space="preserve">
+    <value>Zwischenablage bei Panik und beim Beenden leeren</value>
+  </data>
+  <data name="Help_ClearClipboard" xml:space="preserve">
+    <value>Die Zwischenablage kann Text enthalten, der aus einer Datei im Container kopiert wurde. Sie wird bei Panik und beim Beenden des Programms geleert. Ein in ein Passwortfeld eingefügtes Passwort wird immer sofort aus der Zwischenablage entfernt. Passwortfelder lassen sich nicht kopieren.</value>
+  </data>
+  <data name="Set_CheckAntivirus" xml:space="preserve">
+    <value>Virenschutz beim Start prüfen</value>
+  </data>
+  <data name="Help_CheckAntivirus" xml:space="preserve">
+    <value>Fragt Windows, welcher Virenschutz registriert ist (Defender, Kaspersky, ESET, Avast u. a.) und ob er eingeschaltet und aktuell ist. Wenn nicht – nur eine Warnung. MaxaVault ist kein Virenschutz: Ein Keylogger oder Virus auf dem Computer sieht, was Sie tun, egal mit welchem Programm.</value>
+  </data>
+  <data name="Av_Unknown" xml:space="preserve">
+    <value>Virenschutz: kann auf diesem Windows nicht geprüft werden.</value>
+  </data>
+  <data name="Av_None" xml:space="preserve">
+    <value>Virenschutz: keiner in Windows registriert.</value>
+  </data>
+  <data name="Av_Label" xml:space="preserve">
+    <value>Virenschutz:</value>
+  </data>
+  <data name="Av_Off" xml:space="preserve">
+    <value>aus</value>
+  </data>
+  <data name="Av_Old" xml:space="preserve">
+    <value>veraltet</value>
+  </data>
+  <data name="Av_Ok" xml:space="preserve">
+    <value>an und aktuell</value>
+  </data>
+  <data name="Av_Warn" xml:space="preserve">
+    <value>Es gibt keinen eingeschalteten und aktuellen Virenschutz. Ein Keylogger oder Virus könnte Ihre Passwörter und Dateien sehen. Schalten Sie den Virenschutz ein oder aktualisieren Sie ihn, bevor Sie Container verwenden.</value>
+  </data>
+  <data name="Sig_Valid" xml:space="preserve">
+    <value>Digitale Signatur von MaxaVault: gültig.</value>
+  </data>
+  <data name="Sig_Unsigned" xml:space="preserve">
+    <value>Digitale Signatur von MaxaVault: Diese Version ist nicht signiert – eine Veränderung des Programms kann nicht erkannt werden. Laden Sie es nur von der offiziellen Website herunter.</value>
+  </data>
+  <data name="Sig_Invalid" xml:space="preserve">
+    <value>Digitale Signatur von MaxaVault: UNGÜLTIG – das Programm wurde nach dem Signieren verändert.</value>
+  </data>
+  <data name="Sig_Unknown" xml:space="preserve">
+    <value>Digitale Signatur von MaxaVault: kann nicht geprüft werden.</value>
+  </data>
+  <data name="Sig_InvalidWarn" xml:space="preserve">
+    <value>Die digitale Signatur von MaxaVault ist UNGÜLTIG – die Programmdateien wurden nach dem Signieren verändert. Geben Sie keine Passwörter ein. Laden Sie MaxaVault erneut von der offiziellen Website herunter.</value>
+  </data>
+  <data name="Wiz_KeyfileTip" xml:space="preserve">
+    <value>Für wichtige Container: Fügen Sie eine Schlüsseldatei von einem USB-Stick hinzu, den Sie getrennt aufbewahren – dann reicht das Passwort allein nicht.</value>
+  </data>
+  <data name="Wiz_KeyfileLocal" xml:space="preserve">
+    <value>Die Schlüsseldatei liegt auf diesem Computer. Sicherer ist sie auf einem USB-Stick, den Sie getrennt aufbewahren.</value>
+  </data>
+  <data name="Film_ModeKeep" xml:space="preserve">
+    <value>Ohne Neukodierung – der Film behält seine Qualität</value>
+  </data>
+  <data name="Film_ModeTranscode" xml:space="preserve">
+    <value>Mit Neukodierung – auf die von mir gewählte Gesamtgröße</value>
+  </data>
+  <data name="Help_FilmModeKeep" xml:space="preserve">
+    <value>Das Video wird unverändert in MP4 übertragen (H.264, HEVC/H.265 oder AV1) – schnell (Minuten) und verlustfrei. Die fertige Datei ist so groß wie der Film plus der Container. HEVC läuft in VLC, PotPlayer, auf Fernsehern und in Windows mit der kostenlosen HEVC-Erweiterung. Ton, den MP4 nicht aufnimmt (DTS, TrueHD), wird zu AAC; 5.1 bleibt 5.1.</value>
+  </data>
+  <data name="Help_FilmModeTranscode" xml:space="preserve">
+    <value>Der Film wird in H.264 neu kodiert, damit die fertige Datei genau die gewählte Größe hat (z. B. die des Originals). Läuft überall, dauert aber lange (etwa eine Stunde auf diesem Computer), und die Qualität ist etwas geringer.</value>
+  </data>
+  <data name="Film_ErrProbeEmpty" xml:space="preserve">
+    <value>Das eingebaute ffmpeg hat keine Daten geliefert. Möglicherweise blockiert ein Virenschutz es – erlauben Sie den MaxaVault-Ordner (ffmpeg\ffmpeg.exe und ffprobe.exe) im Virenschutz und versuchen Sie es erneut.</value>
+  </data>
+  <data name="Set_ExitOnPanic" xml:space="preserve">
+    <value>Programm nach Panik beenden</value>
+  </data>
+  <data name="Help_ExitOnPanic" xml:space="preserve">
+    <value>Nach der Panik schließt sich MaxaVault auch selbst, sodass auf dem Bildschirm nichts mehr zeigt, dass es lief. Aus – das Programm bleibt nach dem Schließen der Container geöffnet.</value>
+  </data>
+  <data name="Film_ErrContained" xml:space="preserve">
+    <value>Ihr Virenschutz hat das eingebaute ffmpeg isoliert (z. B. „Auto-Containment“ von COMODO): Es läuft, aber seine Dateien landen in der Sandbox des Virenschutzes (C:\VTRoot), nicht dort, wo MaxaVault sie braucht. Fügen Sie den MaxaVault-Ordner (C:\Program Files\MaxaVault oder den portablen Ordner) zu den vertrauenswürdigen Programmen oder den Ausnahmen der Isolierung hinzu und versuchen Sie es erneut.</value>
+  </data>
+  <data name="Pw_Lower" xml:space="preserve">
+    <value>Kleinbuchstaben</value>
+  </data>
+  <data name="Pw_Upper" xml:space="preserve">
+    <value>Großbuchstaben</value>
+  </data>
+  <data name="Pw_Digits" xml:space="preserve">
+    <value>Ziffern</value>
+  </data>
+  <data name="Pw_Symbols" xml:space="preserve">
+    <value>Sonderzeichen</value>
+  </data>
+  <data name="Pw_Other" xml:space="preserve">
+    <value>Kyrillisch/andere</value>
+  </data>
+  <data name="Pw_TimeInstant" xml:space="preserve">
+    <value>sofort</value>
+  </data>
+  <data name="Pw_TimeSec" xml:space="preserve">
+    <value>{0} s</value>
+  </data>
+  <data name="Pw_TimeMin" xml:space="preserve">
+    <value>{0} Min.</value>
+  </data>
+  <data name="Pw_TimeHour" xml:space="preserve">
+    <value>{0} Std.</value>
+  </data>
+  <data name="Pw_TimeDay" xml:space="preserve">
+    <value>{0} Tage</value>
+  </data>
+  <data name="Pw_TimeYear" xml:space="preserve">
+    <value>{0} Jahre</value>
+  </data>
+  <data name="Pw_TimeHuge" xml:space="preserve">
+    <value>über eine Milliarde Jahre</value>
+  </data>
+  <data name="Ff_Title" xml:space="preserve">
+    <value>ffmpeg für den Film-Container</value>
+  </data>
+  <data name="Ff_Intro" xml:space="preserve">
+    <value>Ein Film-Container braucht ffmpeg – ein kostenloses Videoprogramm (LGPL-Lizenz). Es ist nicht in MaxaVault enthalten, und MaxaVault selbst verbindet sich nicht mit dem Internet.</value>
+  </data>
+  <data name="Ff_Note" xml:space="preserve">
+    <value>MaxaVault akzeptiert nur genau diese Version: Die Datei wird anhand ihrer Prüfsumme kontrolliert, eine andere Version oder eine veränderte Datei wird abgelehnt. Ein bereits auf dem Computer vorhandenes ffmpeg wird nicht verwendet (es könnte eine andere Version oder verändert sein).</value>
+  </data>
+  <data name="Ff_Failed" xml:space="preserve">
+    <value>Die Datei konnte nicht eingerichtet werden.</value>
+  </data>
+  <data name="Ff_Step1" xml:space="preserve">
+    <value>1. Laden Sie die geprüfte ffmpeg-Version im Browser herunter (eine Datei, etwa {0}).</value>
+  </data>
+  <data name="Ff_OpenPage" xml:space="preserve">
+    <value>Downloadseite öffnen</value>
+  </data>
+  <data name="Ff_Step2" xml:space="preserve">
+    <value>2. Wenn der Download fertig ist, wählen Sie die Datei aus. MaxaVault prüft sie und legt sie neben das Programm.</value>
+  </data>
+  <data name="Ff_PickFile" xml:space="preserve">
+    <value>Heruntergeladene Datei auswählen…</value>
+  </data>
+  <data name="Ff_AfterOpen" xml:space="preserve">
+    <value>Der Download wurde im Browser gestartet. Wenn er fertig ist, klicken Sie auf „Heruntergeladene Datei auswählen…“.</value>
+  </data>
+  <data name="Ff_Checking" xml:space="preserve">
+    <value>Datei wird geprüft…</value>
+  </data>
+  <data name="Ff_WrongFile" xml:space="preserve">
+    <value>Das ist nicht die erwartete ffmpeg-Datei (die Prüfsumme stimmt nicht) – es könnte eine andere Version oder verändert sein, daher verwendet MaxaVault sie nicht. Laden Sie sie mit „Downloadseite öffnen“ erneut herunter.</value>
+  </data>
+  <data name="Fl_Title" xml:space="preserve">
+    <value>USB-Stick verschlüsseln</value>
+  </data>
+  <data name="Fl_Head" xml:space="preserve">
+    <value>Den ganzen USB-Stick verschlüsseln</value>
+  </data>
+  <data name="Fl_Disk" xml:space="preserve">
+    <value>USB-Stick:</value>
+  </data>
+  <data name="Fl_Refresh" xml:space="preserve">
+    <value>Aktualisieren</value>
+  </data>
+  <data name="Fl_NoDisk" xml:space="preserve">
+    <value>Kein USB-Stick und keine Speicherkarte gefunden. Stecken Sie einen ein und klicken Sie auf „Aktualisieren“. Interne und Systemlaufwerke werden nie angezeigt.</value>
+  </data>
+  <data name="Fl_Portable" xml:space="preserve">
+    <value>Kleine unverschlüsselte Partition mit portablem MaxaVault anlegen</value>
+  </data>
+  <data name="Help_FlPortable" xml:space="preserve">
+    <value>Ja – der Stick erhält eine kleine unverschlüsselte Partition (etwa 320 MB) mit MaxaVault aus dieser Installation (gleiche Version, ohne Internet) und eine verschlüsselte Partition für alles andere. Praktisch: Der Stick lässt sich an jedem Computer öffnen. Aber man sieht, dass er mit MaxaVault verschlüsselt ist. Nein – der ganze Stick wird verschlüsselt, und keine sichtbare Spur von MaxaVault bleibt (zum Öffnen wird MaxaVault auf dem Computer benötigt).</value>
+  </data>
+  <data name="Fl_Quick" xml:space="preserve">
+    <value>Schnell (alte Daten werden nicht gelöscht)</value>
+  </data>
+  <data name="Help_FlQuick" xml:space="preserve">
+    <value>Aus (empfohlen): Der ganze Stick wird zuerst mit Zufallsdaten gefüllt – alte Dateien werden vernichtet, und niemand kann erkennen, wie viel des Sticks belegt ist. Langsam (etwa 1–2 Minuten pro GB). An: Nur Anfang und Ende werden geschrieben – schnell, aber der alte Inhalt bleibt im ungenutzten Bereich lesbar, bis er überschrieben wird.</value>
+  </data>
+  <data name="Fl_Start" xml:space="preserve">
+    <value>Stick verschlüsseln</value>
+  </data>
+  <data name="Fl_Confirm" xml:space="preserve">
+    <value>ALLES auf {0} wird gelöscht. Das kann nicht rückgängig gemacht werden. Fortfahren?</value>
+  </data>
+  <data name="Fl_Stage_partition" xml:space="preserve">
+    <value>Partitionen werden erstellt…</value>
+  </data>
+  <data name="Fl_Stage_copy" xml:space="preserve">
+    <value>Portables MaxaVault wird kopiert…</value>
+  </data>
+  <data name="Fl_Stage_fill" xml:space="preserve">
+    <value>Verschlüsselung (Füllen mit Zufallsdaten)…</value>
+  </data>
+  <data name="Fl_Stage_format" xml:space="preserve">
+    <value>Verschlüsselter Teil wird formatiert…</value>
+  </data>
+  <data name="Fl_Done" xml:space="preserve">
+    <value>Der Stick ist verschlüsselt. Öffnen Sie ihn mit „Öffnen“ → „USB-Stick…“.</value>
+  </data>
+  <data name="Fl_DonePortable" xml:space="preserve">
+    <value>Der Stick ist verschlüsselt. Seine kleine Partition enthält das portable MaxaVault; den verschlüsselten Teil öffnen Sie mit „Öffnen“ → „USB-Stick…“.</value>
+  </data>
+  <data name="Fl_Failed" xml:space="preserve">
+    <value>Der Stick konnte nicht verschlüsselt werden.</value>
+  </data>
+  <data name="Fl_Whole" xml:space="preserve">
+    <value>ganzer Stick</value>
+  </data>
+  <data name="Fl_PartitionN" xml:space="preserve">
+    <value>Partition {0} ({1})</value>
+  </data>
+  <data name="Fl_NoneToOpen" xml:space="preserve">
+    <value>Kein USB-Stick mit verschlüsseltem Teil gefunden.</value>
+  </data>
+  <data name="Fl_UpdatePortable" xml:space="preserve">
+    <value>Auf dem Stick ist ein älteres portables MaxaVault ({0}) als dieses ({1}). Portable Version auf dem Stick aktualisieren?</value>
+  </data>
+  <data name="Fl_Updated" xml:space="preserve">
+    <value>Die portable Version auf dem Stick wurde aktualisiert.</value>
+  </data>
+  <data name="Fl_UpdateFailed" xml:space="preserve">
+    <value>Die portable Version konnte nicht aktualisiert werden.</value>
+  </data>
+  <data name="Item_Flash" xml:space="preserve">
+    <value>USB-Stick ({0})</value>
+  </data>
+  <data name="Btn_Flash" xml:space="preserve">
+    <value>USB-Stick…</value>
+  </data>
+  <data name="Kind_Flash" xml:space="preserve">
+    <value>Ganzer USB-Stick</value>
+  </data>
+  <data name="Help_KindFlash" xml:space="preserve">
+    <value>Verschlüsselt den ganzen USB-Stick oder die Speicherkarte (alles darauf wird gelöscht). Sie wählen, ob eine kleine unverschlüsselte Partition mit portablem MaxaVault angelegt wird. Wird wie jeder Container geöffnet – „Öffnen“ → „USB-Stick…“ – und auch mit VeraCrypt.</value>
+  </data>
+  <data name="Fl_HiddenPercent" xml:space="preserve">
+    <value>Größe des versteckten Containers (Anteil am verschlüsselten Teil):</value>
+  </data>
+  <data name="Fl_Stage_recovery" xml:space="preserve">
+    <value>Wiederherstellungsschlüssel wird geschrieben…</value>
+  </data>
+  <data name="Fl_Stage_decoy" xml:space="preserve">
+    <value>Äußerer Teil wird mit Schutz geöffnet…</value>
+  </data>
+  <data name="Pw_Stats2" xml:space="preserve">
+    <value>{0} Zeichen · {1}</value>
+  </data>
+  <data name="Pw_CrackHead" xml:space="preserve">
+    <value>Zeit zum Knacken (Durchschnitt, ungefähr):</value>
+  </data>
+  <data name="Pw_CrackOneGpu" xml:space="preserve">
+    <value>1 Grafikkarte – {0}</value>
+  </data>
+  <data name="Pw_CrackFarm" xml:space="preserve">
+    <value>1000 Grafikkarten – {0}</value>
+  </data>
+  <data name="Pw_CrackState" xml:space="preserve">
+    <value>ein Staat mit riesigen Ressourcen – {0}</value>
+  </data>
+  <data name="Pw_KeyfileNote" xml:space="preserve">
+    <value>Mit einer Schlüsseldatei ist das Knacken des Passworts praktisch unmöglich – solange die Schlüsseldatei getrennt vom Container aufbewahrt wird.</value>
+  </data>
+  <data name="Pw_Approx" xml:space="preserve">
+    <value>Die Schätzung ist ungefähr. Nichts Eingegebenes wird gespeichert.</value>
+  </data>
+  <data name="Zx_StraightRows" xml:space="preserve">
+    <value>Gerade Tastenreihen sind leicht zu erraten.</value>
+  </data>
+  <data name="Zx_ShortKeyboard" xml:space="preserve">
+    <value>Kurze Tastaturmuster sind leicht zu erraten.</value>
+  </data>
+  <data name="Zx_LongerKeyboard" xml:space="preserve">
+    <value>Verwenden Sie ein längeres Tastaturmuster mit mehr Richtungswechseln.</value>
+  </data>
+  <data name="Zx_RepeatsPattern" xml:space="preserve">
+    <value>Wiederholungen wie „abcabcabc“ sind nur wenig schwerer zu erraten als „abc“.</value>
+  </data>
+  <data name="Zx_RepeatsChar" xml:space="preserve">
+    <value>Wiederholungen wie „aaa“ sind leicht zu erraten.</value>
+  </data>
+  <data name="Zx_AvoidRepeats" xml:space="preserve">
+    <value>Vermeiden Sie wiederholte Wörter und Zeichen.</value>
+  </data>
+  <data name="Zx_Sequences" xml:space="preserve">
+    <value>Folgen wie abc oder 6543 sind leicht zu erraten.</value>
+  </data>
+  <data name="Zx_AvoidSequences" xml:space="preserve">
+    <value>Vermeiden Sie Folgen.</value>
+  </data>
+  <data name="Zx_RecentYears" xml:space="preserve">
+    <value>Jüngere Jahreszahlen sind leicht zu erraten.</value>
+  </data>
+  <data name="Zx_AvoidRecentYears" xml:space="preserve">
+    <value>Vermeiden Sie jüngere Jahreszahlen.</value>
+  </data>
+  <data name="Zx_AvoidYearsYou" xml:space="preserve">
+    <value>Vermeiden Sie Jahreszahlen, die mit Ihnen zu tun haben.</value>
+  </data>
+  <data name="Zx_AvoidDates" xml:space="preserve">
+    <value>Vermeiden Sie Daten und Jahreszahlen, die mit Ihnen zu tun haben.</value>
+  </data>
+  <data name="Zx_Dates" xml:space="preserve">
+    <value>Daten sind oft leicht zu erraten.</value>
+  </data>
+  <data name="Zx_Top10" xml:space="preserve">
+    <value>Das ist eines der 10 häufigsten Passwörter.</value>
+  </data>
+  <data name="Zx_Top100" xml:space="preserve">
+    <value>Das ist eines der 100 häufigsten Passwörter.</value>
+  </data>
+  <data name="Zx_VeryCommon" xml:space="preserve">
+    <value>Das ist ein sehr häufiges Passwort.</value>
+  </data>
+  <data name="Zx_SimilarCommon" xml:space="preserve">
+    <value>Das ähnelt einem häufig verwendeten Passwort.</value>
+  </data>
+  <data name="Zx_SingleWord" xml:space="preserve">
+    <value>Ein einzelnes Wort ist leicht zu erraten.</value>
+  </data>
+  <data name="Zx_NamesAlone" xml:space="preserve">
+    <value>Vor- und Nachnamen allein sind leicht zu erraten.</value>
+  </data>
+  <data name="Zx_CommonNames" xml:space="preserve">
+    <value>Häufige Vor- und Nachnamen sind leicht zu erraten.</value>
+  </data>
+  <data name="Zx_FewWords" xml:space="preserve">
+    <value>Verwenden Sie mehrere Wörter, vermeiden Sie bekannte Redewendungen.</value>
+  </data>
+  <data name="Zx_NoNeedSymbols" xml:space="preserve">
+    <value>Sonderzeichen, Ziffern oder Großbuchstaben sind nicht nötig – die Länge zählt mehr.</value>
+  </data>
+  <data name="Zx_AddWords" xml:space="preserve">
+    <value>Fügen Sie ein oder zwei Wörter hinzu – seltene Wörter sind besser.</value>
+  </data>
+  <data name="Zx_Capitalization" xml:space="preserve">
+    <value>Großbuchstaben helfen nicht viel.</value>
+  </data>
+  <data name="Zx_AllUpper" xml:space="preserve">
+    <value>Nur Großbuchstaben sind fast so leicht zu erraten wie nur Kleinbuchstaben.</value>
+  </data>
+  <data name="Zx_Reversed" xml:space="preserve">
+    <value>Rückwärts geschriebene Wörter sind kaum schwerer zu erraten.</value>
+  </data>
+  <data name="Zx_Substitutions" xml:space="preserve">
+    <value>Vorhersehbare Ersetzungen wie „@“ statt „a“ helfen nicht viel.</value>
+  </data>
+</root>
