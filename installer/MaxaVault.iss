@@ -104,6 +104,8 @@ Filename: "{app}\MaxaVault.exe"; Description: "{cm:LaunchApp}"; Flags: postinsta
 
 [UninstallDelete]
 Type: files; Name: "{app}\language.txt"
+; Свалените обновления и бележката за последната проверка.
+Type: filesandordirs; Name: "{app}\update"
 ; ffmpeg, изтеглен от програмата (v1.3.0+), не е от инсталатора – маха се изрично.
 Type: filesandordirs; Name: "{app}\ffmpeg"
 
@@ -117,8 +119,9 @@ var
 begin
   if CurStep = ssPostInstall then
   begin
-    // Езикът на инсталатора – за първото пускане на програмата.
-    SaveStringToFile(ExpandConstant('{app}\language.txt'), ExpandConstant('{language}'), False);
+    // Езикът на инсталатора – за първото пускане на програмата. Тихото обновяване не го сменя.
+    if not (WizardSilent and FileExists(ExpandConstant('{app}\language.txt'))) then
+      SaveStringToFile(ExpandConstant('{app}\language.txt'), ExpandConstant('{language}'), False);
     WizardForm.StatusLabel.Caption := CustomMessage('DriverStatus');
     if not Exec(ExpandConstant('{app}\MaxaVault.exe'), '--install-driver', '', SW_HIDE, ewWaitUntilTerminated, R) then
       R := -1;

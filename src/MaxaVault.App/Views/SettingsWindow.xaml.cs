@@ -17,6 +17,8 @@ public partial class SettingsWindow : Window
         CloseOnSleepBox.IsChecked = s.CloseOnSleep;
         SaveOnPanicBox.IsChecked = s.SaveOnPanic;
         ExitOnPanicBox.IsChecked = s.ExitOnPanic;
+        AutoUpdateBox.IsChecked = s.AutoUpdate;
+        UpdateLine.Visibility = App.CanInstallUpdates ? Visibility.Visible : Visibility.Collapsed;
         PanicHotkeyBox.Text = s.PanicHotkey;
         SecureWipeBox.IsChecked = s.SecureWipeRecycleBin;
         EmptyBinBox.IsChecked = s.EmptyRecycleBinOnPanic;
@@ -69,6 +71,7 @@ public partial class SettingsWindow : Window
         var s = App.Settings;
         s.Language = (string)((ComboBoxItem)LanguageBox.SelectedItem).Tag;
         s.CloseOnSleep = CloseOnSleepBox.IsChecked == true;
+        s.AutoUpdate = AutoUpdateBox.IsChecked == true;
         s.SaveOnPanic = SaveOnPanicBox.IsChecked == true;
         s.ExitOnPanic = ExitOnPanicBox.IsChecked == true;
         s.PanicHotkey = PanicHotkeyBox.Text;

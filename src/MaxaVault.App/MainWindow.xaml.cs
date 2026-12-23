@@ -213,6 +213,7 @@ public partial class MainWindow : Window
     /// </summary>
     public async void Panic()
     {
+        App.PanicUsed = true;
         PanicService.Run();
         BlurService.Unblur();
         if (!App.Settings.ExitOnPanic) { RefreshList(); return; }

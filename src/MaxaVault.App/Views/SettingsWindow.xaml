@@ -30,6 +30,10 @@
                         <CheckBox x:Name="CloseOnSleepBox" Content="{l:T Set_CloseOnSleep}" VerticalAlignment="Center"/>
                         <c:HelpMark Key="Help_CloseOnSleep"/>
                     </StackPanel>
+                    <StackPanel x:Name="UpdateLine" Style="{StaticResource Row}">
+                        <CheckBox x:Name="AutoUpdateBox" Content="{l:T Set_AutoUpdate}" VerticalAlignment="Center"/>
+                        <c:HelpMark Key="Help_AutoUpdate"/>
+                    </StackPanel>
                     <TextBlock Text="{l:T Set_AlwaysCloseOnShutdown}" Opacity="0.65" TextWrapping="Wrap"/>
                 </StackPanel>
             </TabItem>

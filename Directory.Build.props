@@ -1,7 +1,7 @@
 ﻿<Project>
   <!-- Общи настройки за всички проекти на MaxaVault. Номерът на версията се сменя само тук. -->
   <PropertyGroup>
-    <Version>1.5.3</Version>
+    <Version>1.6.0</Version>
     <Product>MaxaVault</Product>
     <Company>MaxaSoft</Company>
     <Authors>MaxaSoft</Authors>

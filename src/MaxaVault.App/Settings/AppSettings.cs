@@ -13,6 +13,8 @@ public sealed class AppSettings
     public string Language { get; set; } = "en";
     /// <summary>Затваряне на контейнерите при заспиване и хибернация (по избор).</summary>
     public bool CloseOnSleep { get; set; }
+    /// <summary>Тихо обновяване (само за инсталираната програма).</summary>
+    public bool AutoUpdate { get; set; } = true;
 
     // ---- Паника ----
     /// <summary>Запис на файловете от контейнера преди паниката (до 5 сек).</summary>

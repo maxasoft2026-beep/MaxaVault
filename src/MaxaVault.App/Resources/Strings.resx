@@ -812,7 +812,7 @@ Keep this name anyway?</value>
     <value>ffmpeg for the movie container</value>
   </data>
   <data name="Ff_Intro" xml:space="preserve">
-    <value>A movie container needs ffmpeg – a free video program (LGPL license). It is not included in MaxaVault, and MaxaVault itself does not connect to the internet.</value>
+    <value>A movie container needs ffmpeg – a free video program (LGPL license). It is not included in MaxaVault.</value>
   </data>
   <data name="Ff_Note" xml:space="preserve">
     <value>MaxaVault accepts only this exact version: the file is checked by its checksum, and a different version or a modified file is refused. An ffmpeg already on the computer is not used (it may be another version or modified).</value>
@@ -1035,5 +1035,29 @@ Keep this name anyway?</value>
   </data>
   <data name="Zx_Substitutions" xml:space="preserve">
     <value>Predictable substitutions like “@” instead of “a” do not help much.</value>
+  </data>
+  <data name="Set_AutoUpdate" xml:space="preserve">
+    <value>Update automatically</value>
+  </data>
+  <data name="Help_AutoUpdate" xml:space="preserve">
+    <value>Once a day, when MaxaVault starts, it checks maxasoft.app for a newer version. Only the name and version of the program are sent – nothing about you or your containers. The new version is downloaded in the background, its digital signature is checked, and it is installed when you exit MaxaVault with all containers closed. It is never installed while a container is open or after a panic. Turn this off if you do not want the network to see that MaxaVault is used on this computer.</value>
+  </data>
+  <data name="Btn_CheckUpdate" xml:space="preserve">
+    <value>Check for updates</value>
+  </data>
+  <data name="Upd_Checking" xml:space="preserve">
+    <value>Checking…</value>
+  </data>
+  <data name="Upd_UpToDate" xml:space="preserve">
+    <value>You have the latest version.</value>
+  </data>
+  <data name="Upd_Ready" xml:space="preserve">
+    <value>Version {0} is ready. It will be installed when you exit MaxaVault with all containers closed.</value>
+  </data>
+  <data name="Upd_Available" xml:space="preserve">
+    <value>Version {0} is available on GitHub.</value>
+  </data>
+  <data name="Upd_Failed" xml:space="preserve">
+    <value>The check did not succeed. Please try again later.</value>
   </data>
 </root>

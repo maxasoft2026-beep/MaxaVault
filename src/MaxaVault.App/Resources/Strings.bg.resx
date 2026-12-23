@@ -812,7 +812,7 @@
     <value>ffmpeg за филм-контейнера</value>
   </data>
   <data name="Ff_Intro" xml:space="preserve">
-    <value>За филм-контейнер трябва ffmpeg – безплатна програма за видео (лиценз LGPL). Тя не е включена в MaxaVault, а самата MaxaVault не се свързва с интернет.</value>
+    <value>За филм-контейнер трябва ffmpeg – безплатна програма за видео (лиценз LGPL). Тя не е включена в MaxaVault.</value>
   </data>
   <data name="Ff_Note" xml:space="preserve">
     <value>MaxaVault приема само точно тази версия: файлът се проверява по контролна сума, а друга версия или подменен файл се отказва. ffmpeg, който вече е на компютъра, не се ползва (може да е друга версия или подменен).</value>
@@ -1035,5 +1035,29 @@
   </data>
   <data name="Zx_Substitutions" xml:space="preserve">
     <value>Предвидими замени като „@“ вместо „а“ не помагат много.</value>
+  </data>
+  <data name="Set_AutoUpdate" xml:space="preserve">
+    <value>Автоматично обновяване</value>
+  </data>
+  <data name="Help_AutoUpdate" xml:space="preserve">
+    <value>Веднъж на ден, при пускане, MaxaVault проверява в maxasoft.app дали има по-нова версия. Изпращат се само името и версията на програмата – нищо за вас или за контейнерите. Новата версия се сваля на заден план, проверява се цифровият ѝ подпис и се инсталира, когато излезете от MaxaVault при затворени контейнери. Никога не се инсталира при отворен контейнер или след паника. Изключете това, ако не искате в мрежата да се вижда, че на този компютър се ползва MaxaVault.</value>
+  </data>
+  <data name="Btn_CheckUpdate" xml:space="preserve">
+    <value>Провери за обновление</value>
+  </data>
+  <data name="Upd_Checking" xml:space="preserve">
+    <value>Проверявам…</value>
+  </data>
+  <data name="Upd_UpToDate" xml:space="preserve">
+    <value>Имате последната версия.</value>
+  </data>
+  <data name="Upd_Ready" xml:space="preserve">
+    <value>Версия {0} е готова. Ще се инсталира, когато излезете от MaxaVault при затворени контейнери.</value>
+  </data>
+  <data name="Upd_Available" xml:space="preserve">
+    <value>Има версия {0} на GitHub.</value>
+  </data>
+  <data name="Upd_Failed" xml:space="preserve">
+    <value>Проверката не успя. Опитайте по-късно.</value>
   </data>
 </root>

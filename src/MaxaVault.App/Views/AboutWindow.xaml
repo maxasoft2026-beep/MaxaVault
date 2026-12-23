@@ -19,6 +19,11 @@
         <TextBlock Text="{l:T About_EngineTitle}" FontWeight="SemiBold" Margin="0,0,0,4"/>
         <TextBlock x:Name="EngineText" TextWrapping="Wrap" Opacity="0.8" FontSize="11" Margin="0,0,0,14"/>
 
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,14">
+            <Button x:Name="UpdateButton" Content="{l:T Btn_CheckUpdate}" Padding="12,5" Click="Update_Click"/>
+            <TextBlock x:Name="UpdateText" Margin="12,0,0,0" Width="240" TextWrapping="Wrap" VerticalAlignment="Center"/>
+        </StackPanel>
+
         <!-- Дискретен ред за дарения: без изскачащи прозорци и напомняния. -->
         <TextBlock Margin="0,0,0,16">
             <Hyperlink x:Name="DonateLink" Click="Donate_Click">

@@ -812,7 +812,7 @@ Tenere comunque questo nome?</value>
     <value>ffmpeg per il contenitore film</value>
   </data>
   <data name="Ff_Intro" xml:space="preserve">
-    <value>Un contenitore film richiede ffmpeg, un programma video gratuito (licenza LGPL). Non è incluso in MaxaVault e MaxaVault stesso non si collega a Internet.</value>
+    <value>Un contenitore film richiede ffmpeg, un programma video gratuito (licenza LGPL). Non è incluso in MaxaVault.</value>
   </data>
   <data name="Ff_Note" xml:space="preserve">
     <value>MaxaVault accetta solo esattamente questa versione: il file viene verificato tramite checksum e un'altra versione o un file modificato viene rifiutato. Un ffmpeg già presente sul computer non viene usato (potrebbe essere un'altra versione o modificato).</value>
@@ -1035,5 +1035,29 @@ Tenere comunque questo nome?</value>
   </data>
   <data name="Zx_Substitutions" xml:space="preserve">
     <value>Sostituzioni prevedibili come «@» al posto di «a» non aiutano molto.</value>
+  </data>
+  <data name="Set_AutoUpdate" xml:space="preserve">
+    <value>Aggiorna automaticamente</value>
+  </data>
+  <data name="Help_AutoUpdate" xml:space="preserve">
+    <value>Una volta al giorno, all’avvio, MaxaVault controlla su maxasoft.app se esiste una versione più recente. Vengono inviati solo il nome e la versione del programma, nulla su di te o sui tuoi contenitori. La nuova versione viene scaricata in background, la sua firma digitale viene verificata e viene installata quando esci da MaxaVault con tutti i contenitori chiusi. Mai con un contenitore aperto o dopo il panico. Disattiva questa opzione se non vuoi che la rete veda che MaxaVault è usato su questo computer.</value>
+  </data>
+  <data name="Btn_CheckUpdate" xml:space="preserve">
+    <value>Cerca aggiornamenti</value>
+  </data>
+  <data name="Upd_Checking" xml:space="preserve">
+    <value>Controllo…</value>
+  </data>
+  <data name="Upd_UpToDate" xml:space="preserve">
+    <value>Hai la versione più recente.</value>
+  </data>
+  <data name="Upd_Ready" xml:space="preserve">
+    <value>La versione {0} è pronta. Verrà installata quando esci da MaxaVault con tutti i contenitori chiusi.</value>
+  </data>
+  <data name="Upd_Available" xml:space="preserve">
+    <value>La versione {0} è disponibile su GitHub.</value>
+  </data>
+  <data name="Upd_Failed" xml:space="preserve">
+    <value>Il controllo non è riuscito. Riprova più tardi.</value>
   </data>
 </root>

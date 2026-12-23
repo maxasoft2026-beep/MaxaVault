@@ -3,6 +3,9 @@ using System.Windows;
 using MaxaVault.App.Localization;
 using MaxaVault.App.Settings;
 using MaxaVault.App.Views;
+using MaxaVault.Core;
+using MaxaVault.Core.Driver;
+using MaxaVault.Core.Update;
 
 namespace MaxaVault.App;
 
@@ -12,6 +15,18 @@ public partial class App : Application
     public static AppSettings Settings { get; private set; } = new();
 
     private static Mutex? _single;
+
+    /// <summary>Тихото обновяване.</summary>
+    public static Updater Updates { get; } = new(new UpdaterOptions());
+
+    /// <summary>Обновява се само инсталираната програма (има деинсталатор на Inno Setup), не преносимата.</summary>
+    public static bool CanInstallUpdates { get; } =
+        !AppSettings.IsPortable && File.Exists(Path.Combine(AppContext.BaseDirectory, "unins000.exe"));
+
+    /// <summary>След паника при изход не се пуска нищо – обновяването чака следващото затваряне.</summary>
+    public static bool PanicUsed { get; set; }
+
+    private bool _running, _windowsEnding, _selfCheck;
 
     protected override void OnStartup(StartupEventArgs e)
     {
@@ -27,6 +42,15 @@ public partial class App : Application
                 or Core.Driver.DriverSetupResult.NotOurs ? 0 : 10 + (int)r);
             return;
         }
+
+        // Проба след обновяване: зарежда се без прозорец и без да се пипа нищо; код 0 само ако е очакваната версия.
+        if (e.Args is ["--self-check", var expected])
+        {
+            // Направо изход – без събитията при затваряне: те чистят следи и затварят контейнери.
+            Environment.Exit(ProbeSelf(expected));
+            return;
+        }
+        if (CanInstallUpdates && Updates.InstallingNow()) { _selfCheck = true; Shutdown(); return; } // ще се отвори сама след това
 
         // Само един екземпляр (два биха се борили за горещите клавиши и контейнерите).
         _single = new Mutex(true, @"Local\MaxaVault.App", out bool first);
@@ -90,6 +114,41 @@ public partial class App : Application
         MainWindow = main;
         main.Show();
         _ = StartupChecksAsync(main);
+        _running = true;
+        SessionEnding += (_, _) => _windowsEnding = true;
+        if (CanInstallUpdates && Settings.AutoUpdate) _ = Task.Run(() => Updates.RunQuietAsync());
+    }
+
+    /// <summary>
+    /// Свалената нова версия се инсталира само при обикновен изход: никога при отворен контейнер, след паника
+    /// или при изключване на Windows. Драйверът не се пипа (инсталаторът не сменя вече сложен драйвер).
+    /// </summary>
+    private void ApplyUpdate()
+    {
+        if (!_running || _windowsEnding || PanicUsed || !CanInstallUpdates || Updates.ReadyVersion is null) return;
+        try
+        {
+            if (VeraCryptDriver.IsAvailable && VeraCryptDriver.GetMounted().Count > 0) return;
+            Updates.ApplyOnExit()?.Dispose();
+        }
+        catch { /* няма сигурен отговор от драйвера – не се обновява */ }
+    }
+
+    private static int ProbeSelf(string expected)
+    {
+        try
+        {
+            if (AppInfo.VersionText != expected) return 2;
+            if (!DriverService.VerifyFile(DriverService.BundledPath(AppContext.BaseDirectory))) return 3;
+            Loc.Instance.Culture = Loc.FromCode(AppSettings.Load().Language);
+            // MainWindow НЕ се създава: затварянето му затваря контейнерите. Стига, че всички части на програмата се зареждат.
+            foreach (var t in new[] { typeof(MainWindow), typeof(OpenWindow), typeof(WizardWindow), typeof(Cleanup.TraceCleaner),
+                         typeof(Office.OfficeAutomation), typeof(Media.Ffmpeg), typeof(Core.Volume.Container) })
+                System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(t.TypeHandle);
+            _ = new AboutWindow();
+            return 0;
+        }
+        catch { return 1; }
     }
 
     /// <summary>
@@ -110,11 +169,13 @@ public partial class App : Application
 
     protected override void OnExit(ExitEventArgs e)
     {
+        if (_selfCheck) { base.OnExit(e); return; }
         if (Settings.ClearClipboard) Security.ClipboardGuard.Clear();
         ForgetDialog();
         // Временно зареденият драйвер се маха (само ако няма отворени контейнери).
         try { if (Core.Driver.DriverService.LoadedTemporarily) Core.Driver.DriverService.UnloadTemporary(); }
         catch { }
+        ApplyUpdate();
         base.OnExit(e);
     }
 

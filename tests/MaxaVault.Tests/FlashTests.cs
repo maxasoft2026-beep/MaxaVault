@@ -52,6 +52,8 @@ public class FlashGuardTests
             File.WriteAllText(Path.Combine(src, "settings.json"), "{}");
             File.WriteAllText(Path.Combine(src, "language.txt"), "bg");
             File.WriteAllText(Path.Combine(src, "ffmpeg", "ffmpeg.exe"), "x");
+            Directory.CreateDirectory(Path.Combine(src, "update", "previous"));
+            File.WriteAllText(Path.Combine(src, "update", "previous", "MaxaVault.exe"), "x");
             FlashEncryptor.CopyPortable(src, dst);
             string mv = Path.Combine(dst, "MaxaVault");
             Assert.True(File.Exists(Path.Combine(mv, "MaxaVault.exe")));
@@ -60,6 +62,7 @@ public class FlashGuardTests
             Assert.False(File.Exists(Path.Combine(mv, "settings.json")));
             Assert.False(File.Exists(Path.Combine(mv, "language.txt")));
             Assert.False(Directory.Exists(Path.Combine(mv, "ffmpeg")));
+            Assert.False(Directory.Exists(Path.Combine(mv, "update")));
         }
         finally
         {

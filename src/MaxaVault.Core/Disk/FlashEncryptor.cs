@@ -32,7 +32,7 @@ public static class FlashEncryptor
 
     /// <summary>Файлове от папката на програмата, които НЕ се копират на флашката.</summary>
     private static readonly string[] SkipFiles = ["settings.json", "office_state.json", "language.txt", "portable.txt"];
-    private static readonly string[] SkipDirs = ["ffmpeg"];
+    private static readonly string[] SkipDirs = ["ffmpeg", "update"]; // update – свалените обновления на инсталираната програма
 
     /// <summary>Може ли дискът да се криптира (иначе – причината).</summary>
     public static string? Refuse(DiskInfo? d, bool allowVirtual = false)
@@ -213,6 +213,6 @@ public static class FlashEncryptor
 
     private static long DirSize(string dir) =>
         Directory.EnumerateFiles(dir, "*", SearchOption.AllDirectories)
-            .Where(f => !f.Contains(Path.DirectorySeparatorChar + "ffmpeg" + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase))
+            .Where(f => !SkipDirs.Contains(Path.GetRelativePath(dir, f).Split(Path.DirectorySeparatorChar)[0], StringComparer.OrdinalIgnoreCase))
             .Sum(f => new FileInfo(f).Length);
 }
