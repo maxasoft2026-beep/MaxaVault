@@ -28,7 +28,7 @@ public sealed class ContainerItem
 
     public static string FormatSize(long bytes)
     {
-        string[] u = Loc.Instance.Culture.TwoLetterISOLanguageName == "bg"
+        string[] u = Loc.Instance.Culture.TwoLetterISOLanguageName is "bg" or "ru"
             ? ["Б", "КБ", "МБ", "ГБ", "ТБ"] : ["B", "KB", "MB", "GB", "TB"];
         double v = bytes;
         int i = 0;

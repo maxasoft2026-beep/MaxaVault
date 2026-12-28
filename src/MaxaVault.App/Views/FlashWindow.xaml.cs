@@ -43,8 +43,12 @@ public partial class FlashWindow : Window
         Key2Label.Visibility = Key2.Visibility = HasHidden ? Visibility.Visible : Visibility.Collapsed;
     }
 
-    private void Recovery_Changed(object sender, RoutedEventArgs e) =>
-        RecoveryPanel.Visibility = HasRecovery ? Visibility.Visible : Visibility.Collapsed;
+    private void Recovery_Changed(object sender, RoutedEventArgs e)
+    {
+        // Отметката е включена още в XAML – събитието идва, преди панелът да е създаден.
+        if (RecoveryPanel != null)
+            RecoveryPanel.Visibility = HasRecovery ? Visibility.Visible : Visibility.Collapsed;
+    }
 
     private void Refresh_Click(object sender, RoutedEventArgs e) => Reload();
 

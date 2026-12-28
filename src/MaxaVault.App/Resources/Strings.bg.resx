@@ -204,7 +204,7 @@
     <value>Език на програмата:</value>
   </data>
   <data name="Help_Language" xml:space="preserve">
-    <value>Езикът се сменя веднага, без рестарт. Езици: английски, български, немски, френски, испански, италиански, португалски, полски.</value>
+    <value>Езикът се сменя веднага, без рестарт.</value>
   </data>
   <data name="Set_CloseOnSleep" xml:space="preserve">
     <value>Затваряй контейнерите при заспиване и хибернация</value>

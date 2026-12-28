@@ -10,7 +10,11 @@
                    RenderOptions.BitmapScalingMode="HighQuality"/>
             <StackPanel VerticalAlignment="Center">
                 <TextBlock Text="MaxaVault" FontSize="24" FontWeight="SemiBold"/>
-                <TextBlock x:Name="VersionText" Opacity="0.7" Margin="0,2,0,0"/>
+                <StackPanel Orientation="Horizontal" Margin="0,2,0,0">
+                    <TextBlock x:Name="VersionText" Opacity="0.7" VerticalAlignment="Center"/>
+                    <Image Source="pack://application:,,,/Assets/maxasoft-logo.png" Width="24" Height="24" Margin="8,0,0,0"
+                           RenderOptions.BitmapScalingMode="HighQuality" AutomationProperties.Name="MaxaSoft"/>
+                </StackPanel>
             </StackPanel>
         </StackPanel>
 

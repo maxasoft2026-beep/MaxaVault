@@ -1,0 +1,1063 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Английски текстове (по подразбиране). Всеки ключ трябва да има превод в Strings.bg.resx. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>MaxaVault</value>
+  </data>
+  <data name="Menu_Settings" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="Menu_Help" xml:space="preserve">
+    <value>ヘルプ</value>
+  </data>
+  <data name="Menu_RemoveFromList" xml:space="preserve">
+    <value>一覧から削除</value>
+  </data>
+  <data name="Btn_Open" xml:space="preserve">
+    <value>開く</value>
+  </data>
+  <data name="Btn_Close" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="Btn_NewContainer" xml:space="preserve">
+    <value>新しいコンテナ</value>
+  </data>
+  <data name="Btn_Panic" xml:space="preserve">
+    <value>パニック</value>
+  </data>
+  <data name="Btn_Browse" xml:space="preserve">
+    <value>参照…</value>
+  </data>
+  <data name="Btn_AddKeyfile" xml:space="preserve">
+    <value>追加…</value>
+  </data>
+  <data name="Btn_Cancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="Btn_Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="List_Empty" xml:space="preserve">
+    <value>コンテナはありません。「開く」を押してください。プログラムは終了後にコンテナを記憶しません。</value>
+  </data>
+  <data name="Lang_Label" xml:space="preserve">
+    <value>言語:</value>
+  </data>
+  <data name="Status_Version" xml:space="preserve">
+    <value>バージョン {0} {1}</value>
+  </data>
+  <data name="Kind_Closed" xml:space="preserve">
+    <value>閉じています</value>
+  </data>
+  <data name="Kind_Normal" xml:space="preserve">
+    <value>開いています</value>
+  </data>
+  <data name="Kind_Hidden" xml:space="preserve">
+    <value>開いています (隠し)</value>
+  </data>
+  <data name="Err_NoDriver" xml:space="preserve">
+    <value>暗号化ドライバーが見つかりません。MaxaVault を再インストールしてください。</value>
+  </data>
+  <data name="Err_SettingsSave" xml:space="preserve">
+    <value>設定を保存できませんでした。</value>
+  </data>
+  <data name="Ask_ForceClose" xml:space="preserve">
+    <value>ドライブ {0} で開いているファイルまたはプログラムがあります。強制的に閉じますか? 保存していない変更は失われます。</value>
+  </data>
+  <data name="Err_CloseFailed" xml:space="preserve">
+    <value>コンテナを閉じられませんでした (コード {0})。</value>
+  </data>
+  <data name="Info_WizardLater" xml:space="preserve">
+    <value>新しいコンテナのウィザードは次のバージョンで追加されます。</value>
+  </data>
+  <data name="Ask_CloseOnExit" xml:space="preserve">
+    <value>開いているコンテナがあります ({0})。
+
+はい – 閉じて終了します。
+いいえ – 開いたままにします。Windows のシャットダウン時に閉じるため、プログラムは右下のアイコンとして残ります。
+キャンセル – 戻ります。</value>
+  </data>
+  <data name="Open_Title" xml:space="preserve">
+    <value>コンテナを開く</value>
+  </data>
+  <data name="Open_File" xml:space="preserve">
+    <value>コンテナ (ファイル):</value>
+  </data>
+  <data name="Open_Password" xml:space="preserve">
+    <value>パスワード:</value>
+  </data>
+  <data name="Open_Keyfiles" xml:space="preserve">
+    <value>キーファイル (省略可):</value>
+  </data>
+  <data name="Open_Letter" xml:space="preserve">
+    <value>ドライブ文字:</value>
+  </data>
+  <data name="Open_ReadOnly" xml:space="preserve">
+    <value>読み取り専用</value>
+  </data>
+  <data name="Open_Advanced" xml:space="preserve">
+    <value>詳細</value>
+  </data>
+  <data name="Open_ProtectHidden" xml:space="preserve">
+    <value>隠しコンテナを保護する (隠しパスワード):</value>
+  </data>
+  <data name="Open_Pim" xml:space="preserve">
+    <value>PIM (VeraCrypt のコンテナのみ):</value>
+  </data>
+  <data name="Open_Progress" xml:space="preserve">
+    <value>開いています… (約 5 秒、隠しコンテナは約 10 秒)</value>
+  </data>
+  <data name="Filter_All" xml:space="preserve">
+    <value>すべてのファイル</value>
+  </data>
+  <data name="Err_FileNotFound" xml:space="preserve">
+    <value>ファイルが見つかりません。</value>
+  </data>
+  <data name="Err_NoLetter" xml:space="preserve">
+    <value>空いているドライブ文字がありません。</value>
+  </data>
+  <data name="Err_BadPim" xml:space="preserve">
+    <value>PIM は整数 (0 以上) で入力してください。</value>
+  </data>
+  <data name="Err_EmptyPassword" xml:space="preserve">
+    <value>パスワードを入力してください。</value>
+  </data>
+  <data name="Err_Keyfile" xml:space="preserve">
+    <value>キーファイルを読み取れません。</value>
+  </data>
+  <data name="Err_WrongPassword" xml:space="preserve">
+    <value>パスワードまたはキーファイルが違います。または、ファイルがコンテナではありません。</value>
+  </data>
+  <data name="Err_AlreadyMounted" xml:space="preserve">
+    <value>このコンテナは既に開いています。</value>
+  </data>
+  <data name="Err_LetterInUse" xml:space="preserve">
+    <value>この文字は使用中です。別の文字を選んでください。</value>
+  </data>
+  <data name="Err_FileInUse" xml:space="preserve">
+    <value>ファイルは別のプログラムで使用中です。</value>
+  </data>
+  <data name="Err_DriverLoad" xml:space="preserve">
+    <value>暗号化ドライバーを読み込めませんでした ({0})。コンテナを開けません。</value>
+  </data>
+  <data name="Err_DriverVersion" xml:space="preserve">
+    <value>暗号化ドライバーのバージョンに対応していません。MaxaVault を再インストールしてください。</value>
+  </data>
+  <data name="Err_MountFailed" xml:space="preserve">
+    <value>コンテナを開けませんでした。</value>
+  </data>
+  <data name="Help_Panic" xml:space="preserve">
+    <value>1) Excel と Word で開いているコンテナのファイルを保存して閉じます (最大 5 秒。その他のプログラムでは Ctrl+S を試みます)。2) コンテナのファイルをまだ使用しているプログラムを強制終了します。3) すべてのコンテナを閉じます。4) Office の一時コピーと痕跡を削除し、ごみ箱を空にし、クリップボードを消去します。保存は「設定」→「パニック」でオフにできます。その場合はすべてが即座に実行されます。</value>
+  </data>
+  <data name="Help_OpenFile" xml:space="preserve">
+    <value>コンテナのファイルです。プログラムは閉じた後に記憶せず、Windows の「最近使ったファイル」にも追加しません。</value>
+  </data>
+  <data name="Help_Password" xml:space="preserve">
+    <value>コンテナのパスワードです。隠しコンテナのパスワードを入力すると、隠しコンテナが開きます。パスワードは記憶されず、開いた直後にメモリから消去されます。</value>
+  </data>
+  <data name="Help_Keyfiles" xml:space="preserve">
+    <value>キーファイルを使って作成したコンテナの場合は、同じファイル (写真など) を選んでください。それがないとコンテナは開きません。ダブルクリックすると一覧からファイルを外します。リスク: キーファイルが変更されたり失われたりすると、コンテナは開けなくなります。</value>
+  </data>
+  <data name="Help_Letter" xml:space="preserve">
+    <value>コンテナはこの文字のドライブとして「PC」に表示されます。</value>
+  </data>
+  <data name="Help_ReadOnly" xml:space="preserve">
+    <value>ファイルを見ることはできますが、変更はできません。確認するだけのときに便利です。</value>
+  </data>
+  <data name="Help_ProtectHidden" xml:space="preserve">
+    <value>外側の部分 (おとり) を開いて書き込む場合は、隠しファイルが上書きされないように、隠しコンテナのパスワードも入力してください。誰かに見られているときは入力せず、外側の部分に何も書き込まないでください。</value>
+  </data>
+  <data name="Help_Pim" xml:space="preserve">
+    <value>MaxaVault のコンテナでは空のままにします。VeraCrypt で PIM なしで作成したコンテナには 0 を、PIM がある場合はその数値を入力します。</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="Tab_General" xml:space="preserve">
+    <value>全般</value>
+  </data>
+  <data name="Tab_Panic" xml:space="preserve">
+    <value>パニック</value>
+  </data>
+  <data name="Tab_Blur" xml:space="preserve">
+    <value>ぼかし</value>
+  </data>
+  <data name="Tab_Autosave" xml:space="preserve">
+    <value>自動保存</value>
+  </data>
+  <data name="Tab_Security" xml:space="preserve">
+    <value>セキュリティ</value>
+  </data>
+  <data name="Set_Language" xml:space="preserve">
+    <value>プログラムの言語:</value>
+  </data>
+  <data name="Help_Language" xml:space="preserve">
+    <value>言語は再起動なしですぐに切り替わります。</value>
+  </data>
+  <data name="Set_CloseOnSleep" xml:space="preserve">
+    <value>スリープ時と休止状態時にコンテナを閉じる</value>
+  </data>
+  <data name="Help_CloseOnSleep" xml:space="preserve">
+    <value>コンピューターがスリープに入るとコンテナが閉じられます。ノートパソコンを持ち去られた場合などに安全ですが、復帰後にもう一度開く必要があります。保存していない変更は失われます。</value>
+  </data>
+  <data name="Set_AlwaysCloseOnShutdown" xml:space="preserve">
+    <value>Windows のシャットダウン時と再起動時には、コンテナは必ず閉じられます。</value>
+  </data>
+  <data name="Set_SaveOnPanic" xml:space="preserve">
+    <value>パニックの前にコンテナのファイルを保存する</value>
+  </data>
+  <data name="Help_SaveOnPanic" xml:space="preserve">
+    <value>パニック時に、まず開いているコンテナのファイルを最大 5 秒間で保存し (Excel と Word は確実、その他のプログラムは試行のみ)、その後閉じます。オフの場合、パニックは保存せずにすぐ閉じます。</value>
+  </data>
+  <data name="Set_PanicHotkey" xml:space="preserve">
+    <value>パニックのホットキー:</value>
+  </data>
+  <data name="Help_Hotkey" xml:space="preserve">
+    <value>欄をクリックして、組み合わせ (Ctrl、Alt、Win のいずれかを含む) を押してください。Delete で消去します。別のプログラムが使用している場合は警告が表示されます。</value>
+  </data>
+  <data name="Set_SecureWipe" xml:space="preserve">
+    <value>ごみ箱を空にするときに安全に削除する</value>
+  </data>
+  <data name="Help_SecureWipe" xml:space="preserve">
+    <value>ごみ箱のファイルは削除前に上書きされます。時間がかかります。SSD では安全な削除は保証されません。</value>
+  </data>
+  <data name="Set_BlurHotkey" xml:space="preserve">
+    <value>ぼかしのホットキー:</value>
+  </data>
+  <data name="Help_Blur" xml:space="preserve">
+    <value>コンテナのファイルを表示しているウィンドウだけをぼかします。後ろに人が立ったときなどに使います。同じ組み合わせで元に戻ります。</value>
+  </data>
+  <data name="Set_BlurInfo" xml:space="preserve">
+    <value>フローティングボタン: クリックでぼかす/戻す、ダブルクリックでパニック。</value>
+  </data>
+  <data name="Set_Autosave" xml:space="preserve">
+    <value>コンテナのファイルを自動保存する</value>
+  </data>
+  <data name="Help_Autosave" xml:space="preserve">
+    <value>開いているコンテナのファイルを、コンテナ内の元の場所に保存します。各ファイルの直近 3 つのバージョンが残ります。セルに入力中の場合は待ちます。一度も保存していない新しいファイルは自動保存されません。</value>
+  </data>
+  <data name="Set_AutosaveInterval" xml:space="preserve">
+    <value>間隔:</value>
+  </data>
+  <data name="Set_Minutes" xml:space="preserve">
+    <value>分</value>
+  </data>
+  <data name="Set_DisableAutoRecover" xml:space="preserve">
+    <value>コンテナを開いている間は Office の自動回復をオフにする</value>
+  </data>
+  <data name="Help_AutoRecover" xml:space="preserve">
+    <value>Excel と Word の自動回復は、コンテナの外の C: ドライブにファイルのコピーを保存します。コンテナを開いている間だけオフになり、その後元に戻ります。代わりに MaxaVault の自動保存が働きます。</value>
+  </data>
+  <data name="Set_ClearPagefile" xml:space="preserve">
+    <value>Windows のシャットダウン時にページファイルを消去する</value>
+  </data>
+  <data name="Help_Pagefile" xml:space="preserve">
+    <value>Windows は、開いているファイルを含むメモリの一部をディスク上のページファイルに書き込むことがあります。このオプションを使うと、シャットダウン時に消去されます。シャットダウンに時間がかかるようになります (最大で数分)。</value>
+  </data>
+  <data name="Set_CleanTraces" xml:space="preserve">
+    <value>Windows に残るコンテナの痕跡を消去する</value>
+  </data>
+  <data name="Help_CleanTraces" xml:space="preserve">
+    <value>コンテナのドライブ文字とそのファイルに関する記録を削除します: Windows と Office の最近使った項目、ジャンプリスト、「開く」/「保存」ダイアログ、アドレスバー、shellbags (表示したフォルダー)、Prefetch、Mount Manager の記録。コンテナを開いている間、閉じた後、終了時に消去します。その他のファイルや記録には触れません。縮小表示: コンテナを開いている間、Windows はキャッシュに保存しません (表示はされますが残りません)。閉じた後、縮小表示とアイコンのキャッシュ全体が削除されます (Windows が作り直します。ロックされたファイルは次回の Windows 起動時に削除されます)。</value>
+  </data>
+  <data name="Set_NoMemory" xml:space="preserve">
+    <value>プログラムはパスワード、コンテナ、ファイルを記憶せず、ログも残しません。保存されるのはこれらの設定だけです。</value>
+  </data>
+  <data name="Err_SameHotkey" xml:space="preserve">
+    <value>パニックとぼかしのホットキーは別のものにしてください。</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>ヘルプと情報</value>
+  </data>
+  <data name="About_Help" xml:space="preserve">
+    <value>コンテナを選んで「開く」を押すと、ドライブとして表示されます。「閉じる」で再びロックされます。赤い「パニック」ボタンはすべてを一度に閉じます。各設定には説明付きの (?) があります。</value>
+  </data>
+  <data name="About_EngineTitle" xml:space="preserve">
+    <value>エンジンとライセンス</value>
+  </data>
+  <data name="About_Donate" xml:space="preserve">
+    <value>MaxaVault を支援する</value>
+  </data>
+  <data name="About_DonateSoon" xml:space="preserve">
+    <value> (近日公開)</value>
+  </data>
+  <data name="Warn_HotkeyBusy" xml:space="preserve">
+    <value>ホットキー {0} は別のプログラムが使用しているため、MaxaVault では動作しません。「設定」→「パニック」で別の組み合わせを選んでください。</value>
+  </data>
+  <data name="Set_EmptyBin" xml:space="preserve">
+    <value>パニック時にごみ箱を空にする</value>
+  </data>
+  <data name="Help_EmptyBin" xml:space="preserve">
+    <value>パニック時に Windows のごみ箱を (すべてのドライブで) 空にします。コンテナから削除したファイルやコピーが入っている可能性があるためです。注意: ごみ箱にあるその他のものもすべて削除されます。</value>
+  </data>
+  <data name="Traces_Title" xml:space="preserve">
+    <value>Windows に残るコンテナの痕跡</value>
+  </data>
+  <data name="Traces_Clean" xml:space="preserve">
+    <value>消去</value>
+  </data>
+  <data name="Traces_ColKind" xml:space="preserve">
+    <value>種類</value>
+  </data>
+  <data name="Traces_ColWhat" xml:space="preserve">
+    <value>内容</value>
+  </data>
+  <data name="Traces_ColWhere" xml:space="preserve">
+    <value>場所</value>
+  </data>
+  <data name="Traces_Scanning" xml:space="preserve">
+    <value>検索中…</value>
+  </data>
+  <data name="Traces_Info" xml:space="preserve">
+    <value>次のコンテナのドライブ文字の痕跡を検索しています: {0}。「消去」を押すまで何も削除されません。その他のファイルや記録には触れません。</value>
+  </data>
+  <data name="Traces_None" xml:space="preserve">
+    <value>痕跡は見つかりませんでした。</value>
+  </data>
+  <data name="Traces_Found" xml:space="preserve">
+    <value>消去の対象: {0} 件。</value>
+  </data>
+  <data name="Traces_FoundInfo" xml:space="preserve">
+    <value>参考情報のみ: {0} 件 (不明なプログラムのジャンプリスト – タスクバーでプログラムを右クリックし、手動で項目を削除してください)。</value>
+  </data>
+  <data name="Traces_Done" xml:space="preserve">
+    <value>消去済み: {0} 件。失敗: {1} 件。</value>
+  </data>
+  <data name="Set_ShowTraces" xml:space="preserve">
+    <value>痕跡を表示…</value>
+  </data>
+  <data name="Help_ShowTraces" xml:space="preserve">
+    <value>現在 Windows に残っているコンテナの痕跡を表示します (過去のセッションのものも含む)。最初は一覧だけで、削除は「消去」を押した後に行われます。</value>
+  </data>
+  <data name="Tray_Show" xml:space="preserve">
+    <value>表示</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>すべてのコンテナを閉じて終了</value>
+  </data>
+  <data name="Wiz_Title" xml:space="preserve">
+    <value>新しいコンテナ</value>
+  </data>
+  <data name="Wiz_Back" xml:space="preserve">
+    <value>戻る</value>
+  </data>
+  <data name="Wiz_Next" xml:space="preserve">
+    <value>次へ</value>
+  </data>
+  <data name="Wiz_Create" xml:space="preserve">
+    <value>作成</value>
+  </data>
+  <data name="Wiz_Step" xml:space="preserve">
+    <value>ステップ {0} / {1}</value>
+  </data>
+  <data name="Wiz_P1" xml:space="preserve">
+    <value>どの種類のコンテナにしますか?</value>
+  </data>
+  <data name="Kind_Normal_File" xml:space="preserve">
+    <value>通常のファイル</value>
+  </data>
+  <data name="Kind_Game" xml:space="preserve">
+    <value>ゲームデータに偽装</value>
+  </data>
+  <data name="Kind_Vhd" xml:space="preserve">
+    <value>仮想ディスクイメージに偽装</value>
+  </data>
+  <data name="Kind_Archive" xml:space="preserve">
+    <value>書庫ファイルに偽装</value>
+  </data>
+  <data name="Kind_Movie" xml:space="preserve">
+    <value>動画コンテナ</value>
+  </data>
+  <data name="Help_KindNormal" xml:space="preserve">
+    <value>目立たない名前の通常の暗号化ファイルです (例: backup.dat)。用途: 自分のコンピューターにある日常の個人用ファイル。中身はすべて暗号化されていますが、ファイルはランダムなデータに見えるため、専門家ならコンテナだと推測するかもしれません。最も速く簡単な種類です。</value>
+  </data>
+  <data name="Help_KindMovie" xml:space="preserve">
+    <value>どのプレーヤーでも本物の動画として再生でき、MaxaVault とパスワードを使うとコンテナとして開くファイルです。用途: 詳しく見られても怪しまれないようにしたいとき。実際に再生できます。本物の動画を選びます。元の動画には触れず、新しい .mp4 ファイルを作成します (名前の末尾は .mp4 にしてください)。再エンコードが必要な場合、作成に 1 時間以上かかることがあります。動画そのものがおとりなので、別の隠しコンテナは追加されません。注意: 別のプログラム (編集ソフト、変換ソフト) が動画を書き直すと、コンテナは失われます。VeraCrypt 本体で開く場合は、SHA-512 と PIM 1415 を選んでください。選ばないと VeraCrypt がすべてのアルゴリズムを試すため、開くのに何分もかかります。</value>
+  </data>
+  <data name="Wiz_P4Film" xml:space="preserve">
+    <value>動画内のコンテナのパスワード</value>
+  </data>
+  <data name="Film_Source" xml:space="preserve">
+    <value>動画:</value>
+  </data>
+  <data name="Help_FilmSource" xml:space="preserve">
+    <value>本物の動画を選んでください (MP4、MKV、AVI、MOV、WMV など。H.265/HEVC、AV1、10 ビットも可)。元の動画は変更されません。ffmpeg が必要です (初回に、同意を得てからダウンロードします)。再エンコードするか、画質を保つかを選べます。字幕、チャプター、タイトル情報は引き継がれません。新しいファイルには元の動画の日付が付きます。</value>
+  </data>
+  <data name="Film_Filter" xml:space="preserve">
+    <value>動画</value>
+  </data>
+  <data name="Film_Probing" xml:space="preserve">
+    <value>動画を読み取っています…</value>
+  </data>
+  <data name="Film_Info" xml:space="preserve">
+    <value>長さ {0}、フレーム {1}、サイズ {2}</value>
+  </data>
+  <data name="Film_ErrProbe" xml:space="preserve">
+    <value>このファイルは動画として読み取れません。</value>
+  </data>
+  <data name="Film_ErrNoSource" xml:space="preserve">
+    <value>動画を選んでください。</value>
+  </data>
+  <data name="Film_ErrSameFile" xml:space="preserve">
+    <value>新しいファイルは元の動画とは別のものにしてください。</value>
+  </data>
+  <data name="Film_ContainerSize" xml:space="preserve">
+    <value>コンテナのサイズ:</value>
+  </data>
+  <data name="Help_FilmContainerSize" xml:space="preserve">
+    <value>動画の中に確保する、自分のファイル用の容量です。</value>
+  </data>
+  <data name="Film_TotalSize" xml:space="preserve">
+    <value>ファイル全体のサイズ:</value>
+  </data>
+  <data name="Help_FilmTotalSize" xml:space="preserve">
+    <value>完成したファイルの大きさです (プログラムはちょうどこのサイズで作成します)。元の動画と同じくらいのサイズが最も自然です。コンテナを除いた残りが動画に使われます。足りない場合は、低いビットレートで再エンコードされます。</value>
+  </data>
+  <data name="Film_PlanCopy" xml:space="preserve">
+    <value>動画に {0} 残ります。再エンコードなしで収まり、画質は変わりません。</value>
+  </data>
+  <data name="Film_PlanTranscode" xml:space="preserve">
+    <value>動画に {0} 残ります。動画は再エンコードされます: 映像は約 {1} kbit/s (この解像度では {2} kbit/s 以上を推奨)。</value>
+  </data>
+  <data name="Film_WarnImpossible" xml:space="preserve">
+    <value>動画のための容量が足りません。コンテナを小さくするか、全体のサイズを大きくしてください。</value>
+  </data>
+  <data name="Film_WarnLowQuality" xml:space="preserve">
+    <value>警告: ビットレートが低いため、画質が悪くなり、怪しまれる可能性があります。</value>
+  </data>
+  <data name="Film_WarnRatio" xml:space="preserve">
+    <value>警告: コンテナがファイルの大きな割合 (25 % 超) を占めています。MP4 解析ツールを使う専門家に不一致を気付かれやすくなります。20 % 以下を推奨します。</value>
+  </data>
+  <data name="Film_ErrImpossible" xml:space="preserve">
+    <value>このサイズでは作成できません。上の説明を確認してください。</value>
+  </data>
+  <data name="Film_AskContinue" xml:space="preserve">
+    <value>このまま続けますか?</value>
+  </data>
+  <data name="Film_StageTranscode" xml:space="preserve">
+    <value>動画を再エンコードしています: {0} %、残り約 {1}。"キャンセル" で中止できます。</value>
+  </data>
+  <data name="Film_StageRemux" xml:space="preserve">
+    <value>動画を MP4 に移しています (再エンコードなし): {0} %、残り約 {1}。"キャンセル" で中止できます。</value>
+  </data>
+  <data name="Film_ErrNoFfmpeg" xml:space="preserve">
+    <value>ffmpeg がないか壊れています。もう一度動画を選んでダウンロードしてください。</value>
+  </data>
+  <data name="Film_Done" xml:space="preserve">
+    <value>動画コンテナができました。プレーヤーでは普通の動画として再生され、MaxaVault ではパスワードで開きます。</value>
+  </data>
+  <data name="Wiz_WithHidden" xml:space="preserve">
+    <value>中に隠しコンテナを入れる (おとり + 本物のファイル)</value>
+  </data>
+  <data name="Help_Hidden" xml:space="preserve">
+    <value>コンテナには 2 つのパスワードがあります。1 つ目は外側の部分を開きます。強要されたときに見せられる、もっともらしい個人用ファイルを入れたおとりです。2 つ目は本物のファイルが入った隠しコンテナを開きます。隠しコンテナの存在は誰にも証明できません。用途: パスワードを明かすよう強要されるおそれがあるとき。リスク: 隠しコンテナを保護せずに外側の部分へ書き込むと、隠しファイルが上書きされることがあります。</value>
+  </data>
+  <data name="Wiz_HiddenNote" xml:space="preserve">
+    <value>警告: 保護がオンでないと、外側の部分への書き込みで隠しファイルが上書きされることがあります。そのため、作成後にプログラムは外側の部分を保護付きで開きます。そのときにおとりを追加してください。その後も、外側の部分への書き込みは必ず保護付きで行ってください (「開く」→「詳細」)。</value>
+  </data>
+  <data name="Wiz_P2" xml:space="preserve">
+    <value>保存場所と名前は?</value>
+  </data>
+  <data name="Wiz_File" xml:space="preserve">
+    <value>コンテナのファイル:</value>
+  </data>
+  <data name="Help_WizFile" xml:space="preserve">
+    <value>「秘密」や「暗号化」などの言葉を含まない、目立たない名前を選んでください。既存のファイルが上書きされることはありません。</value>
+  </data>
+  <data name="Wiz_NameIdeas" xml:space="preserve">
+    <value>名前の例:</value>
+  </data>
+  <data name="Wiz_FreeSpace" xml:space="preserve">
+    <value>{0} の空き容量 – {1}</value>
+  </data>
+  <data name="Wiz_P3" xml:space="preserve">
+    <value>サイズは?</value>
+  </data>
+  <data name="Wiz_Size" xml:space="preserve">
+    <value>コンテナのサイズ:</value>
+  </data>
+  <data name="Help_Size" xml:space="preserve">
+    <value>サイズ全体がすぐにディスク上に確保されます。コンテナだと気付かれないように、プログラムは切りのよくないサイズに調整します (最大 ± 3 %)。大きなコンテナの作成には時間がかかります。ファイルがランダムなデータで埋められるためです。</value>
+  </data>
+  <data name="Wiz_HiddenSize" xml:space="preserve">
+    <value>隠しコンテナのサイズ:</value>
+  </data>
+  <data name="Help_HiddenSize" xml:space="preserve">
+    <value>隠しコンテナはコンテナの末尾に置かれます。おとりの場所を残すため、サイズの 70 % までです。</value>
+  </data>
+  <data name="Wiz_NaturalNote" xml:space="preserve">
+    <value>最小 10 MB。正確なサイズは少し異なります (自然な、切りのよくない値)。</value>
+  </data>
+  <data name="Wiz_P4" xml:space="preserve">
+    <value>パスワード</value>
+  </data>
+  <data name="Wiz_P4Outer" xml:space="preserve">
+    <value>外側の部分 (おとり) のパスワード</value>
+  </data>
+  <data name="Wiz_Confirm" xml:space="preserve">
+    <value>パスワードをもう一度入力:</value>
+  </data>
+  <data name="Help_NewPassword" xml:space="preserve">
+    <value>推奨: 20 文字以上。数字を含む文など。忘れたパスワードは復元できません。例外は、最後のステップで作る回復キーだけです。</value>
+  </data>
+  <data name="Wiz_P5" xml:space="preserve">
+    <value>隠しコンテナのパスワード</value>
+  </data>
+  <data name="Help_HiddenPassword" xml:space="preserve">
+    <value>おとりのパスワードとは別のものにしてください。このパスワードは決して誰にも教えないでください。</value>
+  </data>
+  <data name="Wiz_HiddenPwNote" xml:space="preserve">
+    <value>前のステップのキーファイルは隠しコンテナにも適用されます。</value>
+  </data>
+  <data name="Wiz_P6" xml:space="preserve">
+    <value>回復キー</value>
+  </data>
+  <data name="Wiz_MakeRecovery" xml:space="preserve">
+    <value>回復キーを作成する (推奨)</value>
+  </data>
+  <data name="Help_Recovery" xml:space="preserve">
+    <value>パスワードを忘れたときに、このキーで新しいパスワードを設定できます。キーはコンテナ自体に埋め込まれ、パスワードを変更しても有効です。コンピューターではなく紙に書いてください。リスク: 紙とコンテナの両方を見つけた人は中に入れます。</value>
+  </data>
+  <data name="Wiz_RecoveryMain" xml:space="preserve">
+    <value>回復キー – 紙に書いてください:</value>
+  </data>
+  <data name="Wiz_RecoveryOuter" xml:space="preserve">
+    <value>外側の部分 (おとり) のキー:</value>
+  </data>
+  <data name="Wiz_RecoveryHidden" xml:space="preserve">
+    <value>隠しコンテナのキー (別に保管してください):</value>
+  </data>
+  <data name="Wiz_Written" xml:space="preserve">
+    <value>キーを紙に書きました</value>
+  </data>
+  <data name="Wiz_OpenDecoy" xml:space="preserve">
+    <value>作成後、おとりを追加できるように外側の部分を保護付きで開く</value>
+  </data>
+  <data name="Help_Decoy" xml:space="preserve">
+    <value>おとりは使われているように見える必要があります。もっともらしいサイズの個人用ファイル (写真、文書) を追加してください。今はプログラムが両方のパスワードを知っているため、書き込み中も隠しコンテナが保護されます。</value>
+  </data>
+  <data name="Wiz_Working" xml:space="preserve">
+    <value>作成しています…</value>
+  </data>
+  <data name="Wiz_DontClose" xml:space="preserve">
+    <value>コンピューターの電源を切らないでください。</value>
+  </data>
+  <data name="Wiz_ErrFolder" xml:space="preserve">
+    <value>フォルダーが存在しません。</value>
+  </data>
+  <data name="Wiz_ErrExists" xml:space="preserve">
+    <value>同じ名前のファイルが既にあります。別の名前を選んでください。既存のファイルが上書きされることはありません。</value>
+  </data>
+  <data name="Wiz_ErrSize" xml:space="preserve">
+    <value>10 MB 以上のサイズを入力してください。</value>
+  </data>
+  <data name="Wiz_ErrNoSpace" xml:space="preserve">
+    <value>ディスクの空き容量が足りません (空き: {0})。</value>
+  </data>
+  <data name="Wiz_ErrHiddenSize" xml:space="preserve">
+    <value>隠しコンテナのサイズは 5 MB から {0} の間にしてください。</value>
+  </data>
+  <data name="Wiz_ErrTooLong" xml:space="preserve">
+    <value>パスワードが長すぎます (最大 128 バイト)。</value>
+  </data>
+  <data name="Wiz_ErrMismatch" xml:space="preserve">
+    <value>2 つのパスワードが一致しません。</value>
+  </data>
+  <data name="Wiz_ErrSameAsOuter" xml:space="preserve">
+    <value>隠しパスワードは、おとりのパスワードと別のものにしてください。</value>
+  </data>
+  <data name="Wiz_AskWeak" xml:space="preserve">
+    <value>パスワードが弱く、破られる可能性があります。このまま続けますか?</value>
+  </data>
+  <data name="Wiz_ErrWritten" xml:space="preserve">
+    <value>キーを書き留めたことを確認するか、チェックを外してください。</value>
+  </data>
+  <data name="Strength_Weak" xml:space="preserve">
+    <value>弱い</value>
+  </data>
+  <data name="Strength_Medium" xml:space="preserve">
+    <value>普通</value>
+  </data>
+  <data name="Strength_Strong" xml:space="preserve">
+    <value>強い</value>
+  </data>
+  <data name="Strength_VeryStrong" xml:space="preserve">
+    <value>非常に強い</value>
+  </data>
+  <data name="Wiz_StageFill" xml:space="preserve">
+    <value>ファイルを作成してフォーマットしています…</value>
+  </data>
+  <data name="Wiz_StageRecovery" xml:space="preserve">
+    <value>回復キーを書き込んでいます…</value>
+  </data>
+  <data name="Wiz_StageDecoy" xml:space="preserve">
+    <value>外側の部分を保護付きで開いています…</value>
+  </data>
+  <data name="Wiz_Failed" xml:space="preserve">
+    <value>コンテナは作成されませんでした。</value>
+  </data>
+  <data name="Wiz_Done" xml:space="preserve">
+    <value>コンテナを作成しました。「開く」で開いてください。</value>
+  </data>
+  <data name="Wiz_DoneDecoy" xml:space="preserve">
+    <value>コンテナを作成しました。外側の部分が保護付きで開いています。おとりを追加してから閉じてください。</value>
+  </data>
+  <data name="Help_KindGame" xml:space="preserve">
+    <value>コンテナはゲームのデータファイル (例: textures_02.pak) のように見え、プログラムはゲームのフォルダー (Steam、Epic、C:\Games) に置くことを提案します。用途: ゲームがインストールされている場合。大きな不明ファイルがあっても普通です。リスク: ゲームの更新、ファイルの検証、アンインストールで不明なファイルが削除されたり置き換えられたりすることがあります。バックアップを取ってください。専門家はゲームのファイルではないと気付くかもしれません。</value>
+  </data>
+  <data name="Help_KindVhd" xml:space="preserve">
+    <value>コンテナは仮想ディスクイメージ (例: old_laptop.vhdx) のように見えます。古いバックアップや仮想マシンのような外見です。用途: 大きなコンテナ (数 GB)。この種のイメージは普通大きいためです。リスク: 誰かが .vhdx をダブルクリックすると、Windows が接続を試み、破損していると表示します。専門家は中に本物のディスクがないことを確認できます。</value>
+  </data>
+  <data name="Help_KindArchive" xml:space="preserve">
+    <value>コンテナは書庫ファイル (例: photos_2019.7z) のように見えます。用途: 中くらいのサイズで、文書やバックアップのあるフォルダーに置く場合。リスク: 圧縮ソフト (7-Zip、WinRAR) は書庫が破損していると表示します。古い書庫なら自然ですが、好奇心の強い人は疑うかもしれません。圧縮ソフトで決して「修復」しないでください。コンテナが壊れます。</value>
+  </data>
+  <data name="Film_ErrExtension" xml:space="preserve">
+    <value>動画コンテナの拡張子は .mp4 にする必要があります (中身は常に MP4 です)。.mkv など別の拡張子にすると、最初の確認で見破られます。</value>
+  </data>
+  <data name="Tr_Title" xml:space="preserve">
+    <value>動画の再エンコード</value>
+  </data>
+  <data name="Tr_Warning" xml:space="preserve">
+    <value>動画を再エンコードする必要があります。長時間プロセッサに負荷がかかります。性能の低いコンピューターや古いコンピューター (特に冷却部にほこりがたまった古いノートパソコン) では行わないほうが安全です。過熱して、途中で再起動したり電源が切れたりすることがあります。</value>
+  </data>
+  <data name="Tr_Measuring" xml:space="preserve">
+    <value>動画の短い部分で速度を測定しています…</value>
+  </data>
+  <data name="Tr_Measured" xml:space="preserve">
+    <value>予想時間 (このコンピューターとこの動画で測定):</value>
+  </data>
+  <data name="Tr_MeasureFailed" xml:space="preserve">
+    <value>速度を測定できませんでした。</value>
+  </data>
+  <data name="Tr_Fast" xml:space="preserve">
+    <value>高速 – {0} ({2} コアすべて、~100 %)</value>
+  </data>
+  <data name="Tr_Balanced" xml:space="preserve">
+    <value>バランス – {0} ({2} コア中 {1} コア。コンピューターは引き続き使えます)</value>
+  </data>
+  <data name="Tr_Gentle" xml:space="preserve">
+    <value>低負荷 – {0} ({2} コア中 {1} コア、低い優先度。古いコンピューター向け)</value>
+  </data>
+  <data name="Tr_TimeHM" xml:space="preserve">
+    <value>~{0} 時間 {1} 分</value>
+  </data>
+  <data name="Tr_TimeM" xml:space="preserve">
+    <value>~{0} 分</value>
+  </data>
+  <data name="Tr_Note" xml:space="preserve">
+    <value>作業中は進行状況と残り時間が表示され、いつでも中止できます。元の動画は変更されません。</value>
+  </data>
+  <data name="Tr_Start" xml:space="preserve">
+    <value>開始</value>
+  </data>
+  <data name="Help_LoadFast" xml:space="preserve">
+    <value>プロセッサ全体を使います。最も短時間で終わりますが、その間コンピューターは遅くなり、熱くなります。冷却性能のよいコンピューターだけで使ってください。</value>
+  </data>
+  <data name="Help_LoadBalanced" xml:space="preserve">
+    <value>プロセッサの約半分を低めの優先度で使います。時間は長くなりますが、作業を続けられます。推奨。</value>
+  </data>
+  <data name="Help_LoadGentle" xml:space="preserve">
+    <value>プロセッサの約 4 分の 1 を最も低い優先度で使います。最も時間がかかりますが、コンピューターの発熱は最も少なくなります。古いノートパソコン向けです。</value>
+  </data>
+  <data name="Film_WarnName" xml:space="preserve">
+    <value>名前に内容と合わない語が含まれています: {0}。中身の動画は常に MP4 内の H.264 + AAC なので、MediaInfo のようなツールを使うと不一致がすぐに分かります。
+
+この名前のままにしますか?</value>
+  </data>
+  <data name="Set_SecureDesktop" xml:space="preserve">
+    <value>安全な画面でパスワードを入力する</value>
+  </data>
+  <data name="Help_SecureDesktop" xml:space="preserve">
+    <value>「開く」を押すと、画面が保護された別のデスクトップに切り替わり (Windows の UAC の確認と同様)、そこでパスワードを入力します。一般的なキーロガーや画面キャプチャのプログラムは通常のデスクトップで動作するため、この画面を見ることができません。管理者権限を持つウイルスからは保護できません。画面は 2 分後に自動で閉じます。</value>
+  </data>
+  <data name="Open_SecureNote" xml:space="preserve">
+    <value>パスワードは、「開く」を押した後に安全な画面で入力します。</value>
+  </data>
+  <data name="Open_HiddenSecureNote" xml:space="preserve">
+    <value>隠しコンテナのパスワードも安全な画面で入力します。</value>
+  </data>
+  <data name="Err_SecureDesktop" xml:space="preserve">
+    <value>安全な画面を利用できません。ここにパスワードを入力してください。</value>
+  </data>
+  <data name="Sec_Info" xml:space="preserve">
+    <value>安全な画面: ここに入力した内容は他のプログラムから見えません。Enter – 開く、Esc – キャンセル。</value>
+  </data>
+  <data name="Set_ClearClipboard" xml:space="preserve">
+    <value>パニック時と終了時にクリップボードを消去する</value>
+  </data>
+  <data name="Help_ClearClipboard" xml:space="preserve">
+    <value>クリップボードには、コンテナのファイルからコピーしたテキストが残っていることがあります。パニック時とプログラムの終了時に消去されます。パスワード欄に貼り付けたパスワードは、常にすぐクリップボードから削除されます。パスワード欄の内容はコピーできません。</value>
+  </data>
+  <data name="Set_CheckAntivirus" xml:space="preserve">
+    <value>起動時にウイルス対策ソフトを確認する</value>
+  </data>
+  <data name="Help_CheckAntivirus" xml:space="preserve">
+    <value>どのウイルス対策ソフトが登録されているか (Defender、Kaspersky、ESET、Avast など)、有効で最新の状態かを Windows に問い合わせます。そうでない場合は警告だけを表示します。MaxaVault はウイルス対策ソフトではありません。コンピューターにキーロガーやウイルスがあれば、どのプログラムを使っていても操作を見られます。</value>
+  </data>
+  <data name="Av_Unknown" xml:space="preserve">
+    <value>ウイルス対策: この Windows では確認できません。</value>
+  </data>
+  <data name="Av_None" xml:space="preserve">
+    <value>ウイルス対策: Windows に登録されていません。</value>
+  </data>
+  <data name="Av_Label" xml:space="preserve">
+    <value>ウイルス対策:</value>
+  </data>
+  <data name="Av_Off" xml:space="preserve">
+    <value>オフ</value>
+  </data>
+  <data name="Av_Old" xml:space="preserve">
+    <value>最新ではありません</value>
+  </data>
+  <data name="Av_Ok" xml:space="preserve">
+    <value>有効で最新の状態</value>
+  </data>
+  <data name="Av_Warn" xml:space="preserve">
+    <value>有効で最新の状態のウイルス対策ソフトがありません。キーロガーやウイルスにパスワードやファイルを見られるおそれがあります。コンテナを使う前に、ウイルス対策ソフトを有効にするか更新してください。</value>
+  </data>
+  <data name="Sig_Valid" xml:space="preserve">
+    <value>MaxaVault のデジタル署名: 有効です。</value>
+  </data>
+  <data name="Sig_Unsigned" xml:space="preserve">
+    <value>MaxaVault のデジタル署名: このバージョンは署名されていないため、プログラムの改変を検出できません。必ず公式サイトからダウンロードしてください。</value>
+  </data>
+  <data name="Sig_Invalid" xml:space="preserve">
+    <value>MaxaVault のデジタル署名: 無効です。プログラムは署名後に改変されています。</value>
+  </data>
+  <data name="Sig_Unknown" xml:space="preserve">
+    <value>MaxaVault のデジタル署名: 確認できません。</value>
+  </data>
+  <data name="Sig_InvalidWarn" xml:space="preserve">
+    <value>MaxaVault のデジタル署名が無効です。プログラムのファイルが署名後に変更されています。パスワードを入力しないでください。公式サイトから MaxaVault をもう一度ダウンロードしてください。</value>
+  </data>
+  <data name="Wiz_KeyfileTip" xml:space="preserve">
+    <value>重要なコンテナの場合: 別に保管している USB メモリのキーファイルを追加してください。パスワードだけでは開けなくなります。</value>
+  </data>
+  <data name="Wiz_KeyfileLocal" xml:space="preserve">
+    <value>キーファイルがこのコンピューターにあります。別に保管する USB メモリに置くほうが安全です。</value>
+  </data>
+  <data name="Film_ModeKeep" xml:space="preserve">
+    <value>再エンコードなし – 動画の画質を保つ</value>
+  </data>
+  <data name="Film_ModeTranscode" xml:space="preserve">
+    <value>再エンコードあり – 指定した全体サイズにする</value>
+  </data>
+  <data name="Help_FilmModeKeep" xml:space="preserve">
+    <value>映像を変更せずに MP4 へ移します (H.264、HEVC/H.265、AV1)。速く (数分)、劣化もありません。完成したファイルは、動画とコンテナを合わせたサイズになります。HEVC は VLC、PotPlayer、テレビ、無料の HEVC 拡張機能を入れた Windows で再生できます。MP4 が対応していない音声 (DTS、TrueHD) は AAC になります。5.1 は 5.1 のままです。</value>
+  </data>
+  <data name="Help_FilmModeTranscode" xml:space="preserve">
+    <value>完成したファイルが指定どおりのサイズ (元の動画のサイズなど) になるように、動画を H.264 に再エンコードします。どこでも再生できますが、時間がかかり (このコンピューターで約 1 時間)、画質は少し下がります。</value>
+  </data>
+  <data name="Film_ErrProbeEmpty" xml:space="preserve">
+    <value>内蔵の ffmpeg からデータが返されませんでした。ウイルス対策ソフトがブロックしている可能性があります。ウイルス対策ソフトで MaxaVault フォルダー (ffmpeg\ffmpeg.exe と ffprobe.exe) を許可して、もう一度お試しください。</value>
+  </data>
+  <data name="Set_ExitOnPanic" xml:space="preserve">
+    <value>パニックの後にプログラムを終了する</value>
+  </data>
+  <data name="Help_ExitOnPanic" xml:space="preserve">
+    <value>パニックの後に MaxaVault 自体も終了するため、実行していたことを示すものは画面に残りません。オフの場合、コンテナを閉じた後もプログラムは開いたままです。</value>
+  </data>
+  <data name="Film_ErrContained" xml:space="preserve">
+    <value>ウイルス対策ソフトが内蔵の ffmpeg を隔離しました (COMODO の "Auto-Containment" など)。実行はされますが、ファイルは MaxaVault が必要とする場所ではなく、ウイルス対策ソフトのサンドボックス (C:\VTRoot) に入ります。MaxaVault のフォルダー (C:\Program Files\MaxaVault、またはポータブル版のフォルダー) を、信頼するプログラムまたは隔離の除外に追加して、もう一度お試しください。</value>
+  </data>
+  <data name="Pw_Lower" xml:space="preserve">
+    <value>小文字</value>
+  </data>
+  <data name="Pw_Upper" xml:space="preserve">
+    <value>大文字</value>
+  </data>
+  <data name="Pw_Digits" xml:space="preserve">
+    <value>数字</value>
+  </data>
+  <data name="Pw_Symbols" xml:space="preserve">
+    <value>記号</value>
+  </data>
+  <data name="Pw_Other" xml:space="preserve">
+    <value>キリル文字/その他</value>
+  </data>
+  <data name="Pw_TimeInstant" xml:space="preserve">
+    <value>一瞬</value>
+  </data>
+  <data name="Pw_TimeSec" xml:space="preserve">
+    <value>{0} 秒</value>
+  </data>
+  <data name="Pw_TimeMin" xml:space="preserve">
+    <value>{0} 分</value>
+  </data>
+  <data name="Pw_TimeHour" xml:space="preserve">
+    <value>{0} 時間</value>
+  </data>
+  <data name="Pw_TimeDay" xml:space="preserve">
+    <value>{0} 日</value>
+  </data>
+  <data name="Pw_TimeYear" xml:space="preserve">
+    <value>{0} 年</value>
+  </data>
+  <data name="Pw_TimeHuge" xml:space="preserve">
+    <value>10 億年以上</value>
+  </data>
+  <data name="Ff_Title" xml:space="preserve">
+    <value>動画コンテナ用の ffmpeg</value>
+  </data>
+  <data name="Ff_Intro" xml:space="preserve">
+    <value>動画コンテナには、無料の動画プログラム ffmpeg (LGPL ライセンス) が必要です。MaxaVault には含まれていません。</value>
+  </data>
+  <data name="Ff_Note" xml:space="preserve">
+    <value>MaxaVault はこのバージョンだけを受け付けます。ファイルをチェックサムで確認し、別のバージョンや改変されたファイルは拒否します。コンピューターに既にある ffmpeg は使用しません (別のバージョンや改変されたものの可能性があるため)。</value>
+  </data>
+  <data name="Ff_Failed" xml:space="preserve">
+    <value>ファイルを設定できませんでした。</value>
+  </data>
+  <data name="Ff_Step1" xml:space="preserve">
+    <value>1. 確認済みバージョンの ffmpeg をブラウザーでダウンロードします (1 ファイル、約 {0})。</value>
+  </data>
+  <data name="Ff_OpenPage" xml:space="preserve">
+    <value>ダウンロードページを開く</value>
+  </data>
+  <data name="Ff_Step2" xml:space="preserve">
+    <value>2. ダウンロードが終わったら、ファイルを選択します。MaxaVault が確認して、プログラムと同じ場所に置きます。</value>
+  </data>
+  <data name="Ff_PickFile" xml:space="preserve">
+    <value>ダウンロードしたファイルを選択…</value>
+  </data>
+  <data name="Ff_AfterOpen" xml:space="preserve">
+    <value>ブラウザーでダウンロードが始まりました。終わったら「ダウンロードしたファイルを選択…」を押してください。</value>
+  </data>
+  <data name="Ff_Checking" xml:space="preserve">
+    <value>ファイルを確認しています…</value>
+  </data>
+  <data name="Ff_WrongFile" xml:space="preserve">
+    <value>想定した ffmpeg のファイルではありません (チェックサムが一致しません)。別のバージョンか改変されたものの可能性があるため、MaxaVault は使用しません。「ダウンロードページを開く」ボタンからもう一度ダウンロードしてください。</value>
+  </data>
+  <data name="Fl_Title" xml:space="preserve">
+    <value>USB メモリの暗号化</value>
+  </data>
+  <data name="Fl_Head" xml:space="preserve">
+    <value>USB メモリ全体を暗号化</value>
+  </data>
+  <data name="Fl_Disk" xml:space="preserve">
+    <value>USB メモリ:</value>
+  </data>
+  <data name="Fl_Refresh" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="Fl_NoDisk" xml:space="preserve">
+    <value>USB メモリまたはメモリカードが見つかりません。挿入して「更新」を押してください。内蔵ディスクとシステムディスクは表示されません。</value>
+  </data>
+  <data name="Fl_Portable" xml:space="preserve">
+    <value>ポータブル版 MaxaVault を入れた、暗号化しない小さなパーティションを作成する</value>
+  </data>
+  <data name="Help_FlPortable" xml:space="preserve">
+    <value>はい – この環境からコピーした MaxaVault (同じバージョン、インターネット不要) を入れた、暗号化しない小さなパーティション (約 320 MB) と、その他すべてのための暗号化パーティションを作成します。どのコンピューターでも開けるので便利ですが、MaxaVault で暗号化していることが分かります。いいえ – USB メモリ全体を暗号化し、MaxaVault の目に見える痕跡を残しません (開くにはコンピューターに MaxaVault が必要です)。</value>
+  </data>
+  <data name="Fl_Quick" xml:space="preserve">
+    <value>クイック (古いデータを消去しない)</value>
+  </data>
+  <data name="Help_FlQuick" xml:space="preserve">
+    <value>オフ (推奨): 最初に USB メモリ全体をランダムなデータで埋めます。古いファイルは破壊され、どれだけ使用しているかは誰にも分かりません。時間がかかります (1 GB あたり約 1～2 分)。オン: 先頭と末尾だけを書き込みます。速いですが、古い内容は上書きされるまで未使用領域で読み取れる状態のままです。</value>
+  </data>
+  <data name="Fl_Start" xml:space="preserve">
+    <value>USB メモリを暗号化</value>
+  </data>
+  <data name="Fl_Confirm" xml:space="preserve">
+    <value>{0} の内容はすべて削除されます。元に戻すことはできません。続けますか?</value>
+  </data>
+  <data name="Fl_Stage_partition" xml:space="preserve">
+    <value>パーティションを作成しています…</value>
+  </data>
+  <data name="Fl_Stage_copy" xml:space="preserve">
+    <value>ポータブル版 MaxaVault をコピーしています…</value>
+  </data>
+  <data name="Fl_Stage_fill" xml:space="preserve">
+    <value>暗号化しています (ランダムなデータで埋めています)…</value>
+  </data>
+  <data name="Fl_Stage_format" xml:space="preserve">
+    <value>暗号化部分をフォーマットしています…</value>
+  </data>
+  <data name="Fl_Done" xml:space="preserve">
+    <value>USB メモリを暗号化しました。「開く」→「USB メモリ…」で開いてください。</value>
+  </data>
+  <data name="Fl_DonePortable" xml:space="preserve">
+    <value>USB メモリを暗号化しました。小さなパーティションにポータブル版 MaxaVault が入っています。暗号化部分は「開く」→「USB メモリ…」で開いてください。</value>
+  </data>
+  <data name="Fl_Failed" xml:space="preserve">
+    <value>USB メモリを暗号化できませんでした。</value>
+  </data>
+  <data name="Fl_Whole" xml:space="preserve">
+    <value>USB メモリ全体</value>
+  </data>
+  <data name="Fl_PartitionN" xml:space="preserve">
+    <value>パーティション {0} ({1})</value>
+  </data>
+  <data name="Fl_NoneToOpen" xml:space="preserve">
+    <value>暗号化部分のある USB メモリが見つかりませんでした。</value>
+  </data>
+  <data name="Fl_UpdatePortable" xml:space="preserve">
+    <value>USB メモリのポータブル版 MaxaVault ({0}) は、このバージョン ({1}) より古いものです。USB メモリのポータブル版を更新しますか?</value>
+  </data>
+  <data name="Fl_Updated" xml:space="preserve">
+    <value>USB メモリのポータブル版を更新しました。</value>
+  </data>
+  <data name="Fl_UpdateFailed" xml:space="preserve">
+    <value>ポータブル版を更新できませんでした。</value>
+  </data>
+  <data name="Item_Flash" xml:space="preserve">
+    <value>USB メモリ ({0})</value>
+  </data>
+  <data name="Btn_Flash" xml:space="preserve">
+    <value>USB メモリ…</value>
+  </data>
+  <data name="Kind_Flash" xml:space="preserve">
+    <value>USB メモリ全体</value>
+  </data>
+  <data name="Help_KindFlash" xml:space="preserve">
+    <value>USB メモリまたはメモリカード全体を暗号化します (中身はすべて削除されます)。ポータブル版 MaxaVault を入れた、暗号化しない小さなパーティションを作成するかどうかを選べます。ほかのコンテナと同じように「開く」→「USB メモリ…」で開き、VeraCrypt でも開けます。</value>
+  </data>
+  <data name="Fl_HiddenPercent" xml:space="preserve">
+    <value>隠しコンテナのサイズ (暗号化部分に占める割合):</value>
+  </data>
+  <data name="Fl_Stage_recovery" xml:space="preserve">
+    <value>回復キーを書き込んでいます…</value>
+  </data>
+  <data name="Fl_Stage_decoy" xml:space="preserve">
+    <value>外側の部分を保護付きで開いています…</value>
+  </data>
+  <data name="Pw_Stats2" xml:space="preserve">
+    <value>{0} 文字 · {1}</value>
+  </data>
+  <data name="Pw_CrackHead" xml:space="preserve">
+    <value>解読にかかる時間 (平均、概算):</value>
+  </data>
+  <data name="Pw_CrackOneGpu" xml:space="preserve">
+    <value>グラフィックカード 1 枚 – {0}</value>
+  </data>
+  <data name="Pw_CrackFarm" xml:space="preserve">
+    <value>グラフィックカード 1000 枚 – {0}</value>
+  </data>
+  <data name="Pw_CrackState" xml:space="preserve">
+    <value>膨大な資源を持つ国家 – {0}</value>
+  </data>
+  <data name="Pw_KeyfileNote" xml:space="preserve">
+    <value>キーファイルを使うと、パスワードの解読は事実上不可能です (キーファイルをコンテナとは別に保管している場合)。</value>
+  </data>
+  <data name="Pw_Approx" xml:space="preserve">
+    <value>この見積もりは概算です。入力した内容は一切保存されません。</value>
+  </data>
+  <data name="Zx_StraightRows" xml:space="preserve">
+    <value>キーの一直線の並びは推測されやすいです。</value>
+  </data>
+  <data name="Zx_ShortKeyboard" xml:space="preserve">
+    <value>短いキーボードパターンは推測されやすいです。</value>
+  </data>
+  <data name="Zx_LongerKeyboard" xml:space="preserve">
+    <value>方向転換の多い、より長いキーボードパターンを使ってください。</value>
+  </data>
+  <data name="Zx_RepeatsPattern" xml:space="preserve">
+    <value>「abcabcabc」のような繰り返しは、「abc」より少し推測しにくいだけです。</value>
+  </data>
+  <data name="Zx_RepeatsChar" xml:space="preserve">
+    <value>「aaa」のような繰り返しは推測されやすいです。</value>
+  </data>
+  <data name="Zx_AvoidRepeats" xml:space="preserve">
+    <value>同じ単語や文字の繰り返しは避けてください。</value>
+  </data>
+  <data name="Zx_Sequences" xml:space="preserve">
+    <value>abc や 6543 のような連続した並びは推測されやすいです。</value>
+  </data>
+  <data name="Zx_AvoidSequences" xml:space="preserve">
+    <value>連続した並びは避けてください。</value>
+  </data>
+  <data name="Zx_RecentYears" xml:space="preserve">
+    <value>最近の年は推測されやすいです。</value>
+  </data>
+  <data name="Zx_AvoidRecentYears" xml:space="preserve">
+    <value>最近の年は避けてください。</value>
+  </data>
+  <data name="Zx_AvoidYearsYou" xml:space="preserve">
+    <value>自分に関係のある年は避けてください。</value>
+  </data>
+  <data name="Zx_AvoidDates" xml:space="preserve">
+    <value>自分に関係のある日付や年は避けてください。</value>
+  </data>
+  <data name="Zx_Dates" xml:space="preserve">
+    <value>日付は推測されやすいことが多いです。</value>
+  </data>
+  <data name="Zx_Top10" xml:space="preserve">
+    <value>最もよく使われる 10 個のパスワードの 1 つです。</value>
+  </data>
+  <data name="Zx_Top100" xml:space="preserve">
+    <value>最もよく使われる 100 個のパスワードの 1 つです。</value>
+  </data>
+  <data name="Zx_VeryCommon" xml:space="preserve">
+    <value>非常によく使われるパスワードです。</value>
+  </data>
+  <data name="Zx_SimilarCommon" xml:space="preserve">
+    <value>よく使われるパスワードに似ています。</value>
+  </data>
+  <data name="Zx_SingleWord" xml:space="preserve">
+    <value>1 つの単語だけでは推測されやすいです。</value>
+  </data>
+  <data name="Zx_NamesAlone" xml:space="preserve">
+    <value>名前や名字だけでは推測されやすいです。</value>
+  </data>
+  <data name="Zx_CommonNames" xml:space="preserve">
+    <value>よくある名前や名字は推測されやすいです。</value>
+  </data>
+  <data name="Zx_FewWords" xml:space="preserve">
+    <value>いくつかの単語を使い、よくある言い回しは避けてください。</value>
+  </data>
+  <data name="Zx_NoNeedSymbols" xml:space="preserve">
+    <value>記号、数字、大文字は必須ではありません。長さのほうが重要です。</value>
+  </data>
+  <data name="Zx_AddWords" xml:space="preserve">
+    <value>単語をもう 1 つか 2 つ追加してください。珍しい単語のほうが効果的です。</value>
+  </data>
+  <data name="Zx_Capitalization" xml:space="preserve">
+    <value>大文字にしてもあまり効果はありません。</value>
+  </data>
+  <data name="Zx_AllUpper" xml:space="preserve">
+    <value>すべて大文字でも、すべて小文字とほとんど同じくらい推測されやすいです。</value>
+  </data>
+  <data name="Zx_Reversed" xml:space="preserve">
+    <value>逆さにした単語も、推測の難しさはあまり変わりません。</value>
+  </data>
+  <data name="Zx_Substitutions" xml:space="preserve">
+    <value>「a」を「@」にするような予想しやすい置き換えは、あまり効果がありません。</value>
+  </data>
+  <data name="Set_AutoUpdate" xml:space="preserve">
+    <value>自動的に更新する</value>
+  </data>
+  <data name="Help_AutoUpdate" xml:space="preserve">
+    <value>MaxaVault は 1 日 1 回、起動時に maxasoft.app で新しいバージョンを確認します。送信されるのはプログラムの名前とバージョンだけで、あなたやコンテナに関する情報は送信されません。新しいバージョンはバックグラウンドでダウンロードされ、デジタル署名を確認したうえで、すべてのコンテナを閉じて MaxaVault を終了したときにインストールされます。コンテナを開いている間やパニックの後にインストールされることはありません。このコンピューターで MaxaVault を使っていることをネットワーク上で知られたくない場合は、オフにしてください。</value>
+  </data>
+  <data name="Btn_CheckUpdate" xml:space="preserve">
+    <value>更新を確認</value>
+  </data>
+  <data name="Upd_Checking" xml:space="preserve">
+    <value>確認しています…</value>
+  </data>
+  <data name="Upd_UpToDate" xml:space="preserve">
+    <value>最新バージョンを使用しています。</value>
+  </data>
+  <data name="Upd_Ready" xml:space="preserve">
+    <value>バージョン {0} の準備ができました。すべてのコンテナを閉じて MaxaVault を終了したときにインストールされます。</value>
+  </data>
+  <data name="Upd_Available" xml:space="preserve">
+    <value>バージョン {0} を GitHub で入手できます。</value>
+  </data>
+  <data name="Upd_Failed" xml:space="preserve">
+    <value>確認できませんでした。後でもう一度お試しください。</value>
+  </data>
+</root>

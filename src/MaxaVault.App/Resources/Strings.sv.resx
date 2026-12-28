@@ -1,0 +1,1063 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Английски текстове (по подразбиране). Всеки ключ трябва да има превод в Strings.bg.resx. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>MaxaVault</value>
+  </data>
+  <data name="Menu_Settings" xml:space="preserve">
+    <value>Inställningar</value>
+  </data>
+  <data name="Menu_Help" xml:space="preserve">
+    <value>Hjälp</value>
+  </data>
+  <data name="Menu_RemoveFromList" xml:space="preserve">
+    <value>Ta bort från listan</value>
+  </data>
+  <data name="Btn_Open" xml:space="preserve">
+    <value>Öppna</value>
+  </data>
+  <data name="Btn_Close" xml:space="preserve">
+    <value>Stäng</value>
+  </data>
+  <data name="Btn_NewContainer" xml:space="preserve">
+    <value>Ny behållare</value>
+  </data>
+  <data name="Btn_Panic" xml:space="preserve">
+    <value>PANIK</value>
+  </data>
+  <data name="Btn_Browse" xml:space="preserve">
+    <value>Bläddra…</value>
+  </data>
+  <data name="Btn_AddKeyfile" xml:space="preserve">
+    <value>Lägg till…</value>
+  </data>
+  <data name="Btn_Cancel" xml:space="preserve">
+    <value>Avbryt</value>
+  </data>
+  <data name="Btn_Save" xml:space="preserve">
+    <value>Spara</value>
+  </data>
+  <data name="List_Empty" xml:space="preserve">
+    <value>Inga behållare. Tryck på ”Öppna”. Programmet kommer inte ihåg behållare efter att det stängts.</value>
+  </data>
+  <data name="Lang_Label" xml:space="preserve">
+    <value>Språk:</value>
+  </data>
+  <data name="Status_Version" xml:space="preserve">
+    <value>Version {0} {1}</value>
+  </data>
+  <data name="Kind_Closed" xml:space="preserve">
+    <value>Stängd</value>
+  </data>
+  <data name="Kind_Normal" xml:space="preserve">
+    <value>Öppen</value>
+  </data>
+  <data name="Kind_Hidden" xml:space="preserve">
+    <value>Öppen (dold)</value>
+  </data>
+  <data name="Err_NoDriver" xml:space="preserve">
+    <value>Krypteringsdrivrutinen hittades inte. Installera om MaxaVault.</value>
+  </data>
+  <data name="Err_SettingsSave" xml:space="preserve">
+    <value>Inställningarna kunde inte sparas.</value>
+  </data>
+  <data name="Ask_ForceClose" xml:space="preserve">
+    <value>Enhet {0} har öppna filer eller program. Tvinga stängning? Osparade ändringar går förlorade.</value>
+  </data>
+  <data name="Err_CloseFailed" xml:space="preserve">
+    <value>Behållaren kunde inte stängas (kod {0}).</value>
+  </data>
+  <data name="Info_WizardLater" xml:space="preserve">
+    <value>Guiden för nya behållare kommer i nästa version.</value>
+  </data>
+  <data name="Ask_CloseOnExit" xml:space="preserve">
+    <value>Det finns öppna behållare ({0}).
+
+Ja – stäng dem och avsluta.
+Nej – låt dem vara öppna; programmet ligger kvar som ikon längst ned till höger för att stänga dem när Windows stängs av.
+Avbryt – gå tillbaka.</value>
+  </data>
+  <data name="Open_Title" xml:space="preserve">
+    <value>Öppna behållare</value>
+  </data>
+  <data name="Open_File" xml:space="preserve">
+    <value>Behållare (fil):</value>
+  </data>
+  <data name="Open_Password" xml:space="preserve">
+    <value>Lösenord:</value>
+  </data>
+  <data name="Open_Keyfiles" xml:space="preserve">
+    <value>Nyckelfiler (valfritt):</value>
+  </data>
+  <data name="Open_Letter" xml:space="preserve">
+    <value>Enhetsbeteckning:</value>
+  </data>
+  <data name="Open_ReadOnly" xml:space="preserve">
+    <value>Skrivskyddad</value>
+  </data>
+  <data name="Open_Advanced" xml:space="preserve">
+    <value>Avancerat</value>
+  </data>
+  <data name="Open_ProtectHidden" xml:space="preserve">
+    <value>Skydda den dolda behållaren (dolt lösenord):</value>
+  </data>
+  <data name="Open_Pim" xml:space="preserve">
+    <value>PIM (endast VeraCrypt-behållare):</value>
+  </data>
+  <data name="Open_Progress" xml:space="preserve">
+    <value>Öppnar… (cirka 5 sekunder, cirka 10 för en dold behållare)</value>
+  </data>
+  <data name="Filter_All" xml:space="preserve">
+    <value>Alla filer</value>
+  </data>
+  <data name="Err_FileNotFound" xml:space="preserve">
+    <value>Filen hittades inte.</value>
+  </data>
+  <data name="Err_NoLetter" xml:space="preserve">
+    <value>Ingen ledig enhetsbeteckning.</value>
+  </data>
+  <data name="Err_BadPim" xml:space="preserve">
+    <value>PIM måste vara ett heltal (0 eller mer).</value>
+  </data>
+  <data name="Err_EmptyPassword" xml:space="preserve">
+    <value>Ange ett lösenord.</value>
+  </data>
+  <data name="Err_Keyfile" xml:space="preserve">
+    <value>Nyckelfilen kan inte läsas.</value>
+  </data>
+  <data name="Err_WrongPassword" xml:space="preserve">
+    <value>Fel lösenord eller nyckelfil – eller så är filen inte en behållare.</value>
+  </data>
+  <data name="Err_AlreadyMounted" xml:space="preserve">
+    <value>Den här behållaren är redan öppen.</value>
+  </data>
+  <data name="Err_LetterInUse" xml:space="preserve">
+    <value>Bokstaven används. Välj en annan.</value>
+  </data>
+  <data name="Err_FileInUse" xml:space="preserve">
+    <value>Filen används av ett annat program.</value>
+  </data>
+  <data name="Err_DriverLoad" xml:space="preserve">
+    <value>Krypteringsdrivrutinen kunde inte läsas in ({0}). Behållare kan inte öppnas.</value>
+  </data>
+  <data name="Err_DriverVersion" xml:space="preserve">
+    <value>Krypteringsdrivrutinen har en version som inte stöds. Installera om MaxaVault.</value>
+  </data>
+  <data name="Err_MountFailed" xml:space="preserve">
+    <value>Behållaren kunde inte öppnas.</value>
+  </data>
+  <data name="Help_Panic" xml:space="preserve">
+    <value>1) Sparar och stänger behållarens filer i Excel och Word (högst 5 s; i andra program ett försök med Ctrl+S). 2) Tvångsstänger program som fortfarande håller filer från behållaren. 3) Stänger alla behållare. 4) Tar bort tillfälliga kopior och spår från Office, tömmer Papperskorgen och rensar Urklipp. Sparandet kan stängas av i Inställningar → Panik – då sker allt på en gång.</value>
+  </data>
+  <data name="Help_OpenFile" xml:space="preserve">
+    <value>Behållarens fil. Programmet kommer inte ihåg den efter stängning och lägger inte till den i ”Senaste” i Windows.</value>
+  </data>
+  <data name="Help_Password" xml:space="preserve">
+    <value>Behållarens lösenord. Om du anger den dolda behållarens lösenord öppnas den dolda. Lösenordet sparas inte och raderas ur minnet direkt efter öppningen.</value>
+  </data>
+  <data name="Help_Keyfiles" xml:space="preserve">
+    <value>Om behållaren skapades med en nyckelfil väljer du samma fil (t.ex. ett foto). Utan den öppnas inte behållaren. Dubbelklick tar bort en fil från listan. Risk: om nyckelfilen ändras eller försvinner kan behållaren inte öppnas.</value>
+  </data>
+  <data name="Help_Letter" xml:space="preserve">
+    <value>Behållaren visas med den här bokstaven som en enhet i ”Den här datorn”.</value>
+  </data>
+  <data name="Help_ReadOnly" xml:space="preserve">
+    <value>Filer kan visas men inte ändras. Praktiskt om du bara ska kontrollera något.</value>
+  </data>
+  <data name="Help_ProtectHidden" xml:space="preserve">
+    <value>Om du öppnar den yttre delen (lockbetet) och ska skriva till den anger du även den dolda behållarens lösenord, så att skrivningen inte skriver över de dolda filerna. Om någon tittar på ska du inte ange det – skriv då helt enkelt inte till den yttre delen.</value>
+  </data>
+  <data name="Help_Pim" xml:space="preserve">
+    <value>Lämna tomt för MaxaVault-behållare. För en behållare som skapats med VeraCrypt utan PIM anger du 0; om den har ett PIM anger du dess tal.</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Inställningar</value>
+  </data>
+  <data name="Tab_General" xml:space="preserve">
+    <value>Allmänt</value>
+  </data>
+  <data name="Tab_Panic" xml:space="preserve">
+    <value>Panik</value>
+  </data>
+  <data name="Tab_Blur" xml:space="preserve">
+    <value>Oskärpa</value>
+  </data>
+  <data name="Tab_Autosave" xml:space="preserve">
+    <value>Spara automatiskt</value>
+  </data>
+  <data name="Tab_Security" xml:space="preserve">
+    <value>Säkerhet</value>
+  </data>
+  <data name="Set_Language" xml:space="preserve">
+    <value>Programmets språk:</value>
+  </data>
+  <data name="Help_Language" xml:space="preserve">
+    <value>Språket ändras direkt, utan omstart.</value>
+  </data>
+  <data name="Set_CloseOnSleep" xml:space="preserve">
+    <value>Stäng behållare vid strömsparläge och viloläge</value>
+  </data>
+  <data name="Help_CloseOnSleep" xml:space="preserve">
+    <value>Behållarna stängs när datorn går in i strömsparläge. Säkrare (om någon tar den bärbara datorn), men du måste öppna dem igen när datorn väcks. Osparade ändringar går förlorade.</value>
+  </data>
+  <data name="Set_AlwaysCloseOnShutdown" xml:space="preserve">
+    <value>Behållare stängs alltid när Windows stängs av eller startas om.</value>
+  </data>
+  <data name="Set_SaveOnPanic" xml:space="preserve">
+    <value>Spara filerna från behållaren före panik</value>
+  </data>
+  <data name="Help_SaveOnPanic" xml:space="preserve">
+    <value>Vid panik sparar programmet först de öppna filerna från behållaren (Excel och Word – tillförlitligt, andra program – ett försök) i högst 5 sekunder och stänger sedan. Om det är avstängt stänger panik direkt utan att spara.</value>
+  </data>
+  <data name="Set_PanicHotkey" xml:space="preserve">
+    <value>Kortkommando för panik:</value>
+  </data>
+  <data name="Help_Hotkey" xml:space="preserve">
+    <value>Klicka i fältet och tryck på kombinationen (med Ctrl, Alt eller Win). Delete rensar den. Om ett annat program använder kombinationen får du en varning.</value>
+  </data>
+  <data name="Set_SecureWipe" xml:space="preserve">
+    <value>Säker radering när Papperskorgen töms</value>
+  </data>
+  <data name="Help_SecureWipe" xml:space="preserve">
+    <value>Filerna i Papperskorgen skrivs över innan de tas bort. Långsammare. På en SSD kan säker radering inte garanteras.</value>
+  </data>
+  <data name="Set_BlurHotkey" xml:space="preserve">
+    <value>Kortkommando för oskärpa:</value>
+  </data>
+  <data name="Help_Blur" xml:space="preserve">
+    <value>Gör bara fönstren med filer från behållaren oskarpa – t.ex. när någon står bakom dig. Samma kombination gör dem skarpa igen.</value>
+  </data>
+  <data name="Set_BlurInfo" xml:space="preserve">
+    <value>Flytande knapp: ett klick gör oskarpt/skarpt, dubbelklick – panik.</value>
+  </data>
+  <data name="Set_Autosave" xml:space="preserve">
+    <value>Spara filer från behållaren automatiskt</value>
+  </data>
+  <data name="Help_Autosave" xml:space="preserve">
+    <value>Programmet sparar de öppna filerna från behållaren på deras plats i behållaren. De 3 senaste versionerna av varje fil behålls. Om du skriver i en cell väntar det. Nya filer som aldrig har sparats sparas inte automatiskt.</value>
+  </data>
+  <data name="Set_AutosaveInterval" xml:space="preserve">
+    <value>Intervall:</value>
+  </data>
+  <data name="Set_Minutes" xml:space="preserve">
+    <value>min</value>
+  </data>
+  <data name="Set_DisableAutoRecover" xml:space="preserve">
+    <value>Stäng av Office automatiska återställning medan en behållare är öppen</value>
+  </data>
+  <data name="Help_AutoRecover" xml:space="preserve">
+    <value>Den automatiska återställningen i Excel och Word sparar kopior av filer på enhet C:, utanför behållaren. Den är avstängd bara medan en behållare är öppen och återställs sedan. I stället används MaxaVaults automatiska sparande.</value>
+  </data>
+  <data name="Set_ClearPagefile" xml:space="preserve">
+    <value>Rensa växlingsfilen när Windows stängs av</value>
+  </data>
+  <data name="Help_Pagefile" xml:space="preserve">
+    <value>Windows skriver ibland delar av minnet (även från öppna filer) till växlingsfilen på disken. Med det här alternativet rensas den vid avstängning. Avstängningen tar längre tid (upp till några minuter).</value>
+  </data>
+  <data name="Set_CleanTraces" xml:space="preserve">
+    <value>Rensa behållarens spår i Windows</value>
+  </data>
+  <data name="Help_CleanTraces" xml:space="preserve">
+    <value>Tar bort poster om behållarens bokstav och dess filer: Senaste i Windows och Office, snabblistor, dialogrutorna Öppna/Spara, adressfältet, shellbags (besökta mappar), Prefetch, poster i Mount Manager. Rensar medan behållaren är öppen, efter stängning och vid avslut. Dina andra filer och poster rörs inte. Miniatyrer: medan en behållare är öppen lagrar Windows dem inte i sitt cacheminne (de visas men sparas inte); efter stängning tas hela cacheminnet för miniatyrer och ikoner bort (Windows bygger upp det igen; låsta filer – nästa gång Windows startas).</value>
+  </data>
+  <data name="Set_NoMemory" xml:space="preserve">
+    <value>Programmet kommer inte ihåg lösenord, behållare eller filer och för inga loggar. Endast de här inställningarna sparas.</value>
+  </data>
+  <data name="Err_SameHotkey" xml:space="preserve">
+    <value>Kortkommandona för panik och oskärpa måste vara olika.</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>Hjälp och information</value>
+  </data>
+  <data name="About_Help" xml:space="preserve">
+    <value>Välj en behållare och tryck på ”Öppna” – den visas som en enhet. ”Stäng” låser den igen. Den röda knappen PANIK stänger allt på en gång. Varje inställning har ett (?) med en förklaring.</value>
+  </data>
+  <data name="About_EngineTitle" xml:space="preserve">
+    <value>Motor och licens</value>
+  </data>
+  <data name="About_Donate" xml:space="preserve">
+    <value>Stöd MaxaVault</value>
+  </data>
+  <data name="About_DonateSoon" xml:space="preserve">
+    <value> (snart)</value>
+  </data>
+  <data name="Warn_HotkeyBusy" xml:space="preserve">
+    <value>Kortkommandot {0} används av ett annat program och fungerar inte för MaxaVault. Välj en annan kombination i Inställningar → Panik.</value>
+  </data>
+  <data name="Set_EmptyBin" xml:space="preserve">
+    <value>Töm Papperskorgen vid panik</value>
+  </data>
+  <data name="Help_EmptyBin" xml:space="preserve">
+    <value>Vid panik töms Papperskorgen i Windows (på alla enheter) – den kan innehålla borttagna filer eller kopior från behållaren. Obs! Allt annat i Papperskorgen tas också bort.</value>
+  </data>
+  <data name="Traces_Title" xml:space="preserve">
+    <value>Behållarens spår i Windows</value>
+  </data>
+  <data name="Traces_Clean" xml:space="preserve">
+    <value>Rensa</value>
+  </data>
+  <data name="Traces_ColKind" xml:space="preserve">
+    <value>Typ</value>
+  </data>
+  <data name="Traces_ColWhat" xml:space="preserve">
+    <value>Vad</value>
+  </data>
+  <data name="Traces_ColWhere" xml:space="preserve">
+    <value>Var</value>
+  </data>
+  <data name="Traces_Scanning" xml:space="preserve">
+    <value>Söker…</value>
+  </data>
+  <data name="Traces_Info" xml:space="preserve">
+    <value>Söker efter spår av behållarnas bokstäver: {0}. Inget tas bort förrän du trycker på ”Rensa”. Dina andra filer och poster rörs inte.</value>
+  </data>
+  <data name="Traces_None" xml:space="preserve">
+    <value>Inga spår hittades.</value>
+  </data>
+  <data name="Traces_Found" xml:space="preserve">
+    <value>Hittade att rensa: {0}.</value>
+  </data>
+  <data name="Traces_FoundInfo" xml:space="preserve">
+    <value>Endast för information: {0} (snabblista för ett okänt program – ta bort posten manuellt genom att högerklicka på programmet i Aktivitetsfältet).</value>
+  </data>
+  <data name="Traces_Done" xml:space="preserve">
+    <value>Rensade: {0}. Misslyckade: {1}.</value>
+  </data>
+  <data name="Set_ShowTraces" xml:space="preserve">
+    <value>Visa spår…</value>
+  </data>
+  <data name="Help_ShowTraces" xml:space="preserve">
+    <value>Visar vilka spår av behållare som finns i Windows nu – även från tidigare sessioner. Först bara en lista; borttagningen sker efter ”Rensa”.</value>
+  </data>
+  <data name="Tray_Show" xml:space="preserve">
+    <value>Visa</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Stäng alla behållare och avsluta</value>
+  </data>
+  <data name="Wiz_Title" xml:space="preserve">
+    <value>Ny behållare</value>
+  </data>
+  <data name="Wiz_Back" xml:space="preserve">
+    <value>Tillbaka</value>
+  </data>
+  <data name="Wiz_Next" xml:space="preserve">
+    <value>Nästa</value>
+  </data>
+  <data name="Wiz_Create" xml:space="preserve">
+    <value>Skapa</value>
+  </data>
+  <data name="Wiz_Step" xml:space="preserve">
+    <value>Steg {0} av {1}</value>
+  </data>
+  <data name="Wiz_P1" xml:space="preserve">
+    <value>Vilken typ av behållare?</value>
+  </data>
+  <data name="Kind_Normal_File" xml:space="preserve">
+    <value>Vanlig fil</value>
+  </data>
+  <data name="Kind_Game" xml:space="preserve">
+    <value>Förklädd till speldata</value>
+  </data>
+  <data name="Kind_Vhd" xml:space="preserve">
+    <value>Förklädd till en virtuell diskavbildning</value>
+  </data>
+  <data name="Kind_Archive" xml:space="preserve">
+    <value>Förklädd till ett arkiv</value>
+  </data>
+  <data name="Kind_Movie" xml:space="preserve">
+    <value>Filmbehållare</value>
+  </data>
+  <data name="Help_KindNormal" xml:space="preserve">
+    <value>En vanlig krypterad fil med ett neutralt namn (t.ex. backup.dat). När: vardagliga privata filer på din egen dator. Allt i den är krypterat, men filen ser ut som slumpdata – en expert kan gissa att det är en behållare. Den snabbaste och enklaste typen.</value>
+  </data>
+  <data name="Help_KindMovie" xml:space="preserve">
+    <value>En fil som spelas upp i alla spelare som en riktig film men öppnas som en behållare med MaxaVault och lösenordet. När: när filen måste klara en närmare granskning – den går verkligen att spela upp. Du väljer en riktig film – originalet rörs inte, en ny .mp4-fil skapas (namnet måste sluta på .mp4). Om filmen måste kodas om kan det ta en timme eller mer att skapa den. Själva filmen är lockbetet, så ingen separat dold behållare läggs till. Obs! Om ett annat program (redigerare, konverterare) skriver om filmen går behållaren förlorad. Om du någon gång öppnar den med själva VeraCrypt väljer du SHA-512 och PIM 1415 – annars provar VeraCrypt alla algoritmer och öppningen tar många minuter.</value>
+  </data>
+  <data name="Wiz_P4Film" xml:space="preserve">
+    <value>Lösenord till behållaren i filmen</value>
+  </data>
+  <data name="Film_Source" xml:space="preserve">
+    <value>Film:</value>
+  </data>
+  <data name="Help_FilmSource" xml:space="preserve">
+    <value>Välj en riktig film (MP4, MKV, AVI, MOV, WMV med flera – även H.265/HEVC, AV1, 10-bitars). Originalet ändras inte. ffmpeg behövs (det hämtas första gången, med ditt medgivande). Du väljer om filmen kodas om eller behåller sin kvalitet. Undertexter, kapitel och titeldata följer inte med. Den nya filen får originalfilmens datum.</value>
+  </data>
+  <data name="Film_Filter" xml:space="preserve">
+    <value>Filmer</value>
+  </data>
+  <data name="Film_Probing" xml:space="preserve">
+    <value>Läser filmen…</value>
+  </data>
+  <data name="Film_Info" xml:space="preserve">
+    <value>Längd {0}, bild {1}, storlek {2}</value>
+  </data>
+  <data name="Film_ErrProbe" xml:space="preserve">
+    <value>Den här filen kan inte läsas som en film.</value>
+  </data>
+  <data name="Film_ErrNoSource" xml:space="preserve">
+    <value>Välj en film.</value>
+  </data>
+  <data name="Film_ErrSameFile" xml:space="preserve">
+    <value>Den nya filen måste skilja sig från originalfilmen.</value>
+  </data>
+  <data name="Film_ContainerSize" xml:space="preserve">
+    <value>Behållarens storlek:</value>
+  </data>
+  <data name="Help_FilmContainerSize" xml:space="preserve">
+    <value>Hur mycket plats det finns för dina filer inuti filmen.</value>
+  </data>
+  <data name="Film_TotalSize" xml:space="preserve">
+    <value>Filens totala storlek:</value>
+  </data>
+  <data name="Help_FilmTotalSize" xml:space="preserve">
+    <value>Hur stor den färdiga filen blir (programmet gör den exakt så stor). Mest trovärdigt är ungefär originalets storlek. Det som blir kvar efter behållaren går till filmen – om det inte räcker kodas filmen om med lägre bithastighet.</value>
+  </data>
+  <data name="Film_PlanCopy" xml:space="preserve">
+    <value>{0} blir kvar till filmen. Filmen får plats utan omkodning – kvaliteten ändras inte.</value>
+  </data>
+  <data name="Film_PlanTranscode" xml:space="preserve">
+    <value>{0} blir kvar till filmen. Filmen kodas om: video cirka {1} kbit/s (minst {2} kbit/s rekommenderas för den här upplösningen).</value>
+  </data>
+  <data name="Film_WarnImpossible" xml:space="preserve">
+    <value>Det blir inte tillräckligt med plats kvar till filmen. Gör behållaren mindre eller den totala storleken större.</value>
+  </data>
+  <data name="Film_WarnLowQuality" xml:space="preserve">
+    <value>Varning: bithastigheten är låg – filmen kommer att se dålig ut, vilket kan verka misstänkt.</value>
+  </data>
+  <data name="Film_WarnRatio" xml:space="preserve">
+    <value>Varning: behållaren utgör en stor del av filen (över 25 %). En expert med ett MP4-analysverktyg märker lättare att det inte stämmer. Högst 20 % rekommenderas.</value>
+  </data>
+  <data name="Film_ErrImpossible" xml:space="preserve">
+    <value>De här storlekarna fungerar inte – se anmärkningen ovan.</value>
+  </data>
+  <data name="Film_AskContinue" xml:space="preserve">
+    <value>Fortsätta ändå?</value>
+  </data>
+  <data name="Film_StageTranscode" xml:space="preserve">
+    <value>Kodar om filmen: {0} %, cirka {1} kvar. Du kan stoppa med "Avbryt".</value>
+  </data>
+  <data name="Film_StageRemux" xml:space="preserve">
+    <value>Flyttar filmen till MP4 (utan omkodning): {0} %, cirka {1} kvar. Du kan stoppa med "Avbryt".</value>
+  </data>
+  <data name="Film_ErrNoFfmpeg" xml:space="preserve">
+    <value>ffmpeg saknas eller är skadat – välj filmen igen för att hämta det.</value>
+  </data>
+  <data name="Film_Done" xml:space="preserve">
+    <value>Filmbehållaren är klar. Den spelas upp i en spelare som en vanlig film och öppnas i MaxaVault med lösenordet.</value>
+  </data>
+  <data name="Wiz_WithHidden" xml:space="preserve">
+    <value>Med en dold behållare inuti (lockbete + riktiga filer)</value>
+  </data>
+  <data name="Help_Hidden" xml:space="preserve">
+    <value>Behållaren har två lösenord. Det första öppnar den yttre delen – ett lockbete med trovärdiga personliga filer som du kan visa under press. Det andra öppnar den dolda behållaren med de riktiga filerna. Ingen kan bevisa att den dolda finns. När: om någon skulle kunna tvinga dig att avslöja ett lösenord. Risk: att skriva till den yttre delen utan skydd för den dolda behållaren kan skriva över de dolda filerna.</value>
+  </data>
+  <data name="Wiz_HiddenNote" xml:space="preserve">
+    <value>Varning: att skriva till den yttre delen kan skriva över de dolda filerna om skyddet inte är på. Därför öppnar programmet den yttre delen med skydd när behållaren har skapats – lägg till lockbetet då. Skriv senare till den yttre delen endast med skydd (”Öppna” → ”Avancerat”).</value>
+  </data>
+  <data name="Wiz_P2" xml:space="preserve">
+    <value>Var och under vilket namn?</value>
+  </data>
+  <data name="Wiz_File" xml:space="preserve">
+    <value>Behållarens fil:</value>
+  </data>
+  <data name="Help_WizFile" xml:space="preserve">
+    <value>Välj ett neutralt namn utan ord som ”hemlig” eller ”krypterad”. En befintlig fil skrivs aldrig över.</value>
+  </data>
+  <data name="Wiz_NameIdeas" xml:space="preserve">
+    <value>Namnförslag:</value>
+  </data>
+  <data name="Wiz_FreeSpace" xml:space="preserve">
+    <value>Ledigt utrymme på {0} – {1}</value>
+  </data>
+  <data name="Wiz_P3" xml:space="preserve">
+    <value>Hur stor?</value>
+  </data>
+  <data name="Wiz_Size" xml:space="preserve">
+    <value>Behållarens storlek:</value>
+  </data>
+  <data name="Help_Size" xml:space="preserve">
+    <value>Hela storleken tas i anspråk på disken direkt. Programmet gör storleken ojämn (± upp till 3 %) så att den inte avslöjar en behållare. Det tar tid att skapa en stor behållare – filen fylls med slumpdata.</value>
+  </data>
+  <data name="Wiz_HiddenSize" xml:space="preserve">
+    <value>Den dolda behållarens storlek:</value>
+  </data>
+  <data name="Help_HiddenSize" xml:space="preserve">
+    <value>Den dolda ligger i slutet av behållaren. Högst 70 % av storleken, så att det finns plats för lockbetet.</value>
+  </data>
+  <data name="Wiz_NaturalNote" xml:space="preserve">
+    <value>Minst 10 MB. Den exakta storleken blir lite annorlunda (naturlig, ojämn).</value>
+  </data>
+  <data name="Wiz_P4" xml:space="preserve">
+    <value>Lösenord</value>
+  </data>
+  <data name="Wiz_P4Outer" xml:space="preserve">
+    <value>Lösenord till den yttre delen (lockbetet)</value>
+  </data>
+  <data name="Wiz_Confirm" xml:space="preserve">
+    <value>Upprepa lösenordet:</value>
+  </data>
+  <data name="Help_NewPassword" xml:space="preserve">
+    <value>Rekommenderas: minst 20 tecken, t.ex. en mening med siffror. Ett glömt lösenord kan INTE återställas – utom med återställningsnyckeln från det sista steget.</value>
+  </data>
+  <data name="Wiz_P5" xml:space="preserve">
+    <value>Den dolda behållarens lösenord</value>
+  </data>
+  <data name="Help_HiddenPassword" xml:space="preserve">
+    <value>Ska skilja sig från lockbetets lösenord. Berätta aldrig det här lösenordet för någon.</value>
+  </data>
+  <data name="Wiz_HiddenPwNote" xml:space="preserve">
+    <value>Nyckelfilerna från föregående steg gäller även för den dolda behållaren.</value>
+  </data>
+  <data name="Wiz_P6" xml:space="preserve">
+    <value>Återställningsnyckel</value>
+  </data>
+  <data name="Wiz_MakeRecovery" xml:space="preserve">
+    <value>Skapa en återställningsnyckel (rekommenderas)</value>
+  </data>
+  <data name="Help_Recovery" xml:space="preserve">
+    <value>Om du glömmer lösenordet ställer du in ett nytt med den här nyckeln. Nyckeln är inbäddad i själva behållaren och gäller även efter byte av lösenord. Skriv den på papper – inte i datorn. Risk: den som hittar papperet och behållaren kommer in.</value>
+  </data>
+  <data name="Wiz_RecoveryMain" xml:space="preserve">
+    <value>Återställningsnyckel – skriv den på papper:</value>
+  </data>
+  <data name="Wiz_RecoveryOuter" xml:space="preserve">
+    <value>Nyckel till den yttre delen (lockbetet):</value>
+  </data>
+  <data name="Wiz_RecoveryHidden" xml:space="preserve">
+    <value>Nyckel till den dolda behållaren (förvara den separat):</value>
+  </data>
+  <data name="Wiz_Written" xml:space="preserve">
+    <value>Jag har skrivit nyckeln/nycklarna på papper</value>
+  </data>
+  <data name="Wiz_OpenDecoy" xml:space="preserve">
+    <value>Öppna den yttre delen med skydd när behållaren har skapats, så att jag kan lägga till lockbetet</value>
+  </data>
+  <data name="Help_Decoy" xml:space="preserve">
+    <value>Lockbetet måste se använt ut: lägg till personliga filer av trovärdig storlek (foton, dokument). Just nu känner programmet till båda lösenorden och skyddar den dolda behållaren medan du skriver.</value>
+  </data>
+  <data name="Wiz_Working" xml:space="preserve">
+    <value>Skapar…</value>
+  </data>
+  <data name="Wiz_DontClose" xml:space="preserve">
+    <value>Stäng inte av datorn.</value>
+  </data>
+  <data name="Wiz_ErrFolder" xml:space="preserve">
+    <value>Mappen finns inte.</value>
+  </data>
+  <data name="Wiz_ErrExists" xml:space="preserve">
+    <value>En sådan fil finns redan. Välj ett annat namn – en befintlig fil skrivs aldrig över.</value>
+  </data>
+  <data name="Wiz_ErrSize" xml:space="preserve">
+    <value>Ange en storlek på minst 10 MB.</value>
+  </data>
+  <data name="Wiz_ErrNoSpace" xml:space="preserve">
+    <value>Inte tillräckligt med diskutrymme (ledigt: {0}).</value>
+  </data>
+  <data name="Wiz_ErrHiddenSize" xml:space="preserve">
+    <value>Den dolda storleken måste vara mellan 5 MB och {0}.</value>
+  </data>
+  <data name="Wiz_ErrTooLong" xml:space="preserve">
+    <value>Lösenordet är för långt (högst 128 byte).</value>
+  </data>
+  <data name="Wiz_ErrMismatch" xml:space="preserve">
+    <value>De två lösenorden stämmer inte överens.</value>
+  </data>
+  <data name="Wiz_ErrSameAsOuter" xml:space="preserve">
+    <value>Det dolda lösenordet måste skilja sig från lockbetets lösenord.</value>
+  </data>
+  <data name="Wiz_AskWeak" xml:space="preserve">
+    <value>Lösenordet är svagt och kan knäckas. Fortsätta ändå?</value>
+  </data>
+  <data name="Wiz_ErrWritten" xml:space="preserve">
+    <value>Bekräfta att du har skrivit ned nyckeln – eller avmarkera rutan.</value>
+  </data>
+  <data name="Strength_Weak" xml:space="preserve">
+    <value>Svagt</value>
+  </data>
+  <data name="Strength_Medium" xml:space="preserve">
+    <value>Medel</value>
+  </data>
+  <data name="Strength_Strong" xml:space="preserve">
+    <value>Starkt</value>
+  </data>
+  <data name="Strength_VeryStrong" xml:space="preserve">
+    <value>Mycket starkt</value>
+  </data>
+  <data name="Wiz_StageFill" xml:space="preserve">
+    <value>Skapar filen och formaterar…</value>
+  </data>
+  <data name="Wiz_StageRecovery" xml:space="preserve">
+    <value>Skriver återställningsnyckeln…</value>
+  </data>
+  <data name="Wiz_StageDecoy" xml:space="preserve">
+    <value>Öppnar den yttre delen med skydd…</value>
+  </data>
+  <data name="Wiz_Failed" xml:space="preserve">
+    <value>Behållaren skapades inte.</value>
+  </data>
+  <data name="Wiz_Done" xml:space="preserve">
+    <value>Behållaren har skapats. Öppna den med ”Öppna”.</value>
+  </data>
+  <data name="Wiz_DoneDecoy" xml:space="preserve">
+    <value>Behållaren har skapats. Den yttre delen är öppen med skydd – lägg till lockbetet och stäng den.</value>
+  </data>
+  <data name="Help_KindGame" xml:space="preserve">
+    <value>Behållaren ser ut som en datafil till ett spel (t.ex. textures_02.pak), och programmet föreslår att den läggs i ett spels mapp (Steam, Epic, C:\Games). När: om det finns spel installerade – där är stora okända filer normala. Risker: en speluppdatering, en filkontroll eller avinstallation av spelet kan ta bort eller ersätta den okända filen – ha en säkerhetskopia. En expert kan märka att filen inte hör till spelet.</value>
+  </data>
+  <data name="Help_KindVhd" xml:space="preserve">
+    <value>Behållaren ser ut som en virtuell diskavbildning (t.ex. gammal_laptop.vhdx) – en gammal säkerhetskopia eller en virtuell dator. När: för stora behållare (flera GB), eftersom sådana avbildningar brukar vara stora. Risker: om någon dubbelklickar på .vhdx-filen försöker Windows ansluta den och meddelar att den är skadad. En expert kan kontrollera att det inte finns någon riktig disk i den.</value>
+  </data>
+  <data name="Help_KindArchive" xml:space="preserve">
+    <value>Behållaren ser ut som ett arkiv (t.ex. foton_2019.7z). När: medelstora storlekar, i en mapp med dokument eller säkerhetskopior. Risker: ett arkivprogram (7-Zip, WinRAR) säger att arkivet är skadat – trovärdigt för ett gammalt arkiv, men en nyfiken person kan bli misstänksam. ”Reparera” det aldrig med ett arkivprogram – det förstör behållaren.</value>
+  </data>
+  <data name="Film_ErrExtension" xml:space="preserve">
+    <value>En filmbehållare måste ha filnamnstillägget .mp4 (inuti är den alltid MP4). Ett annat tillägg, t.ex. .mkv, avslöjar filen vid första kontrollen.</value>
+  </data>
+  <data name="Tr_Title" xml:space="preserve">
+    <value>Omkodning av filmen</value>
+  </data>
+  <data name="Tr_Warning" xml:space="preserve">
+    <value>Filmen måste kodas om. Det belastar processorn länge. På en svag eller gammal dator (särskilt en gammal bärbar dator med dammig kylning) är det bättre att låta bli: den kan överhettas och starta om eller stängas av mitt i.</value>
+  </data>
+  <data name="Tr_Measuring" xml:space="preserve">
+    <value>Mäter hastigheten på ett kort utdrag ur filmen…</value>
+  </data>
+  <data name="Tr_Measured" xml:space="preserve">
+    <value>Beräknad tid (uppmätt på den här datorn med den här filmen):</value>
+  </data>
+  <data name="Tr_MeasureFailed" xml:space="preserve">
+    <value>Hastigheten kunde inte mätas.</value>
+  </data>
+  <data name="Tr_Fast" xml:space="preserve">
+    <value>Snabb – {0} (alla {2} kärnor, ~100 %)</value>
+  </data>
+  <data name="Tr_Balanced" xml:space="preserve">
+    <value>Balanserad – {0} ({1} av {2} kärnor; datorn går att använda)</value>
+  </data>
+  <data name="Tr_Gentle" xml:space="preserve">
+    <value>Skonsam – {0} ({1} av {2} kärnor, låg prioritet; för gamla datorer)</value>
+  </data>
+  <data name="Tr_TimeHM" xml:space="preserve">
+    <value>~{0} h {1} min</value>
+  </data>
+  <data name="Tr_TimeM" xml:space="preserve">
+    <value>~{0} min</value>
+  </data>
+  <data name="Tr_Note" xml:space="preserve">
+    <value>Under arbetet ser du förloppet och den återstående tiden, och du kan stoppa när som helst. Originalfilmen ändras inte.</value>
+  </data>
+  <data name="Tr_Start" xml:space="preserve">
+    <value>Starta</value>
+  </data>
+  <data name="Help_LoadFast" xml:space="preserve">
+    <value>Använder hela processorn. Kortast tid, men datorn är långsam under tiden och blir varm. Endast för en dator med bra kylning.</value>
+  </data>
+  <data name="Help_LoadBalanced" xml:space="preserve">
+    <value>Använder ungefär halva processorn med lägre prioritet. Tar längre tid, men du kan fortsätta arbeta. Rekommenderas.</value>
+  </data>
+  <data name="Help_LoadGentle" xml:space="preserve">
+    <value>Använder ungefär en fjärdedel av processorn med lägsta prioritet. Tar längst tid men värmer datorn minst. För gamla bärbara datorer.</value>
+  </data>
+  <data name="Film_WarnName" xml:space="preserve">
+    <value>Namnet innehåller ord som inte stämmer med innehållet: {0}. Inuti är filmen alltid H.264 + AAC i MP4 – ett verktyg som MediaInfo visar genast att det inte stämmer.
+
+Behålla namnet ändå?</value>
+  </data>
+  <data name="Set_SecureDesktop" xml:space="preserve">
+    <value>Ange lösenord på en säker skärm</value>
+  </data>
+  <data name="Help_SecureDesktop" xml:space="preserve">
+    <value>Efter ”Öppna” växlar skärmen till ett separat, skyddat skrivbord (som UAC-frågan i Windows) och lösenordet skrivs där. Vanliga keyloggers och skärminspelningsprogram körs på ditt vanliga skrivbord och kan inte se det. Det skyddar INTE mot ett virus med administratörsrättigheter. Skärmen stängs av sig själv efter 2 minuter.</value>
+  </data>
+  <data name="Open_SecureNote" xml:space="preserve">
+    <value>Lösenordet anges på en säker skärm när du har tryckt på ”Öppna”.</value>
+  </data>
+  <data name="Open_HiddenSecureNote" xml:space="preserve">
+    <value>Även den dolda behållarens lösenord efterfrågas på den säkra skärmen.</value>
+  </data>
+  <data name="Err_SecureDesktop" xml:space="preserve">
+    <value>Den säkra skärmen är inte tillgänglig – skriv lösenordet här.</value>
+  </data>
+  <data name="Sec_Info" xml:space="preserve">
+    <value>Säker skärm: andra program kan inte se vad du skriver här. Enter – öppna, Esc – avbryt.</value>
+  </data>
+  <data name="Set_ClearClipboard" xml:space="preserve">
+    <value>Rensa Urklipp vid panik och vid avslut</value>
+  </data>
+  <data name="Help_ClearClipboard" xml:space="preserve">
+    <value>Urklipp kan innehålla text som kopierats från en fil i behållaren. Det rensas vid panik och när programmet avslutas. Ett lösenord som klistras in i ett lösenordsfält tas alltid bort från Urklipp direkt. Lösenordsfält kan inte kopieras.</value>
+  </data>
+  <data name="Set_CheckAntivirus" xml:space="preserve">
+    <value>Kontrollera antivirusprogrammet vid start</value>
+  </data>
+  <data name="Help_CheckAntivirus" xml:space="preserve">
+    <value>Frågar Windows vilket antivirusprogram som är registrerat (Defender, Kaspersky, ESET, Avast med flera) och om det är på och uppdaterat. Om inte – bara en varning. MaxaVault är inget antivirusprogram: en keylogger eller ett virus på datorn ser vad du gör, oavsett program.</value>
+  </data>
+  <data name="Av_Unknown" xml:space="preserve">
+    <value>Antivirus: kan inte kontrolleras i det här Windows.</value>
+  </data>
+  <data name="Av_None" xml:space="preserve">
+    <value>Antivirus: inget registrerat i Windows.</value>
+  </data>
+  <data name="Av_Label" xml:space="preserve">
+    <value>Antivirus:</value>
+  </data>
+  <data name="Av_Off" xml:space="preserve">
+    <value>av</value>
+  </data>
+  <data name="Av_Old" xml:space="preserve">
+    <value>inaktuellt</value>
+  </data>
+  <data name="Av_Ok" xml:space="preserve">
+    <value>på och uppdaterat</value>
+  </data>
+  <data name="Av_Warn" xml:space="preserve">
+    <value>Det finns inget antivirusprogram som är på och uppdaterat. En keylogger eller ett virus kan se dina lösenord och filer. Slå på eller uppdatera antivirusprogrammet innan du använder behållare.</value>
+  </data>
+  <data name="Sig_Valid" xml:space="preserve">
+    <value>MaxaVaults digitala signatur: giltig.</value>
+  </data>
+  <data name="Sig_Unsigned" xml:space="preserve">
+    <value>MaxaVaults digitala signatur: den här versionen är inte signerad – en ändring av programmet kan inte upptäckas. Hämta endast från den officiella webbplatsen.</value>
+  </data>
+  <data name="Sig_Invalid" xml:space="preserve">
+    <value>MaxaVaults digitala signatur: OGILTIG – programmet har ändrats efter signeringen.</value>
+  </data>
+  <data name="Sig_Unknown" xml:space="preserve">
+    <value>MaxaVaults digitala signatur: kan inte kontrolleras.</value>
+  </data>
+  <data name="Sig_InvalidWarn" xml:space="preserve">
+    <value>MaxaVaults digitala signatur är OGILTIG – programfilerna har ändrats efter signeringen. Ange inga lösenord. Hämta MaxaVault igen från den officiella webbplatsen.</value>
+  </data>
+  <data name="Wiz_KeyfileTip" xml:space="preserve">
+    <value>För viktiga behållare: lägg till en nyckelfil från ett USB-minne som du förvarar separat – då räcker inte enbart lösenordet.</value>
+  </data>
+  <data name="Wiz_KeyfileLocal" xml:space="preserve">
+    <value>Nyckelfilen finns på den här datorn. Den är säkrare på ett USB-minne som du förvarar separat.</value>
+  </data>
+  <data name="Film_ModeKeep" xml:space="preserve">
+    <value>Utan omkodning – filmen behåller sin kvalitet</value>
+  </data>
+  <data name="Film_ModeTranscode" xml:space="preserve">
+    <value>Med omkodning – till den totala storlek jag väljer</value>
+  </data>
+  <data name="Help_FilmModeKeep" xml:space="preserve">
+    <value>Videon flyttas till MP4 oförändrad (H.264, HEVC/H.265 eller AV1) – snabbt (minuter) och utan förlust. Den färdiga filen är lika stor som filmen plus behållaren. HEVC spelas upp i VLC, PotPlayer, på tv-apparater och i Windows med det kostnadsfria HEVC-tillägget. Ljud som MP4 inte tar emot (DTS, TrueHD) blir AAC; 5.1 förblir 5.1.</value>
+  </data>
+  <data name="Help_FilmModeTranscode" xml:space="preserve">
+    <value>Filmen kodas om till H.264 så att den färdiga filen blir exakt så stor som du väljer (till exempel originalets storlek). Spelas upp överallt, men tar lång tid (cirka en timme på den här datorn) och kvaliteten blir lite lägre.</value>
+  </data>
+  <data name="Film_ErrProbeEmpty" xml:space="preserve">
+    <value>Det inbyggda ffmpeg returnerade inga data. Ett antivirusprogram kanske blockerar det – tillåt MaxaVault-mappen (ffmpeg\ffmpeg.exe och ffprobe.exe) i antivirusprogrammet och försök igen.</value>
+  </data>
+  <data name="Set_ExitOnPanic" xml:space="preserve">
+    <value>Avsluta programmet efter panik</value>
+  </data>
+  <data name="Help_ExitOnPanic" xml:space="preserve">
+    <value>Efter panik stänger MaxaVault även sig själv, så att inget på skärmen visar att det kördes. Av – programmet förblir öppet när behållarna har stängts.</value>
+  </data>
+  <data name="Film_ErrContained" xml:space="preserve">
+    <value>Ditt antivirusprogram har isolerat det inbyggda ffmpeg (till exempel COMODO "Auto-Containment"): det körs, men dess filer hamnar i antivirusprogrammets sandlåda (C:\VTRoot), inte där MaxaVault behöver dem. Lägg till MaxaVault-mappen (C:\Program Files\MaxaVault eller mappen med den portabla versionen) bland de betrodda programmen eller undantagen från isolering och försök igen.</value>
+  </data>
+  <data name="Pw_Lower" xml:space="preserve">
+    <value>gemener</value>
+  </data>
+  <data name="Pw_Upper" xml:space="preserve">
+    <value>versaler</value>
+  </data>
+  <data name="Pw_Digits" xml:space="preserve">
+    <value>siffror</value>
+  </data>
+  <data name="Pw_Symbols" xml:space="preserve">
+    <value>symboler</value>
+  </data>
+  <data name="Pw_Other" xml:space="preserve">
+    <value>kyrilliska/övrigt</value>
+  </data>
+  <data name="Pw_TimeInstant" xml:space="preserve">
+    <value>omedelbart</value>
+  </data>
+  <data name="Pw_TimeSec" xml:space="preserve">
+    <value>{0} s</value>
+  </data>
+  <data name="Pw_TimeMin" xml:space="preserve">
+    <value>{0} min</value>
+  </data>
+  <data name="Pw_TimeHour" xml:space="preserve">
+    <value>{0} h</value>
+  </data>
+  <data name="Pw_TimeDay" xml:space="preserve">
+    <value>{0} dagar</value>
+  </data>
+  <data name="Pw_TimeYear" xml:space="preserve">
+    <value>{0} år</value>
+  </data>
+  <data name="Pw_TimeHuge" xml:space="preserve">
+    <value>över en miljard år</value>
+  </data>
+  <data name="Ff_Title" xml:space="preserve">
+    <value>ffmpeg för filmbehållaren</value>
+  </data>
+  <data name="Ff_Intro" xml:space="preserve">
+    <value>En filmbehållare behöver ffmpeg – ett kostnadsfritt videoprogram (LGPL-licens). Det ingår inte i MaxaVault.</value>
+  </data>
+  <data name="Ff_Note" xml:space="preserve">
+    <value>MaxaVault godtar bara exakt den här versionen: filen kontrolleras med sin kontrollsumma, och en annan version eller en ändrad fil avvisas. Ett ffmpeg som redan finns på datorn används inte (det kan vara en annan version eller ändrat).</value>
+  </data>
+  <data name="Ff_Failed" xml:space="preserve">
+    <value>Filen kunde inte läggas in.</value>
+  </data>
+  <data name="Ff_Step1" xml:space="preserve">
+    <value>1. Hämta den kontrollerade versionen av ffmpeg i webbläsaren (en fil, cirka {0}).</value>
+  </data>
+  <data name="Ff_OpenPage" xml:space="preserve">
+    <value>Öppna hämtningssidan</value>
+  </data>
+  <data name="Ff_Step2" xml:space="preserve">
+    <value>2. När hämtningen är klar väljer du filen. MaxaVault kontrollerar den och lägger den bredvid programmet.</value>
+  </data>
+  <data name="Ff_PickFile" xml:space="preserve">
+    <value>Välj den hämtade filen…</value>
+  </data>
+  <data name="Ff_AfterOpen" xml:space="preserve">
+    <value>Hämtningen har startat i webbläsaren. När den är klar trycker du på ”Välj den hämtade filen…”.</value>
+  </data>
+  <data name="Ff_Checking" xml:space="preserve">
+    <value>Kontrollerar filen…</value>
+  </data>
+  <data name="Ff_WrongFile" xml:space="preserve">
+    <value>Det här är inte den förväntade ffmpeg-filen (kontrollsumman stämmer inte) – det kan vara en annan version eller ändrat, så MaxaVault använder den inte. Hämta den igen med knappen ”Öppna hämtningssidan”.</value>
+  </data>
+  <data name="Fl_Title" xml:space="preserve">
+    <value>Kryptera ett USB-minne</value>
+  </data>
+  <data name="Fl_Head" xml:space="preserve">
+    <value>Kryptera hela USB-minnet</value>
+  </data>
+  <data name="Fl_Disk" xml:space="preserve">
+    <value>USB-minne:</value>
+  </data>
+  <data name="Fl_Refresh" xml:space="preserve">
+    <value>Uppdatera</value>
+  </data>
+  <data name="Fl_NoDisk" xml:space="preserve">
+    <value>Inget USB-minne eller minneskort hittades. Sätt i ett och tryck på ”Uppdatera”. Interna diskar och systemdiskar visas aldrig.</value>
+  </data>
+  <data name="Fl_Portable" xml:space="preserve">
+    <value>Skapa en liten okrypterad partition med portabla MaxaVault</value>
+  </data>
+  <data name="Help_FlPortable" xml:space="preserve">
+    <value>Ja – minnet får en liten okrypterad partition (cirka 320 MB) med MaxaVault kopierat från den här installationen (samma version, utan internet) och en krypterad partition för allt annat. Praktiskt: minnet går att öppna på vilken dator som helst. Men det syns att det är krypterat med MaxaVault. Nej – hela minnet krypteras och inga synliga spår av MaxaVault blir kvar (du behöver MaxaVault på datorn för att öppna det).</value>
+  </data>
+  <data name="Fl_Quick" xml:space="preserve">
+    <value>Snabbt (raderar inte gamla data)</value>
+  </data>
+  <data name="Help_FlQuick" xml:space="preserve">
+    <value>Av (rekommenderas): hela minnet fylls först med slumpdata – de gamla filerna förstörs och ingen kan se hur mycket av minnet som används. Långsamt (cirka 1–2 minuter per GB). På: bara början och slutet skrivs – snabbt, men det gamla innehållet går att läsa i det oanvända utrymmet tills det skrivs över.</value>
+  </data>
+  <data name="Fl_Start" xml:space="preserve">
+    <value>Kryptera minnet</value>
+  </data>
+  <data name="Fl_Confirm" xml:space="preserve">
+    <value>ALLT på {0} tas bort. Det går inte att ångra. Fortsätta?</value>
+  </data>
+  <data name="Fl_Stage_partition" xml:space="preserve">
+    <value>Skapar partitionerna…</value>
+  </data>
+  <data name="Fl_Stage_copy" xml:space="preserve">
+    <value>Kopierar portabla MaxaVault…</value>
+  </data>
+  <data name="Fl_Stage_fill" xml:space="preserve">
+    <value>Krypterar (fyller med slumpdata)…</value>
+  </data>
+  <data name="Fl_Stage_format" xml:space="preserve">
+    <value>Formaterar den krypterade delen…</value>
+  </data>
+  <data name="Fl_Done" xml:space="preserve">
+    <value>Minnet är krypterat. Öppna det med ”Öppna” → ”USB-minne…”.</value>
+  </data>
+  <data name="Fl_DonePortable" xml:space="preserve">
+    <value>Minnet är krypterat. Den lilla partitionen innehåller portabla MaxaVault; öppna den krypterade delen med ”Öppna” → ”USB-minne…”.</value>
+  </data>
+  <data name="Fl_Failed" xml:space="preserve">
+    <value>Minnet kunde inte krypteras.</value>
+  </data>
+  <data name="Fl_Whole" xml:space="preserve">
+    <value>hela minnet</value>
+  </data>
+  <data name="Fl_PartitionN" xml:space="preserve">
+    <value>partition {0} ({1})</value>
+  </data>
+  <data name="Fl_NoneToOpen" xml:space="preserve">
+    <value>Inget USB-minne med en krypterad del hittades.</value>
+  </data>
+  <data name="Fl_UpdatePortable" xml:space="preserve">
+    <value>USB-minnet har en äldre portabel MaxaVault ({0}) än den här ({1}). Uppdatera den portabla versionen på minnet?</value>
+  </data>
+  <data name="Fl_Updated" xml:space="preserve">
+    <value>Den portabla versionen på minnet har uppdaterats.</value>
+  </data>
+  <data name="Fl_UpdateFailed" xml:space="preserve">
+    <value>Den portabla versionen kunde inte uppdateras.</value>
+  </data>
+  <data name="Item_Flash" xml:space="preserve">
+    <value>USB-minne ({0})</value>
+  </data>
+  <data name="Btn_Flash" xml:space="preserve">
+    <value>USB-minne…</value>
+  </data>
+  <data name="Kind_Flash" xml:space="preserve">
+    <value>Helt USB-minne</value>
+  </data>
+  <data name="Help_KindFlash" xml:space="preserve">
+    <value>Krypterar hela USB-minnet eller minneskortet (allt på det tas bort). Du väljer om en liten okrypterad partition med portabla MaxaVault ska skapas. Öppnas som vilken behållare som helst – ”Öppna” → ”USB-minne…” – och även med VeraCrypt.</value>
+  </data>
+  <data name="Fl_HiddenPercent" xml:space="preserve">
+    <value>Den dolda behållarens storlek (andel av den krypterade delen):</value>
+  </data>
+  <data name="Fl_Stage_recovery" xml:space="preserve">
+    <value>Skriver återställningsnycklarna…</value>
+  </data>
+  <data name="Fl_Stage_decoy" xml:space="preserve">
+    <value>Öppnar den yttre delen med skydd…</value>
+  </data>
+  <data name="Pw_Stats2" xml:space="preserve">
+    <value>{0} tecken · {1}</value>
+  </data>
+  <data name="Pw_CrackHead" xml:space="preserve">
+    <value>Tid att knäcka (genomsnittlig, ungefärlig):</value>
+  </data>
+  <data name="Pw_CrackOneGpu" xml:space="preserve">
+    <value>1 grafikkort – {0}</value>
+  </data>
+  <data name="Pw_CrackFarm" xml:space="preserve">
+    <value>1000 grafikkort – {0}</value>
+  </data>
+  <data name="Pw_CrackState" xml:space="preserve">
+    <value>en stat med enorma resurser – {0}</value>
+  </data>
+  <data name="Pw_KeyfileNote" xml:space="preserve">
+    <value>Med en nyckelfil är det praktiskt taget omöjligt att knäcka lösenordet – så länge nyckelfilen förvaras skild från behållaren.</value>
+  </data>
+  <data name="Pw_Approx" xml:space="preserve">
+    <value>Uppskattningen är ungefärlig. Inget av det du skriver sparas.</value>
+  </data>
+  <data name="Zx_StraightRows" xml:space="preserve">
+    <value>Raka rader av tangenter är lätta att gissa.</value>
+  </data>
+  <data name="Zx_ShortKeyboard" xml:space="preserve">
+    <value>Korta tangentbordsmönster är lätta att gissa.</value>
+  </data>
+  <data name="Zx_LongerKeyboard" xml:space="preserve">
+    <value>Använd ett längre tangentbordsmönster med fler svängar.</value>
+  </data>
+  <data name="Zx_RepeatsPattern" xml:space="preserve">
+    <value>Upprepningar som ”abcabcabc” är bara lite svårare att gissa än ”abc”.</value>
+  </data>
+  <data name="Zx_RepeatsChar" xml:space="preserve">
+    <value>Upprepningar som ”aaa” är lätta att gissa.</value>
+  </data>
+  <data name="Zx_AvoidRepeats" xml:space="preserve">
+    <value>Undvik upprepade ord och tecken.</value>
+  </data>
+  <data name="Zx_Sequences" xml:space="preserve">
+    <value>Följder som abc eller 6543 är lätta att gissa.</value>
+  </data>
+  <data name="Zx_AvoidSequences" xml:space="preserve">
+    <value>Undvik följder.</value>
+  </data>
+  <data name="Zx_RecentYears" xml:space="preserve">
+    <value>Årtal från senare tid är lätta att gissa.</value>
+  </data>
+  <data name="Zx_AvoidRecentYears" xml:space="preserve">
+    <value>Undvik årtal från senare tid.</value>
+  </data>
+  <data name="Zx_AvoidYearsYou" xml:space="preserve">
+    <value>Undvik årtal som har koppling till dig.</value>
+  </data>
+  <data name="Zx_AvoidDates" xml:space="preserve">
+    <value>Undvik datum och årtal som har koppling till dig.</value>
+  </data>
+  <data name="Zx_Dates" xml:space="preserve">
+    <value>Datum är ofta lätta att gissa.</value>
+  </data>
+  <data name="Zx_Top10" xml:space="preserve">
+    <value>Det här är ett av de 10 vanligaste lösenorden.</value>
+  </data>
+  <data name="Zx_Top100" xml:space="preserve">
+    <value>Det här är ett av de 100 vanligaste lösenorden.</value>
+  </data>
+  <data name="Zx_VeryCommon" xml:space="preserve">
+    <value>Det här är ett mycket vanligt lösenord.</value>
+  </data>
+  <data name="Zx_SimilarCommon" xml:space="preserve">
+    <value>Det här liknar ett ofta använt lösenord.</value>
+  </data>
+  <data name="Zx_SingleWord" xml:space="preserve">
+    <value>Ett enda ord är lätt att gissa.</value>
+  </data>
+  <data name="Zx_NamesAlone" xml:space="preserve">
+    <value>Enbart för- och efternamn är lätta att gissa.</value>
+  </data>
+  <data name="Zx_CommonNames" xml:space="preserve">
+    <value>Vanliga för- och efternamn är lätta att gissa.</value>
+  </data>
+  <data name="Zx_FewWords" xml:space="preserve">
+    <value>Använd några ord och undvik vanliga fraser.</value>
+  </data>
+  <data name="Zx_NoNeedSymbols" xml:space="preserve">
+    <value>Symboler, siffror och versaler behövs inte – längden är viktigare.</value>
+  </data>
+  <data name="Zx_AddWords" xml:space="preserve">
+    <value>Lägg till ett eller två ord till – ovanliga ord är bättre.</value>
+  </data>
+  <data name="Zx_Capitalization" xml:space="preserve">
+    <value>Versaler hjälper inte mycket.</value>
+  </data>
+  <data name="Zx_AllUpper" xml:space="preserve">
+    <value>Enbart versaler är nästan lika lätt att gissa som enbart gemener.</value>
+  </data>
+  <data name="Zx_Reversed" xml:space="preserve">
+    <value>Omvända ord är inte mycket svårare att gissa.</value>
+  </data>
+  <data name="Zx_Substitutions" xml:space="preserve">
+    <value>Förutsägbara byten som ”@” i stället för ”a” hjälper inte mycket.</value>
+  </data>
+  <data name="Set_AutoUpdate" xml:space="preserve">
+    <value>Uppdatera automatiskt</value>
+  </data>
+  <data name="Help_AutoUpdate" xml:space="preserve">
+    <value>En gång om dagen, vid start, kontrollerar MaxaVault på maxasoft.app om det finns en nyare version. Endast programmets namn och version skickas – inget om dig eller dina behållare. Den nya versionen hämtas i bakgrunden, dess digitala signatur kontrolleras och den installeras när du avslutar MaxaVault med alla behållare stängda. Den installeras aldrig medan en behållare är öppen eller efter panik. Stäng av detta om du inte vill att det ska synas i nätverket att MaxaVault används på den här datorn.</value>
+  </data>
+  <data name="Btn_CheckUpdate" xml:space="preserve">
+    <value>Sök efter uppdateringar</value>
+  </data>
+  <data name="Upd_Checking" xml:space="preserve">
+    <value>Kontrollerar…</value>
+  </data>
+  <data name="Upd_UpToDate" xml:space="preserve">
+    <value>Du har den senaste versionen.</value>
+  </data>
+  <data name="Upd_Ready" xml:space="preserve">
+    <value>Version {0} är klar. Den installeras när du avslutar MaxaVault med alla behållare stängda.</value>
+  </data>
+  <data name="Upd_Available" xml:space="preserve">
+    <value>Version {0} finns på GitHub.</value>
+  </data>
+  <data name="Upd_Failed" xml:space="preserve">
+    <value>Kontrollen misslyckades. Försök igen senare.</value>
+  </data>
+</root>

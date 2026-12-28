@@ -236,8 +236,7 @@ public partial class App : Application
         {
             string f = Path.Combine(AppContext.BaseDirectory, "language.txt");
             if (!File.Exists(f)) return null;
-            string code = File.ReadAllText(f).Trim().ToLowerInvariant();
-            return Loc.IsSupported(code) ? code : null;
+            return Loc.Canonical(File.ReadAllText(f).Trim());
         }
         catch { return null; }
     }

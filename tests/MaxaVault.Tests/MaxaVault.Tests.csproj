@@ -31,4 +31,9 @@
     <ProjectReference Include="..\..\src\MaxaVault.Media\MaxaVault.Media.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <!-- Изборът на език – само този файл, без WPF програмата. -->
+    <Compile Include="..\..\src\MaxaVault.App\Localization\Loc.cs" Link="Loc.cs" />
+  </ItemGroup>
+
 </Project>

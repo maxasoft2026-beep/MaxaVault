@@ -1,0 +1,1063 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Английски текстове (по подразбиране). Всеки ключ трябва да има превод в Strings.bg.resx. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>MaxaVault</value>
+  </data>
+  <data name="Menu_Settings" xml:space="preserve">
+    <value>Setări</value>
+  </data>
+  <data name="Menu_Help" xml:space="preserve">
+    <value>Ajutor</value>
+  </data>
+  <data name="Menu_RemoveFromList" xml:space="preserve">
+    <value>Elimină din listă</value>
+  </data>
+  <data name="Btn_Open" xml:space="preserve">
+    <value>Deschide</value>
+  </data>
+  <data name="Btn_Close" xml:space="preserve">
+    <value>Închide</value>
+  </data>
+  <data name="Btn_NewContainer" xml:space="preserve">
+    <value>Container nou</value>
+  </data>
+  <data name="Btn_Panic" xml:space="preserve">
+    <value>PANICĂ</value>
+  </data>
+  <data name="Btn_Browse" xml:space="preserve">
+    <value>Răsfoire…</value>
+  </data>
+  <data name="Btn_AddKeyfile" xml:space="preserve">
+    <value>Adaugă…</value>
+  </data>
+  <data name="Btn_Cancel" xml:space="preserve">
+    <value>Anulare</value>
+  </data>
+  <data name="Btn_Save" xml:space="preserve">
+    <value>Salvează</value>
+  </data>
+  <data name="List_Empty" xml:space="preserve">
+    <value>Niciun container. Apăsați „Deschide”. Programul nu ține minte containerele după ce se închide.</value>
+  </data>
+  <data name="Lang_Label" xml:space="preserve">
+    <value>Limbă:</value>
+  </data>
+  <data name="Status_Version" xml:space="preserve">
+    <value>Versiunea {0} {1}</value>
+  </data>
+  <data name="Kind_Closed" xml:space="preserve">
+    <value>Închis</value>
+  </data>
+  <data name="Kind_Normal" xml:space="preserve">
+    <value>Deschis</value>
+  </data>
+  <data name="Kind_Hidden" xml:space="preserve">
+    <value>Deschis (ascuns)</value>
+  </data>
+  <data name="Err_NoDriver" xml:space="preserve">
+    <value>Driverul de criptare nu a fost găsit. Reinstalați MaxaVault.</value>
+  </data>
+  <data name="Err_SettingsSave" xml:space="preserve">
+    <value>Setările nu au putut fi salvate.</value>
+  </data>
+  <data name="Ask_ForceClose" xml:space="preserve">
+    <value>Unitatea {0} are fișiere sau programe deschise. O închideți forțat? Modificările nesalvate se vor pierde.</value>
+  </data>
+  <data name="Err_CloseFailed" xml:space="preserve">
+    <value>Containerul nu a putut fi închis (cod {0}).</value>
+  </data>
+  <data name="Info_WizardLater" xml:space="preserve">
+    <value>Asistentul pentru un container nou va apărea în versiunea următoare.</value>
+  </data>
+  <data name="Ask_CloseOnExit" xml:space="preserve">
+    <value>Există containere deschise ({0}).
+
+Da – le închide și iese.
+Nu – le lasă deschise; programul rămâne ca pictogramă în dreapta jos, ca să le închidă la oprirea Windows.
+Anulare – înapoi.</value>
+  </data>
+  <data name="Open_Title" xml:space="preserve">
+    <value>Deschidere container</value>
+  </data>
+  <data name="Open_File" xml:space="preserve">
+    <value>Container (fișier):</value>
+  </data>
+  <data name="Open_Password" xml:space="preserve">
+    <value>Parolă:</value>
+  </data>
+  <data name="Open_Keyfiles" xml:space="preserve">
+    <value>Fișiere-cheie (opțional):</value>
+  </data>
+  <data name="Open_Letter" xml:space="preserve">
+    <value>Litera unității:</value>
+  </data>
+  <data name="Open_ReadOnly" xml:space="preserve">
+    <value>Doar citire</value>
+  </data>
+  <data name="Open_Advanced" xml:space="preserve">
+    <value>Avansat</value>
+  </data>
+  <data name="Open_ProtectHidden" xml:space="preserve">
+    <value>Protejează containerul ascuns (parola ascunsă):</value>
+  </data>
+  <data name="Open_Pim" xml:space="preserve">
+    <value>PIM (doar containere VeraCrypt):</value>
+  </data>
+  <data name="Open_Progress" xml:space="preserve">
+    <value>Se deschide… (circa 5 secunde, circa 10 pentru un container ascuns)</value>
+  </data>
+  <data name="Filter_All" xml:space="preserve">
+    <value>Toate fișierele</value>
+  </data>
+  <data name="Err_FileNotFound" xml:space="preserve">
+    <value>Fișierul nu a fost găsit.</value>
+  </data>
+  <data name="Err_NoLetter" xml:space="preserve">
+    <value>Nicio literă de unitate liberă.</value>
+  </data>
+  <data name="Err_BadPim" xml:space="preserve">
+    <value>PIM trebuie să fie un număr întreg (0 sau mai mare).</value>
+  </data>
+  <data name="Err_EmptyPassword" xml:space="preserve">
+    <value>Introduceți o parolă.</value>
+  </data>
+  <data name="Err_Keyfile" xml:space="preserve">
+    <value>Fișierul-cheie nu poate fi citit.</value>
+  </data>
+  <data name="Err_WrongPassword" xml:space="preserve">
+    <value>Parolă sau fișier-cheie greșit – sau fișierul nu este un container.</value>
+  </data>
+  <data name="Err_AlreadyMounted" xml:space="preserve">
+    <value>Acest container este deja deschis.</value>
+  </data>
+  <data name="Err_LetterInUse" xml:space="preserve">
+    <value>Litera este folosită. Alegeți alta.</value>
+  </data>
+  <data name="Err_FileInUse" xml:space="preserve">
+    <value>Fișierul este folosit de alt program.</value>
+  </data>
+  <data name="Err_DriverLoad" xml:space="preserve">
+    <value>Driverul de criptare nu a putut fi încărcat ({0}). Containerele nu pot fi deschise.</value>
+  </data>
+  <data name="Err_DriverVersion" xml:space="preserve">
+    <value>Driverul de criptare are o versiune neacceptată. Reinstalați MaxaVault.</value>
+  </data>
+  <data name="Err_MountFailed" xml:space="preserve">
+    <value>Containerul nu a putut fi deschis.</value>
+  </data>
+  <data name="Help_Panic" xml:space="preserve">
+    <value>1) Salvează și închide fișierele containerului în Excel și Word (cel mult 5 s; în alte programe – o încercare cu Ctrl+S). 2) Închide forțat programele care încă țin fișiere din container. 3) Închide toate containerele. 4) Șterge copiile temporare și urmele Office, golește Coșul de reciclare și șterge clipboardul. Salvarea poate fi dezactivată în Setări → Panică – atunci totul se întâmplă imediat.</value>
+  </data>
+  <data name="Help_OpenFile" xml:space="preserve">
+    <value>Fișierul containerului. Programul nu îl ține minte după închidere și nu îl adaugă la „Recente” în Windows.</value>
+  </data>
+  <data name="Help_Password" xml:space="preserve">
+    <value>Parola containerului. Dacă introduceți parola containerului ascuns, se deschide cel ascuns. Parola nu este ținută minte și este ștearsă din memorie imediat după deschidere.</value>
+  </data>
+  <data name="Help_Keyfiles" xml:space="preserve">
+    <value>Dacă containerul a fost creat cu un fișier-cheie, selectați același fișier (de ex. o fotografie). Fără el, containerul nu se deschide. Dublu clic elimină un fișier din listă. Risc: dacă fișierul-cheie se modifică sau se pierde, containerul nu mai poate fi deschis.</value>
+  </data>
+  <data name="Help_Letter" xml:space="preserve">
+    <value>Containerul va apărea cu această literă ca unitate în „Acest PC”.</value>
+  </data>
+  <data name="Help_ReadOnly" xml:space="preserve">
+    <value>Fișierele pot fi văzute, dar nu modificate. Util când doar verificați ceva.</value>
+  </data>
+  <data name="Help_ProtectHidden" xml:space="preserve">
+    <value>Dacă deschideți partea exterioară (momeala) și veți scrie în ea, introduceți și parola containerului ascuns, pentru ca scrierea să nu suprascrie fișierele ascunse. Dacă vă privește cineva, nu o introduceți – în acest caz, pur și simplu nu scrieți în partea exterioară.</value>
+  </data>
+  <data name="Help_Pim" xml:space="preserve">
+    <value>Lăsați gol pentru containerele MaxaVault. Pentru un container creat cu VeraCrypt fără PIM introduceți 0; dacă are PIM – numărul lui.</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Setări</value>
+  </data>
+  <data name="Tab_General" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="Tab_Panic" xml:space="preserve">
+    <value>Panică</value>
+  </data>
+  <data name="Tab_Blur" xml:space="preserve">
+    <value>Estompare</value>
+  </data>
+  <data name="Tab_Autosave" xml:space="preserve">
+    <value>Salvare automată</value>
+  </data>
+  <data name="Tab_Security" xml:space="preserve">
+    <value>Securitate</value>
+  </data>
+  <data name="Set_Language" xml:space="preserve">
+    <value>Limba programului:</value>
+  </data>
+  <data name="Help_Language" xml:space="preserve">
+    <value>Limba se schimbă imediat, fără repornire.</value>
+  </data>
+  <data name="Set_CloseOnSleep" xml:space="preserve">
+    <value>Închide containerele la repaus și hibernare</value>
+  </data>
+  <data name="Help_CloseOnSleep" xml:space="preserve">
+    <value>Containerele se închid când calculatorul intră în repaus. Mai sigur (dacă cineva ia laptopul), dar trebuie să le deschideți din nou la reluare. Modificările nesalvate se pierd.</value>
+  </data>
+  <data name="Set_AlwaysCloseOnShutdown" xml:space="preserve">
+    <value>Containerele se închid întotdeauna când Windows se oprește sau repornește.</value>
+  </data>
+  <data name="Set_SaveOnPanic" xml:space="preserve">
+    <value>Salvează fișierele din container înainte de panică</value>
+  </data>
+  <data name="Help_SaveOnPanic" xml:space="preserve">
+    <value>La panică, programul salvează mai întâi fișierele deschise din container (Excel și Word – sigur, alte programe – o încercare) timp de cel mult 5 secunde, apoi închide. Dacă este dezactivată, panica închide imediat, fără salvare.</value>
+  </data>
+  <data name="Set_PanicHotkey" xml:space="preserve">
+    <value>Scurtătură pentru panică:</value>
+  </data>
+  <data name="Help_Hotkey" xml:space="preserve">
+    <value>Faceți clic în câmp și apăsați combinația (cu Ctrl, Alt sau Win). Delete o șterge. Dacă alt program folosește combinația, veți fi avertizat.</value>
+  </data>
+  <data name="Set_SecureWipe" xml:space="preserve">
+    <value>Ștergere sigură la golirea Coșului de reciclare</value>
+  </data>
+  <data name="Help_SecureWipe" xml:space="preserve">
+    <value>Fișierele din Coșul de reciclare sunt suprascrise înainte de ștergere. Mai lent. Pe un SSD ștergerea sigură nu este garantată.</value>
+  </data>
+  <data name="Set_BlurHotkey" xml:space="preserve">
+    <value>Scurtătură pentru estompare:</value>
+  </data>
+  <data name="Help_Blur" xml:space="preserve">
+    <value>Estompează doar ferestrele cu fișiere din container – de ex. când cineva stă în spatele dvs. Aceeași combinație le face din nou clare.</value>
+  </data>
+  <data name="Set_BlurInfo" xml:space="preserve">
+    <value>Buton flotant: un clic estompează/clarifică, dublu clic – panică.</value>
+  </data>
+  <data name="Set_Autosave" xml:space="preserve">
+    <value>Salvează automat fișierele din container</value>
+  </data>
+  <data name="Help_Autosave" xml:space="preserve">
+    <value>Programul salvează fișierele deschise din container la locul lor din container. Se păstrează ultimele 3 versiuni ale fiecărui fișier. Dacă scrieți într-o celulă, așteaptă. Fișierele noi, nesalvate niciodată, nu se salvează automat.</value>
+  </data>
+  <data name="Set_AutosaveInterval" xml:space="preserve">
+    <value>Interval:</value>
+  </data>
+  <data name="Set_Minutes" xml:space="preserve">
+    <value>min</value>
+  </data>
+  <data name="Set_DisableAutoRecover" xml:space="preserve">
+    <value>Dezactivează Recuperarea automată Office cât timp un container este deschis</value>
+  </data>
+  <data name="Help_AutoRecover" xml:space="preserve">
+    <value>Recuperarea automată din Excel și Word păstrează copii ale fișierelor pe unitatea C:, în afara containerului. Este dezactivată doar cât timp un container este deschis și restabilită apoi. În locul ei funcționează salvarea automată MaxaVault.</value>
+  </data>
+  <data name="Set_ClearPagefile" xml:space="preserve">
+    <value>Șterge fișierul de paginare la oprirea Windows</value>
+  </data>
+  <data name="Help_Pagefile" xml:space="preserve">
+    <value>Uneori Windows scrie părți din memorie (inclusiv din fișierele deschise) în fișierul de paginare de pe disc. Cu această opțiune, el este șters la oprire. Oprirea durează mai mult (până la câteva minute).</value>
+  </data>
+  <data name="Set_CleanTraces" xml:space="preserve">
+    <value>Curăță urmele containerului din Windows</value>
+  </data>
+  <data name="Help_CleanTraces" xml:space="preserve">
+    <value>Elimină înregistrările despre litera containerului și fișierele lui: Recente din Windows și Office, Jump Lists, ferestrele Deschidere/Salvare, bara de adrese, shellbags (foldere răsfoite), Prefetch, înregistrările Mount Manager. Curăță cât timp containerul este deschis, după închidere și la ieșire. Celelalte fișiere și înregistrări ale dvs. nu sunt atinse. Miniaturi: cât timp un container este deschis, Windows nu le păstrează în cache (sunt afișate, dar nu stocate); după închidere se șterge tot cache-ul de miniaturi și pictograme (Windows îl reface; fișierele blocate – la următoarea pornire a Windows).</value>
+  </data>
+  <data name="Set_NoMemory" xml:space="preserve">
+    <value>Programul nu ține minte parole, containere sau fișiere și nu păstrează jurnale. Se stochează doar aceste setări.</value>
+  </data>
+  <data name="Err_SameHotkey" xml:space="preserve">
+    <value>Scurtăturile pentru panică și estompare trebuie să fie diferite.</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>Ajutor și informații</value>
+  </data>
+  <data name="About_Help" xml:space="preserve">
+    <value>Selectați un container și apăsați „Deschide” – apare ca unitate. „Închide” îl blochează din nou. Butonul roșu PANICĂ închide totul deodată. Fiecare setare are un (?) cu o explicație.</value>
+  </data>
+  <data name="About_EngineTitle" xml:space="preserve">
+    <value>Motor și licență</value>
+  </data>
+  <data name="About_Donate" xml:space="preserve">
+    <value>Susțineți MaxaVault</value>
+  </data>
+  <data name="About_DonateSoon" xml:space="preserve">
+    <value> (în curând)</value>
+  </data>
+  <data name="Warn_HotkeyBusy" xml:space="preserve">
+    <value>Scurtătura {0} este folosită de alt program și nu funcționează pentru MaxaVault. Alegeți altă combinație în Setări → Panică.</value>
+  </data>
+  <data name="Set_EmptyBin" xml:space="preserve">
+    <value>Golește Coșul de reciclare la panică</value>
+  </data>
+  <data name="Help_EmptyBin" xml:space="preserve">
+    <value>La panică, Coșul de reciclare Windows este golit (pe toate unitățile) – poate conține fișiere șterse sau copii din container. Atenție: se șterge și tot restul din Coșul de reciclare.</value>
+  </data>
+  <data name="Traces_Title" xml:space="preserve">
+    <value>Urmele containerului în Windows</value>
+  </data>
+  <data name="Traces_Clean" xml:space="preserve">
+    <value>Curăță</value>
+  </data>
+  <data name="Traces_ColKind" xml:space="preserve">
+    <value>Tip</value>
+  </data>
+  <data name="Traces_ColWhat" xml:space="preserve">
+    <value>Ce</value>
+  </data>
+  <data name="Traces_ColWhere" xml:space="preserve">
+    <value>Unde</value>
+  </data>
+  <data name="Traces_Scanning" xml:space="preserve">
+    <value>Se caută…</value>
+  </data>
+  <data name="Traces_Info" xml:space="preserve">
+    <value>Se caută urme ale literelor de container: {0}. Nimic nu se șterge până nu apăsați „Curăță”. Celelalte fișiere și înregistrări ale dvs. nu sunt atinse.</value>
+  </data>
+  <data name="Traces_None" xml:space="preserve">
+    <value>Nu s-au găsit urme.</value>
+  </data>
+  <data name="Traces_Found" xml:space="preserve">
+    <value>Găsite pentru curățare: {0}.</value>
+  </data>
+  <data name="Traces_FoundInfo" xml:space="preserve">
+    <value>Doar pentru informare: {0} (Jump List al unui program necunoscut – eliminați înregistrarea manual, făcând clic dreapta pe program în bara de activități).</value>
+  </data>
+  <data name="Traces_Done" xml:space="preserve">
+    <value>Curățate: {0}. Nereușite: {1}.</value>
+  </data>
+  <data name="Set_ShowTraces" xml:space="preserve">
+    <value>Afișează urmele…</value>
+  </data>
+  <data name="Help_ShowTraces" xml:space="preserve">
+    <value>Arată ce urme ale containerelor există acum în Windows – inclusiv din sesiunile trecute. Mai întâi doar o listă; ștergerea are loc după „Curăță”.</value>
+  </data>
+  <data name="Tray_Show" xml:space="preserve">
+    <value>Afișează</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Închide toate containerele și ieși</value>
+  </data>
+  <data name="Wiz_Title" xml:space="preserve">
+    <value>Container nou</value>
+  </data>
+  <data name="Wiz_Back" xml:space="preserve">
+    <value>Înapoi</value>
+  </data>
+  <data name="Wiz_Next" xml:space="preserve">
+    <value>Înainte</value>
+  </data>
+  <data name="Wiz_Create" xml:space="preserve">
+    <value>Creează</value>
+  </data>
+  <data name="Wiz_Step" xml:space="preserve">
+    <value>Pasul {0} din {1}</value>
+  </data>
+  <data name="Wiz_P1" xml:space="preserve">
+    <value>Ce fel de container?</value>
+  </data>
+  <data name="Kind_Normal_File" xml:space="preserve">
+    <value>Fișier obișnuit</value>
+  </data>
+  <data name="Kind_Game" xml:space="preserve">
+    <value>Deghizat în date de joc</value>
+  </data>
+  <data name="Kind_Vhd" xml:space="preserve">
+    <value>Deghizat în imagine de disc virtual</value>
+  </data>
+  <data name="Kind_Archive" xml:space="preserve">
+    <value>Deghizat în arhivă</value>
+  </data>
+  <data name="Kind_Movie" xml:space="preserve">
+    <value>Container în film</value>
+  </data>
+  <data name="Help_KindNormal" xml:space="preserve">
+    <value>Un fișier criptat obișnuit cu nume neutru (de ex. backup.dat). Când se folosește: fișiere personale de zi cu zi pe propriul calculator. Totul din interior este criptat, dar fișierul arată ca niște date aleatorii – un expert poate bănui că este un container. Tipul cel mai rapid și mai simplu.</value>
+  </data>
+  <data name="Help_KindMovie" xml:space="preserve">
+    <value>Un fișier care rulează în orice player ca un film adevărat, dar se deschide ca un container cu MaxaVault și parola. Când se folosește: când fișierul trebuie să reziste la o privire mai atentă – chiar rulează. Alegeți un film adevărat – originalul nu este atins, se creează un fișier .mp4 nou (numele trebuie să se termine în .mp4). Dacă filmul trebuie recodificat, crearea poate dura o oră sau mai mult. Filmul însuși este momeala, deci nu se adaugă un container ascuns separat. Atenție: dacă alt program (editor, convertor) rescrie filmul, containerul se pierde. Dacă îl deschideți vreodată chiar cu VeraCrypt, alegeți SHA-512 și PIM 1415 – altfel VeraCrypt încearcă toți algoritmii și deschiderea durează multe minute.</value>
+  </data>
+  <data name="Wiz_P4Film" xml:space="preserve">
+    <value>Parola containerului din film</value>
+  </data>
+  <data name="Film_Source" xml:space="preserve">
+    <value>Film:</value>
+  </data>
+  <data name="Help_FilmSource" xml:space="preserve">
+    <value>Alegeți un film adevărat (MP4, MKV, AVI, MOV, WMV și altele – și H.265/HEVC, AV1, 10 biți). Originalul nu se modifică. Este nevoie de ffmpeg (se descarcă prima dată, cu acordul dvs.). Alegeți dacă filmul se recodifică sau își păstrează calitatea. Subtitrările, capitolele și datele despre titlu nu se transferă. Fișierul nou primește datele calendaristice ale filmului original.</value>
+  </data>
+  <data name="Film_Filter" xml:space="preserve">
+    <value>Filme</value>
+  </data>
+  <data name="Film_Probing" xml:space="preserve">
+    <value>Se citește filmul…</value>
+  </data>
+  <data name="Film_Info" xml:space="preserve">
+    <value>Durată {0}, cadru {1}, dimensiune {2}</value>
+  </data>
+  <data name="Film_ErrProbe" xml:space="preserve">
+    <value>Acest fișier nu poate fi citit ca film.</value>
+  </data>
+  <data name="Film_ErrNoSource" xml:space="preserve">
+    <value>Alegeți un film.</value>
+  </data>
+  <data name="Film_ErrSameFile" xml:space="preserve">
+    <value>Fișierul nou trebuie să fie diferit de filmul original.</value>
+  </data>
+  <data name="Film_ContainerSize" xml:space="preserve">
+    <value>Dimensiunea containerului:</value>
+  </data>
+  <data name="Help_FilmContainerSize" xml:space="preserve">
+    <value>Cât spațiu există în film pentru fișierele dvs.</value>
+  </data>
+  <data name="Film_TotalSize" xml:space="preserve">
+    <value>Dimensiunea totală a fișierului:</value>
+  </data>
+  <data name="Help_FilmTotalSize" xml:space="preserve">
+    <value>Cât de mare este fișierul final (programul îl face exact de această dimensiune). Cel mai plauzibil este aproximativ dimensiunea originalului. Ce rămâne după container revine filmului – dacă nu ajunge, filmul se recodifică la o rată de biți mai mică.</value>
+  </data>
+  <data name="Film_PlanCopy" xml:space="preserve">
+    <value>Rămân {0} pentru film. Filmul încape fără recodificare – calitatea nu se schimbă.</value>
+  </data>
+  <data name="Film_PlanTranscode" xml:space="preserve">
+    <value>Rămân {0} pentru film. Filmul va fi recodificat: video la circa {1} kbit/s (se recomandă cel puțin {2} kbit/s pentru această rezoluție).</value>
+  </data>
+  <data name="Film_WarnImpossible" xml:space="preserve">
+    <value>Nu rămâne destul spațiu pentru film. Micșorați containerul sau măriți dimensiunea totală.</value>
+  </data>
+  <data name="Film_WarnLowQuality" xml:space="preserve">
+    <value>Atenție: rata de biți este mică – filmul va arăta prost, ceea ce poate părea suspect.</value>
+  </data>
+  <data name="Film_WarnRatio" xml:space="preserve">
+    <value>Atenție: containerul este o parte mare din fișier (peste 25 %). Un expert cu un analizor MP4 va observa mai ușor nepotrivirea. Se recomandă cel mult 20 %.</value>
+  </data>
+  <data name="Film_ErrImpossible" xml:space="preserve">
+    <value>Aceste dimensiuni nu funcționează – vedeți nota de mai sus.</value>
+  </data>
+  <data name="Film_AskContinue" xml:space="preserve">
+    <value>Continuați totuși?</value>
+  </data>
+  <data name="Film_StageTranscode" xml:space="preserve">
+    <value>Se recodifică filmul: {0} %, au mai rămas circa {1}. Puteți opri cu "Anulare".</value>
+  </data>
+  <data name="Film_StageRemux" xml:space="preserve">
+    <value>Se mută filmul în MP4 (fără recodificare): {0} %, au mai rămas circa {1}. Puteți opri cu "Anulare".</value>
+  </data>
+  <data name="Film_ErrNoFfmpeg" xml:space="preserve">
+    <value>ffmpeg lipsește sau este deteriorat – alegeți din nou filmul pentru a-l descărca.</value>
+  </data>
+  <data name="Film_Done" xml:space="preserve">
+    <value>Containerul în film este gata. Rulează într-un player ca un film obișnuit și se deschide în MaxaVault cu parola.</value>
+  </data>
+  <data name="Wiz_WithHidden" xml:space="preserve">
+    <value>Cu un container ascuns în interior (momeală + fișiere reale)</value>
+  </data>
+  <data name="Help_Hidden" xml:space="preserve">
+    <value>Containerul are două parole. Prima deschide partea exterioară – o momeală cu fișiere personale plauzibile, pe care o puteți arăta sub presiune. A doua deschide containerul ascuns cu fișierele reale. Nimeni nu poate dovedi că cel ascuns există. Când se folosește: dacă cineva v-ar putea obliga să dezvăluiți o parolă. Risc: scrierea în partea exterioară fără protecția containerului ascuns poate suprascrie fișierele ascunse.</value>
+  </data>
+  <data name="Wiz_HiddenNote" xml:space="preserve">
+    <value>Atenție: scrierea în partea exterioară poate suprascrie fișierele ascunse dacă protecția nu este activată. De aceea, după creare, programul deschide partea exterioară cu protecție – adăugați momeala atunci. Mai târziu, scrieți în partea exterioară doar cu protecție („Deschide” → „Avansat”).</value>
+  </data>
+  <data name="Wiz_P2" xml:space="preserve">
+    <value>Unde și cu ce nume?</value>
+  </data>
+  <data name="Wiz_File" xml:space="preserve">
+    <value>Fișierul containerului:</value>
+  </data>
+  <data name="Help_WizFile" xml:space="preserve">
+    <value>Alegeți un nume neutru, fără cuvinte ca „secret” sau „criptat”. Un fișier existent nu este suprascris niciodată.</value>
+  </data>
+  <data name="Wiz_NameIdeas" xml:space="preserve">
+    <value>Idei de nume:</value>
+  </data>
+  <data name="Wiz_FreeSpace" xml:space="preserve">
+    <value>Spațiu liber pe {0} – {1}</value>
+  </data>
+  <data name="Wiz_P3" xml:space="preserve">
+    <value>Cât de mare?</value>
+  </data>
+  <data name="Wiz_Size" xml:space="preserve">
+    <value>Dimensiunea containerului:</value>
+  </data>
+  <data name="Help_Size" xml:space="preserve">
+    <value>Dimensiunea completă se ocupă pe disc imediat. Programul face dimensiunea nerotundă (± până la 3 %), ca să nu trădeze un container. Crearea unui container mare durează – fișierul se umple cu date aleatorii.</value>
+  </data>
+  <data name="Wiz_HiddenSize" xml:space="preserve">
+    <value>Dimensiunea containerului ascuns:</value>
+  </data>
+  <data name="Help_HiddenSize" xml:space="preserve">
+    <value>Cel ascuns se află la sfârșitul containerului. Cel mult 70 % din dimensiune, ca să rămână loc pentru momeală.</value>
+  </data>
+  <data name="Wiz_NaturalNote" xml:space="preserve">
+    <value>Minimum 10 MB. Dimensiunea exactă va fi puțin diferită (naturală, nerotundă).</value>
+  </data>
+  <data name="Wiz_P4" xml:space="preserve">
+    <value>Parolă</value>
+  </data>
+  <data name="Wiz_P4Outer" xml:space="preserve">
+    <value>Parola părții exterioare (momeală)</value>
+  </data>
+  <data name="Wiz_Confirm" xml:space="preserve">
+    <value>Repetați parola:</value>
+  </data>
+  <data name="Help_NewPassword" xml:space="preserve">
+    <value>Recomandat: cel puțin 20 de caractere, de ex. o propoziție cu cifre. O parolă uitată NU poate fi recuperată – decât cu cheia de recuperare de la ultimul pas.</value>
+  </data>
+  <data name="Wiz_P5" xml:space="preserve">
+    <value>Parola containerului ascuns</value>
+  </data>
+  <data name="Help_HiddenPassword" xml:space="preserve">
+    <value>Diferită de parola momelii. Nu spuneți nimănui această parolă.</value>
+  </data>
+  <data name="Wiz_HiddenPwNote" xml:space="preserve">
+    <value>Fișierele-cheie de la pasul anterior sunt valabile și pentru containerul ascuns.</value>
+  </data>
+  <data name="Wiz_P6" xml:space="preserve">
+    <value>Cheie de recuperare</value>
+  </data>
+  <data name="Wiz_MakeRecovery" xml:space="preserve">
+    <value>Creează o cheie de recuperare (recomandat)</value>
+  </data>
+  <data name="Help_Recovery" xml:space="preserve">
+    <value>Dacă uitați parola, setați una nouă cu această cheie. Cheia este încorporată chiar în container și rămâne valabilă după schimbarea parolei. Scrieți-o pe hârtie – nu în calculator. Risc: cine găsește hârtia și containerul poate intra.</value>
+  </data>
+  <data name="Wiz_RecoveryMain" xml:space="preserve">
+    <value>Cheie de recuperare – scrieți-o pe hârtie:</value>
+  </data>
+  <data name="Wiz_RecoveryOuter" xml:space="preserve">
+    <value>Cheia pentru partea exterioară (momeală):</value>
+  </data>
+  <data name="Wiz_RecoveryHidden" xml:space="preserve">
+    <value>Cheia pentru containerul ascuns (păstrați-o separat):</value>
+  </data>
+  <data name="Wiz_Written" xml:space="preserve">
+    <value>Am scris cheia (cheile) pe hârtie</value>
+  </data>
+  <data name="Wiz_OpenDecoy" xml:space="preserve">
+    <value>După creare, deschide partea exterioară cu protecție, ca să pot adăuga momeala</value>
+  </data>
+  <data name="Help_Decoy" xml:space="preserve">
+    <value>Momeala trebuie să pară folosită: adăugați fișiere personale de dimensiuni plauzibile (fotografii, documente). Acum programul știe ambele parole și protejează containerul ascuns în timp ce scrieți.</value>
+  </data>
+  <data name="Wiz_Working" xml:space="preserve">
+    <value>Se creează…</value>
+  </data>
+  <data name="Wiz_DontClose" xml:space="preserve">
+    <value>Nu opriți calculatorul.</value>
+  </data>
+  <data name="Wiz_ErrFolder" xml:space="preserve">
+    <value>Folderul nu există.</value>
+  </data>
+  <data name="Wiz_ErrExists" xml:space="preserve">
+    <value>Un astfel de fișier există deja. Alegeți alt nume – un fișier existent nu este suprascris niciodată.</value>
+  </data>
+  <data name="Wiz_ErrSize" xml:space="preserve">
+    <value>Introduceți o dimensiune de cel puțin 10 MB.</value>
+  </data>
+  <data name="Wiz_ErrNoSpace" xml:space="preserve">
+    <value>Spațiu insuficient pe disc (liber: {0}).</value>
+  </data>
+  <data name="Wiz_ErrHiddenSize" xml:space="preserve">
+    <value>Dimensiunea ascunsă trebuie să fie între 5 MB și {0}.</value>
+  </data>
+  <data name="Wiz_ErrTooLong" xml:space="preserve">
+    <value>Parola este prea lungă (cel mult 128 de octeți).</value>
+  </data>
+  <data name="Wiz_ErrMismatch" xml:space="preserve">
+    <value>Cele două parole nu se potrivesc.</value>
+  </data>
+  <data name="Wiz_ErrSameAsOuter" xml:space="preserve">
+    <value>Parola ascunsă trebuie să difere de parola momelii.</value>
+  </data>
+  <data name="Wiz_AskWeak" xml:space="preserve">
+    <value>Parola este slabă și ar putea fi spartă. Continuați totuși?</value>
+  </data>
+  <data name="Wiz_ErrWritten" xml:space="preserve">
+    <value>Confirmați că ați notat cheia – sau debifați caseta.</value>
+  </data>
+  <data name="Strength_Weak" xml:space="preserve">
+    <value>Slabă</value>
+  </data>
+  <data name="Strength_Medium" xml:space="preserve">
+    <value>Medie</value>
+  </data>
+  <data name="Strength_Strong" xml:space="preserve">
+    <value>Puternică</value>
+  </data>
+  <data name="Strength_VeryStrong" xml:space="preserve">
+    <value>Foarte puternică</value>
+  </data>
+  <data name="Wiz_StageFill" xml:space="preserve">
+    <value>Se creează fișierul și se formatează…</value>
+  </data>
+  <data name="Wiz_StageRecovery" xml:space="preserve">
+    <value>Se scrie cheia de recuperare…</value>
+  </data>
+  <data name="Wiz_StageDecoy" xml:space="preserve">
+    <value>Se deschide partea exterioară cu protecție…</value>
+  </data>
+  <data name="Wiz_Failed" xml:space="preserve">
+    <value>Containerul nu a fost creat.</value>
+  </data>
+  <data name="Wiz_Done" xml:space="preserve">
+    <value>Containerul a fost creat. Deschideți-l cu „Deschide”.</value>
+  </data>
+  <data name="Wiz_DoneDecoy" xml:space="preserve">
+    <value>Containerul a fost creat. Partea exterioară este deschisă cu protecție – adăugați momeala și închideți-o.</value>
+  </data>
+  <data name="Help_KindGame" xml:space="preserve">
+    <value>Containerul arată ca un fișier de date al unui joc (de ex. textures_02.pak), iar programul propune să fie pus în folderul unui joc (Steam, Epic, C:\Games). Când se folosește: dacă sunt instalate jocuri – acolo fișierele mari necunoscute sunt normale. Riscuri: o actualizare, o verificare a fișierelor sau dezinstalarea jocului poate șterge sau înlocui fișierul necunoscut – păstrați o copie de rezervă. Un expert poate observa că fișierul nu aparține jocului.</value>
+  </data>
+  <data name="Help_KindVhd" xml:space="preserve">
+    <value>Containerul arată ca o imagine de disc virtual (de ex. laptop_vechi.vhdx) – o copie de rezervă veche sau o mașină virtuală. Când se folosește: pentru containere mari (câțiva GB), fiindcă astfel de imagini sunt de obicei mari. Riscuri: dacă cineva face dublu clic pe .vhdx, Windows încearcă să îl atașeze și anunță că este deteriorat. Un expert poate verifica faptul că în interior nu este un disc adevărat.</value>
+  </data>
+  <data name="Help_KindArchive" xml:space="preserve">
+    <value>Containerul arată ca o arhivă (de ex. poze_2019.7z). Când se folosește: dimensiuni medii, într-un folder cu documente sau copii de rezervă. Riscuri: un program de arhivare (7-Zip, WinRAR) va spune că arhiva este deteriorată – plauzibil pentru o arhivă veche, dar o persoană curioasă poate deveni suspicioasă. Nu o „reparați” niciodată cu un program de arhivare – containerul se distruge.</value>
+  </data>
+  <data name="Film_ErrExtension" xml:space="preserve">
+    <value>Un container în film trebuie să aibă extensia .mp4 (în interior este mereu MP4). Altă extensie, de ex. .mkv, trădează fișierul la prima verificare.</value>
+  </data>
+  <data name="Tr_Title" xml:space="preserve">
+    <value>Recodificarea filmului</value>
+  </data>
+  <data name="Tr_Warning" xml:space="preserve">
+    <value>Filmul trebuie recodificat. Procesorul va fi ocupat mult timp. Pe un calculator slab sau vechi (mai ales un laptop vechi cu răcirea plină de praf) este mai bine să nu o faceți: se poate supraîncălzi și poate reporni sau se poate opri la jumătate.</value>
+  </data>
+  <data name="Tr_Measuring" xml:space="preserve">
+    <value>Se măsoară viteza pe un fragment scurt din film…</value>
+  </data>
+  <data name="Tr_Measured" xml:space="preserve">
+    <value>Timp estimat (măsurat pe acest calculator cu acest film):</value>
+  </data>
+  <data name="Tr_MeasureFailed" xml:space="preserve">
+    <value>Viteza nu a putut fi măsurată.</value>
+  </data>
+  <data name="Tr_Fast" xml:space="preserve">
+    <value>Rapid – {0} (toate cele {2} nuclee, ~100 %)</value>
+  </data>
+  <data name="Tr_Balanced" xml:space="preserve">
+    <value>Echilibrat – {0} ({1} din {2} nuclee; calculatorul rămâne utilizabil)</value>
+  </data>
+  <data name="Tr_Gentle" xml:space="preserve">
+    <value>Lejer – {0} ({1} din {2} nuclee, prioritate mică; pentru calculatoare vechi)</value>
+  </data>
+  <data name="Tr_TimeHM" xml:space="preserve">
+    <value>~{0} h {1} min</value>
+  </data>
+  <data name="Tr_TimeM" xml:space="preserve">
+    <value>~{0} min</value>
+  </data>
+  <data name="Tr_Note" xml:space="preserve">
+    <value>În timpul lucrului veți vedea progresul și timpul rămas și puteți opri oricând. Filmul original nu se modifică.</value>
+  </data>
+  <data name="Tr_Start" xml:space="preserve">
+    <value>Pornește</value>
+  </data>
+  <data name="Help_LoadFast" xml:space="preserve">
+    <value>Folosește tot procesorul. Cel mai scurt timp, dar calculatorul este lent între timp și se încălzește. Doar pentru un calculator cu răcire bună.</value>
+  </data>
+  <data name="Help_LoadBalanced" xml:space="preserve">
+    <value>Folosește circa jumătate din procesor, cu prioritate mai mică. Durează mai mult, dar puteți lucra în continuare. Recomandat.</value>
+  </data>
+  <data name="Help_LoadGentle" xml:space="preserve">
+    <value>Folosește circa un sfert din procesor, cu cea mai mică prioritate. Durează cel mai mult, dar încălzește cel mai puțin calculatorul. Pentru laptopuri vechi.</value>
+  </data>
+  <data name="Film_WarnName" xml:space="preserve">
+    <value>Numele conține cuvinte care nu se potrivesc cu conținutul: {0}. În interior filmul este mereu H.264 + AAC în MP4 – un instrument ca MediaInfo arată imediat nepotrivirea.
+
+Păstrați totuși acest nume?</value>
+  </data>
+  <data name="Set_SecureDesktop" xml:space="preserve">
+    <value>Introdu parolele pe un ecran securizat</value>
+  </data>
+  <data name="Help_SecureDesktop" xml:space="preserve">
+    <value>După „Deschide”, ecranul trece la un desktop separat, protejat (ca solicitarea UAC din Windows), iar parola se scrie acolo. Keyloggerele obișnuite și programele de captură a ecranului rulează pe desktopul normal și nu îl pot vedea. NU protejează împotriva unui virus cu drepturi de administrator. Ecranul se închide singur după 2 minute.</value>
+  </data>
+  <data name="Open_SecureNote" xml:space="preserve">
+    <value>Parola se introduce pe un ecran securizat după ce apăsați „Deschide”.</value>
+  </data>
+  <data name="Open_HiddenSecureNote" xml:space="preserve">
+    <value>Și parola containerului ascuns se cere pe ecranul securizat.</value>
+  </data>
+  <data name="Err_SecureDesktop" xml:space="preserve">
+    <value>Ecranul securizat nu este disponibil – scrieți parola aici.</value>
+  </data>
+  <data name="Sec_Info" xml:space="preserve">
+    <value>Ecran securizat: alte programe nu pot vedea ce scrieți aici. Enter – deschide, Esc – anulează.</value>
+  </data>
+  <data name="Set_ClearClipboard" xml:space="preserve">
+    <value>Șterge clipboardul la panică și la ieșire</value>
+  </data>
+  <data name="Help_ClearClipboard" xml:space="preserve">
+    <value>Clipboardul poate conține text copiat dintr-un fișier din container. Se șterge la panică și la ieșirea din program. O parolă lipită într-un câmp de parolă este întotdeauna eliminată imediat din clipboard. Câmpurile de parolă nu pot fi copiate.</value>
+  </data>
+  <data name="Set_CheckAntivirus" xml:space="preserve">
+    <value>Verifică antivirusul la pornire</value>
+  </data>
+  <data name="Help_CheckAntivirus" xml:space="preserve">
+    <value>Întreabă Windows ce antivirus este înregistrat (Defender, Kaspersky, ESET, Avast și altele) și dacă este activat și actualizat. Dacă nu – doar un avertisment. MaxaVault nu este antivirus: un keylogger sau un virus din calculator vede ce faceți, indiferent de program.</value>
+  </data>
+  <data name="Av_Unknown" xml:space="preserve">
+    <value>Antivirus: nu poate fi verificat pe acest Windows.</value>
+  </data>
+  <data name="Av_None" xml:space="preserve">
+    <value>Antivirus: niciunul înregistrat în Windows.</value>
+  </data>
+  <data name="Av_Label" xml:space="preserve">
+    <value>Antivirus:</value>
+  </data>
+  <data name="Av_Off" xml:space="preserve">
+    <value>dezactivat</value>
+  </data>
+  <data name="Av_Old" xml:space="preserve">
+    <value>neactualizat</value>
+  </data>
+  <data name="Av_Ok" xml:space="preserve">
+    <value>activat și actualizat</value>
+  </data>
+  <data name="Av_Warn" xml:space="preserve">
+    <value>Nu există niciun antivirus activat și actualizat. Un keylogger sau un virus v-ar putea vedea parolele și fișierele. Activați sau actualizați antivirusul înainte de a folosi containere.</value>
+  </data>
+  <data name="Sig_Valid" xml:space="preserve">
+    <value>Semnătura digitală a MaxaVault: validă.</value>
+  </data>
+  <data name="Sig_Unsigned" xml:space="preserve">
+    <value>Semnătura digitală a MaxaVault: această versiune nu este semnată – o modificare a programului nu poate fi detectată. Descărcați doar de pe site-ul oficial.</value>
+  </data>
+  <data name="Sig_Invalid" xml:space="preserve">
+    <value>Semnătura digitală a MaxaVault: NEVALIDĂ – programul a fost modificat după semnare.</value>
+  </data>
+  <data name="Sig_Unknown" xml:space="preserve">
+    <value>Semnătura digitală a MaxaVault: nu poate fi verificată.</value>
+  </data>
+  <data name="Sig_InvalidWarn" xml:space="preserve">
+    <value>Semnătura digitală a MaxaVault este NEVALIDĂ – fișierele programului au fost schimbate după semnare. Nu introduceți parole. Descărcați din nou MaxaVault de pe site-ul oficial.</value>
+  </data>
+  <data name="Wiz_KeyfileTip" xml:space="preserve">
+    <value>Pentru containere importante: adăugați un fișier-cheie de pe un stick USB păstrat separat – atunci doar parola nu este de ajuns.</value>
+  </data>
+  <data name="Wiz_KeyfileLocal" xml:space="preserve">
+    <value>Fișierul-cheie se află pe acest calculator. Este mai sigur pe un stick USB păstrat separat.</value>
+  </data>
+  <data name="Film_ModeKeep" xml:space="preserve">
+    <value>Fără recodificare – filmul își păstrează calitatea</value>
+  </data>
+  <data name="Film_ModeTranscode" xml:space="preserve">
+    <value>Cu recodificare – la dimensiunea totală aleasă de mine</value>
+  </data>
+  <data name="Help_FilmModeKeep" xml:space="preserve">
+    <value>Imaginea este mutată în MP4 neschimbată (H.264, HEVC/H.265 sau AV1) – rapid (minute) și fără pierderi. Fișierul final are dimensiunea filmului plus cea a containerului. HEVC rulează în VLC, PotPlayer, pe televizoare și în Windows cu extensia HEVC gratuită. Sunetul pe care MP4 nu îl acceptă (DTS, TrueHD) devine AAC; 5.1 rămâne 5.1.</value>
+  </data>
+  <data name="Help_FilmModeTranscode" xml:space="preserve">
+    <value>Filmul se recodifică în H.264, astfel încât fișierul final să aibă exact dimensiunea aleasă (de exemplu dimensiunea originalului). Rulează oriunde, dar durează mult (circa o oră pe acest calculator), iar calitatea este puțin mai slabă.</value>
+  </data>
+  <data name="Film_ErrProbeEmpty" xml:space="preserve">
+    <value>ffmpeg-ul integrat nu a returnat date. Poate că un antivirus îl blochează – permiteți folderul MaxaVault (ffmpeg\ffmpeg.exe și ffprobe.exe) în antivirus și încercați din nou.</value>
+  </data>
+  <data name="Set_ExitOnPanic" xml:space="preserve">
+    <value>Ieși din program după panică</value>
+  </data>
+  <data name="Help_ExitOnPanic" xml:space="preserve">
+    <value>După panică, MaxaVault se închide și el, astfel încât nimic de pe ecran să nu arate că rula. Dezactivat – programul rămâne deschis după închiderea containerelor.</value>
+  </data>
+  <data name="Film_ErrContained" xml:space="preserve">
+    <value>Antivirusul dvs. a izolat ffmpeg-ul integrat (de exemplu COMODO "Auto-Containment"): rulează, dar fișierele lui ajung în sandboxul antivirusului (C:\VTRoot), nu acolo unde are nevoie de ele MaxaVault. Adăugați folderul MaxaVault (C:\Program Files\MaxaVault sau folderul versiunii portabile) la programele de încredere sau la excluderile de izolare ale antivirusului și încercați din nou.</value>
+  </data>
+  <data name="Pw_Lower" xml:space="preserve">
+    <value>litere mici</value>
+  </data>
+  <data name="Pw_Upper" xml:space="preserve">
+    <value>litere mari</value>
+  </data>
+  <data name="Pw_Digits" xml:space="preserve">
+    <value>cifre</value>
+  </data>
+  <data name="Pw_Symbols" xml:space="preserve">
+    <value>simboluri</value>
+  </data>
+  <data name="Pw_Other" xml:space="preserve">
+    <value>chirilice/altele</value>
+  </data>
+  <data name="Pw_TimeInstant" xml:space="preserve">
+    <value>instantaneu</value>
+  </data>
+  <data name="Pw_TimeSec" xml:space="preserve">
+    <value>{0} s</value>
+  </data>
+  <data name="Pw_TimeMin" xml:space="preserve">
+    <value>{0} min</value>
+  </data>
+  <data name="Pw_TimeHour" xml:space="preserve">
+    <value>{0} h</value>
+  </data>
+  <data name="Pw_TimeDay" xml:space="preserve">
+    <value>{0} zile</value>
+  </data>
+  <data name="Pw_TimeYear" xml:space="preserve">
+    <value>{0} ani</value>
+  </data>
+  <data name="Pw_TimeHuge" xml:space="preserve">
+    <value>peste un miliard de ani</value>
+  </data>
+  <data name="Ff_Title" xml:space="preserve">
+    <value>ffmpeg pentru containerul în film</value>
+  </data>
+  <data name="Ff_Intro" xml:space="preserve">
+    <value>Un container în film are nevoie de ffmpeg – un program video gratuit (licență LGPL). Nu este inclus în MaxaVault.</value>
+  </data>
+  <data name="Ff_Note" xml:space="preserve">
+    <value>MaxaVault acceptă doar exact această versiune: fișierul este verificat după suma de control, iar o altă versiune sau un fișier modificat este refuzat. Un ffmpeg aflat deja în calculator nu este folosit (poate fi altă versiune sau modificat).</value>
+  </data>
+  <data name="Ff_Failed" xml:space="preserve">
+    <value>Fișierul nu a putut fi configurat.</value>
+  </data>
+  <data name="Ff_Step1" xml:space="preserve">
+    <value>1. Descărcați versiunea verificată de ffmpeg în browser (un singur fișier, circa {0}).</value>
+  </data>
+  <data name="Ff_OpenPage" xml:space="preserve">
+    <value>Deschide pagina de descărcare</value>
+  </data>
+  <data name="Ff_Step2" xml:space="preserve">
+    <value>2. Când se termină descărcarea, selectați fișierul. MaxaVault îl verifică și îl pune lângă program.</value>
+  </data>
+  <data name="Ff_PickFile" xml:space="preserve">
+    <value>Selectează fișierul descărcat…</value>
+  </data>
+  <data name="Ff_AfterOpen" xml:space="preserve">
+    <value>Descărcarea a început în browser. Când se termină, apăsați „Selectează fișierul descărcat…”.</value>
+  </data>
+  <data name="Ff_Checking" xml:space="preserve">
+    <value>Se verifică fișierul…</value>
+  </data>
+  <data name="Ff_WrongFile" xml:space="preserve">
+    <value>Acesta nu este fișierul ffmpeg așteptat (suma de control nu se potrivește) – poate fi altă versiune sau modificat, așa că MaxaVault nu îl va folosi. Descărcați-l din nou cu butonul „Deschide pagina de descărcare”.</value>
+  </data>
+  <data name="Fl_Title" xml:space="preserve">
+    <value>Criptarea unui stick USB</value>
+  </data>
+  <data name="Fl_Head" xml:space="preserve">
+    <value>Criptarea întregului stick USB</value>
+  </data>
+  <data name="Fl_Disk" xml:space="preserve">
+    <value>Stick USB:</value>
+  </data>
+  <data name="Fl_Refresh" xml:space="preserve">
+    <value>Reîmprospătează</value>
+  </data>
+  <data name="Fl_NoDisk" xml:space="preserve">
+    <value>Nu s-a găsit niciun stick USB sau card de memorie. Introduceți unul și apăsați „Reîmprospătează”. Discurile interne și de sistem nu sunt afișate niciodată.</value>
+  </data>
+  <data name="Fl_Portable" xml:space="preserve">
+    <value>Creează o partiție mică necriptată cu MaxaVault portabil</value>
+  </data>
+  <data name="Help_FlPortable" xml:space="preserve">
+    <value>Da – stickul primește o partiție mică necriptată (circa 320 MB) cu MaxaVault copiat din această instalare (aceeași versiune, fără internet) și o partiție criptată pentru restul. Comod: stickul se deschide pe orice calculator. Dar arată că stickul este criptat cu MaxaVault. Nu – se criptează tot stickul și nu rămâne nicio urmă vizibilă a MaxaVault (aveți nevoie de MaxaVault pe calculator ca să îl deschideți).</value>
+  </data>
+  <data name="Fl_Quick" xml:space="preserve">
+    <value>Rapid (nu șterge datele vechi)</value>
+  </data>
+  <data name="Help_FlQuick" xml:space="preserve">
+    <value>Dezactivat (recomandat): tot stickul se umple mai întâi cu date aleatorii – fișierele vechi sunt distruse și nimeni nu poate spune cât din stick este folosit. Lent (circa 1–2 minute pe GB). Activat: se scriu doar începutul și sfârșitul – rapid, dar conținutul vechi rămâne lizibil în spațiul nefolosit până când este suprascris.</value>
+  </data>
+  <data name="Fl_Start" xml:space="preserve">
+    <value>Criptează stickul</value>
+  </data>
+  <data name="Fl_Confirm" xml:space="preserve">
+    <value>TOT ce este pe {0} va fi șters. Acest lucru nu poate fi anulat. Continuați?</value>
+  </data>
+  <data name="Fl_Stage_partition" xml:space="preserve">
+    <value>Se creează partițiile…</value>
+  </data>
+  <data name="Fl_Stage_copy" xml:space="preserve">
+    <value>Se copiază MaxaVault portabil…</value>
+  </data>
+  <data name="Fl_Stage_fill" xml:space="preserve">
+    <value>Se criptează (umplere cu date aleatorii)…</value>
+  </data>
+  <data name="Fl_Stage_format" xml:space="preserve">
+    <value>Se formatează partea criptată…</value>
+  </data>
+  <data name="Fl_Done" xml:space="preserve">
+    <value>Stickul este criptat. Deschideți-l cu „Deschide” → „Stick USB…”.</value>
+  </data>
+  <data name="Fl_DonePortable" xml:space="preserve">
+    <value>Stickul este criptat. Partiția mică conține MaxaVault portabil; deschideți partea criptată cu „Deschide” → „Stick USB…”.</value>
+  </data>
+  <data name="Fl_Failed" xml:space="preserve">
+    <value>Stickul nu a putut fi criptat.</value>
+  </data>
+  <data name="Fl_Whole" xml:space="preserve">
+    <value>tot stickul</value>
+  </data>
+  <data name="Fl_PartitionN" xml:space="preserve">
+    <value>partiția {0} ({1})</value>
+  </data>
+  <data name="Fl_NoneToOpen" xml:space="preserve">
+    <value>Nu s-a găsit niciun stick USB cu parte criptată.</value>
+  </data>
+  <data name="Fl_UpdatePortable" xml:space="preserve">
+    <value>Pe stickul USB se află un MaxaVault portabil mai vechi ({0}) decât acesta ({1}). Actualizați versiunea portabilă de pe stick?</value>
+  </data>
+  <data name="Fl_Updated" xml:space="preserve">
+    <value>Versiunea portabilă de pe stick a fost actualizată.</value>
+  </data>
+  <data name="Fl_UpdateFailed" xml:space="preserve">
+    <value>Versiunea portabilă nu a putut fi actualizată.</value>
+  </data>
+  <data name="Item_Flash" xml:space="preserve">
+    <value>Stick USB ({0})</value>
+  </data>
+  <data name="Btn_Flash" xml:space="preserve">
+    <value>Stick USB…</value>
+  </data>
+  <data name="Kind_Flash" xml:space="preserve">
+    <value>Tot stickul USB</value>
+  </data>
+  <data name="Help_KindFlash" xml:space="preserve">
+    <value>Criptează tot stickul USB sau cardul de memorie (tot ce este pe el se șterge). Alegeți dacă se creează o partiție mică necriptată cu MaxaVault portabil. Se deschide ca orice container – „Deschide” → „Stick USB…” – și cu VeraCrypt.</value>
+  </data>
+  <data name="Fl_HiddenPercent" xml:space="preserve">
+    <value>Dimensiunea containerului ascuns (cota din partea criptată):</value>
+  </data>
+  <data name="Fl_Stage_recovery" xml:space="preserve">
+    <value>Se scriu cheile de recuperare…</value>
+  </data>
+  <data name="Fl_Stage_decoy" xml:space="preserve">
+    <value>Se deschide partea exterioară cu protecție…</value>
+  </data>
+  <data name="Pw_Stats2" xml:space="preserve">
+    <value>{0} caractere · {1}</value>
+  </data>
+  <data name="Pw_CrackHead" xml:space="preserve">
+    <value>Timp de spargere (mediu, aproximativ):</value>
+  </data>
+  <data name="Pw_CrackOneGpu" xml:space="preserve">
+    <value>1 placă grafică – {0}</value>
+  </data>
+  <data name="Pw_CrackFarm" xml:space="preserve">
+    <value>1000 de plăci grafice – {0}</value>
+  </data>
+  <data name="Pw_CrackState" xml:space="preserve">
+    <value>un stat cu resurse uriașe – {0}</value>
+  </data>
+  <data name="Pw_KeyfileNote" xml:space="preserve">
+    <value>Cu un fișier-cheie, spargerea parolei este practic imposibilă – cât timp fișierul-cheie este păstrat separat de container.</value>
+  </data>
+  <data name="Pw_Approx" xml:space="preserve">
+    <value>Estimarea este aproximativă. Nimic din ce scrieți nu se salvează.</value>
+  </data>
+  <data name="Zx_StraightRows" xml:space="preserve">
+    <value>Șirurile drepte de taste sunt ușor de ghicit.</value>
+  </data>
+  <data name="Zx_ShortKeyboard" xml:space="preserve">
+    <value>Modelele scurte de pe tastatură sunt ușor de ghicit.</value>
+  </data>
+  <data name="Zx_LongerKeyboard" xml:space="preserve">
+    <value>Folosiți un model mai lung pe tastatură, cu mai multe schimbări de direcție.</value>
+  </data>
+  <data name="Zx_RepeatsPattern" xml:space="preserve">
+    <value>Repetările ca „abcabcabc” sunt doar puțin mai greu de ghicit decât „abc”.</value>
+  </data>
+  <data name="Zx_RepeatsChar" xml:space="preserve">
+    <value>Repetările ca „aaa” sunt ușor de ghicit.</value>
+  </data>
+  <data name="Zx_AvoidRepeats" xml:space="preserve">
+    <value>Evitați cuvintele și caracterele repetate.</value>
+  </data>
+  <data name="Zx_Sequences" xml:space="preserve">
+    <value>Secvențele ca abc sau 6543 sunt ușor de ghicit.</value>
+  </data>
+  <data name="Zx_AvoidSequences" xml:space="preserve">
+    <value>Evitați secvențele.</value>
+  </data>
+  <data name="Zx_RecentYears" xml:space="preserve">
+    <value>Anii recenți sunt ușor de ghicit.</value>
+  </data>
+  <data name="Zx_AvoidRecentYears" xml:space="preserve">
+    <value>Evitați anii recenți.</value>
+  </data>
+  <data name="Zx_AvoidYearsYou" xml:space="preserve">
+    <value>Evitați anii care au legătură cu dvs.</value>
+  </data>
+  <data name="Zx_AvoidDates" xml:space="preserve">
+    <value>Evitați datele și anii care au legătură cu dvs.</value>
+  </data>
+  <data name="Zx_Dates" xml:space="preserve">
+    <value>Datele calendaristice sunt adesea ușor de ghicit.</value>
+  </data>
+  <data name="Zx_Top10" xml:space="preserve">
+    <value>Aceasta este una dintre cele mai folosite 10 parole.</value>
+  </data>
+  <data name="Zx_Top100" xml:space="preserve">
+    <value>Aceasta este una dintre cele mai folosite 100 de parole.</value>
+  </data>
+  <data name="Zx_VeryCommon" xml:space="preserve">
+    <value>Aceasta este o parolă foarte des întâlnită.</value>
+  </data>
+  <data name="Zx_SimilarCommon" xml:space="preserve">
+    <value>Aceasta seamănă cu o parolă des folosită.</value>
+  </data>
+  <data name="Zx_SingleWord" xml:space="preserve">
+    <value>Un singur cuvânt este ușor de ghicit.</value>
+  </data>
+  <data name="Zx_NamesAlone" xml:space="preserve">
+    <value>Numele și prenumele singure sunt ușor de ghicit.</value>
+  </data>
+  <data name="Zx_CommonNames" xml:space="preserve">
+    <value>Numele și prenumele des întâlnite sunt ușor de ghicit.</value>
+  </data>
+  <data name="Zx_FewWords" xml:space="preserve">
+    <value>Folosiți câteva cuvinte și evitați expresiile obișnuite.</value>
+  </data>
+  <data name="Zx_NoNeedSymbols" xml:space="preserve">
+    <value>Nu este nevoie de simboluri, cifre sau litere mari – lungimea contează mai mult.</value>
+  </data>
+  <data name="Zx_AddWords" xml:space="preserve">
+    <value>Mai adăugați un cuvânt sau două – cuvintele neobișnuite sunt mai bune.</value>
+  </data>
+  <data name="Zx_Capitalization" xml:space="preserve">
+    <value>Literele mari nu ajută prea mult.</value>
+  </data>
+  <data name="Zx_AllUpper" xml:space="preserve">
+    <value>Totul cu litere mari este aproape la fel de ușor de ghicit ca totul cu litere mici.</value>
+  </data>
+  <data name="Zx_Reversed" xml:space="preserve">
+    <value>Cuvintele inversate nu sunt cu mult mai greu de ghicit.</value>
+  </data>
+  <data name="Zx_Substitutions" xml:space="preserve">
+    <value>Înlocuirile previzibile, ca „@” în loc de „a”, nu ajută prea mult.</value>
+  </data>
+  <data name="Set_AutoUpdate" xml:space="preserve">
+    <value>Actualizează automat</value>
+  </data>
+  <data name="Help_AutoUpdate" xml:space="preserve">
+    <value>O dată pe zi, la pornire, MaxaVault verifică pe maxasoft.app dacă există o versiune mai nouă. Se trimit doar numele și versiunea programului – nimic despre dvs. sau containerele dvs. Versiunea nouă se descarcă în fundal, i se verifică semnătura digitală și se instalează când ieșiți din MaxaVault cu toate containerele închise. Nu se instalează niciodată cât timp un container este deschis sau după panică. Dezactivați opțiunea dacă nu doriți ca rețeaua să vadă că pe acest calculator se folosește MaxaVault.</value>
+  </data>
+  <data name="Btn_CheckUpdate" xml:space="preserve">
+    <value>Caută actualizări</value>
+  </data>
+  <data name="Upd_Checking" xml:space="preserve">
+    <value>Se verifică…</value>
+  </data>
+  <data name="Upd_UpToDate" xml:space="preserve">
+    <value>Aveți cea mai nouă versiune.</value>
+  </data>
+  <data name="Upd_Ready" xml:space="preserve">
+    <value>Versiunea {0} este pregătită. Se va instala când ieșiți din MaxaVault cu toate containerele închise.</value>
+  </data>
+  <data name="Upd_Available" xml:space="preserve">
+    <value>Versiunea {0} este disponibilă pe GitHub.</value>
+  </data>
+  <data name="Upd_Failed" xml:space="preserve">
+    <value>Verificarea nu a reușit. Încercați din nou mai târziu.</value>
+  </data>
+</root>

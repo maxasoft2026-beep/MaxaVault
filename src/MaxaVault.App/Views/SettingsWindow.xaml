@@ -3,12 +3,20 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:l="clr-namespace:MaxaVault.App.Localization"
         xmlns:c="clr-namespace:MaxaVault.App.Controls"
-        Title="{l:T Settings_Title}" Width="560" Height="520" ResizeMode="NoResize"
+        Title="{l:T Settings_Title}" Width="560" Height="600" ResizeMode="NoResize"
         WindowStartupLocation="CenterOwner" ShowInTaskbar="False">
     <Window.Resources>
         <Style x:Key="Row" TargetType="StackPanel">
             <Setter Property="Orientation" Value="Horizontal"/>
             <Setter Property="Margin" Value="0,0,0,12"/>
+        </Style>
+        <!-- Дългите надписи (фр., гр., порт. …) се пренасят, за да остане място за „?“. -->
+        <Style TargetType="CheckBox" BasedOn="{StaticResource {x:Type CheckBox}}">
+            <Setter Property="ContentTemplate">
+                <Setter.Value>
+                    <DataTemplate><TextBlock Text="{Binding}" TextWrapping="Wrap" MaxWidth="430"/></DataTemplate>
+                </Setter.Value>
+            </Setter>
         </Style>
     </Window.Resources>
     <DockPanel Margin="12">
@@ -22,8 +30,8 @@
             <TabItem Header="{l:T Tab_General}">
                 <StackPanel Margin="12">
                     <StackPanel Style="{StaticResource Row}">
-                        <TextBlock Text="{l:T Set_Language}" VerticalAlignment="Center" Width="180"/>
-                        <ComboBox x:Name="LanguageBox" Width="140"/>
+                        <TextBlock Text="{l:T Set_Language}" VerticalAlignment="Center" Width="180" TextWrapping="Wrap"/>
+                        <ComboBox x:Name="LanguageBox" Width="180"/>
                         <c:HelpMark Key="Help_Language"/>
                     </StackPanel>
                     <StackPanel Style="{StaticResource Row}">
@@ -50,7 +58,7 @@
                         <c:HelpMark Key="Help_ExitOnPanic"/>
                     </StackPanel>
                     <StackPanel Style="{StaticResource Row}">
-                        <TextBlock Text="{l:T Set_PanicHotkey}" VerticalAlignment="Center" Width="180"/>
+                        <TextBlock Text="{l:T Set_PanicHotkey}" VerticalAlignment="Center" Width="180" TextWrapping="Wrap"/>
                         <TextBox x:Name="PanicHotkeyBox" Width="170" IsReadOnly="True" PreviewKeyDown="Hotkey_PreviewKeyDown"/>
                         <c:HelpMark Key="Help_Hotkey"/>
                     </StackPanel>
@@ -69,7 +77,7 @@
             <TabItem Header="{l:T Tab_Blur}">
                 <StackPanel Margin="12">
                     <StackPanel Style="{StaticResource Row}">
-                        <TextBlock Text="{l:T Set_BlurHotkey}" VerticalAlignment="Center" Width="180"/>
+                        <TextBlock Text="{l:T Set_BlurHotkey}" VerticalAlignment="Center" Width="180" TextWrapping="Wrap"/>
                         <TextBox x:Name="BlurHotkeyBox" Width="170" IsReadOnly="True" PreviewKeyDown="Hotkey_PreviewKeyDown"/>
                         <c:HelpMark Key="Help_Blur"/>
                     </StackPanel>
@@ -85,7 +93,7 @@
                         <c:HelpMark Key="Help_Autosave"/>
                     </StackPanel>
                     <StackPanel Style="{StaticResource Row}">
-                        <TextBlock Text="{l:T Set_AutosaveInterval}" VerticalAlignment="Center" Width="180"/>
+                        <TextBlock Text="{l:T Set_AutosaveInterval}" VerticalAlignment="Center" Width="180" TextWrapping="Wrap"/>
                         <ComboBox x:Name="IntervalBox" Width="90">
                             <ComboBoxItem Content="1"/>
                             <ComboBoxItem Content="2"/>
@@ -103,6 +111,7 @@
 
             <!-- 5. Сигурност -->
             <TabItem Header="{l:T Tab_Security}">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
                 <StackPanel Margin="12">
                     <StackPanel Style="{StaticResource Row}">
                         <CheckBox x:Name="PagefileBox" Content="{l:T Set_ClearPagefile}" VerticalAlignment="Center"/>
@@ -132,6 +141,7 @@
                     </StackPanel>
                     <TextBlock Text="{l:T Set_NoMemory}" Opacity="0.65" TextWrapping="Wrap"/>
                 </StackPanel>
+                </ScrollViewer>
             </TabItem>
         </TabControl>
     </DockPanel>

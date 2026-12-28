@@ -1,0 +1,1063 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Английски текстове (по подразбиране). Всеки ключ трябва да има превод в Strings.bg.resx. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>MaxaVault</value>
+  </data>
+  <data name="Menu_Settings" xml:space="preserve">
+    <value>Nastavení</value>
+  </data>
+  <data name="Menu_Help" xml:space="preserve">
+    <value>Nápověda</value>
+  </data>
+  <data name="Menu_RemoveFromList" xml:space="preserve">
+    <value>Odebrat ze seznamu</value>
+  </data>
+  <data name="Btn_Open" xml:space="preserve">
+    <value>Otevřít</value>
+  </data>
+  <data name="Btn_Close" xml:space="preserve">
+    <value>Zavřít</value>
+  </data>
+  <data name="Btn_NewContainer" xml:space="preserve">
+    <value>Nový kontejner</value>
+  </data>
+  <data name="Btn_Panic" xml:space="preserve">
+    <value>PANIKA</value>
+  </data>
+  <data name="Btn_Browse" xml:space="preserve">
+    <value>Procházet…</value>
+  </data>
+  <data name="Btn_AddKeyfile" xml:space="preserve">
+    <value>Přidat…</value>
+  </data>
+  <data name="Btn_Cancel" xml:space="preserve">
+    <value>Zrušit</value>
+  </data>
+  <data name="Btn_Save" xml:space="preserve">
+    <value>Uložit</value>
+  </data>
+  <data name="List_Empty" xml:space="preserve">
+    <value>Žádné kontejnery. Stiskněte „Otevřít“. Program si po zavření kontejnery nepamatuje.</value>
+  </data>
+  <data name="Lang_Label" xml:space="preserve">
+    <value>Jazyk:</value>
+  </data>
+  <data name="Status_Version" xml:space="preserve">
+    <value>Verze {0} {1}</value>
+  </data>
+  <data name="Kind_Closed" xml:space="preserve">
+    <value>Zavřený</value>
+  </data>
+  <data name="Kind_Normal" xml:space="preserve">
+    <value>Otevřený</value>
+  </data>
+  <data name="Kind_Hidden" xml:space="preserve">
+    <value>Otevřený (skrytý)</value>
+  </data>
+  <data name="Err_NoDriver" xml:space="preserve">
+    <value>Šifrovací ovladač nebyl nalezen. Nainstalujte MaxaVault znovu.</value>
+  </data>
+  <data name="Err_SettingsSave" xml:space="preserve">
+    <value>Nastavení se nepodařilo uložit.</value>
+  </data>
+  <data name="Ask_ForceClose" xml:space="preserve">
+    <value>Jednotka {0} má otevřené soubory nebo programy. Zavřít ji násilně? Neuložené změny budou ztraceny.</value>
+  </data>
+  <data name="Err_CloseFailed" xml:space="preserve">
+    <value>Kontejner se nepodařilo zavřít (kód {0}).</value>
+  </data>
+  <data name="Info_WizardLater" xml:space="preserve">
+    <value>Průvodce novým kontejnerem přijde v příští verzi.</value>
+  </data>
+  <data name="Ask_CloseOnExit" xml:space="preserve">
+    <value>Jsou otevřené kontejnery ({0}).
+
+Ano – zavřít je a ukončit program.
+Ne – nechat je otevřené; program zůstane jako ikona vpravo dole, aby je zavřel při vypnutí Windows.
+Zrušit – zpět.</value>
+  </data>
+  <data name="Open_Title" xml:space="preserve">
+    <value>Otevřít kontejner</value>
+  </data>
+  <data name="Open_File" xml:space="preserve">
+    <value>Kontejner (soubor):</value>
+  </data>
+  <data name="Open_Password" xml:space="preserve">
+    <value>Heslo:</value>
+  </data>
+  <data name="Open_Keyfiles" xml:space="preserve">
+    <value>Klíčové soubory (volitelné):</value>
+  </data>
+  <data name="Open_Letter" xml:space="preserve">
+    <value>Písmeno jednotky:</value>
+  </data>
+  <data name="Open_ReadOnly" xml:space="preserve">
+    <value>Jen pro čtení</value>
+  </data>
+  <data name="Open_Advanced" xml:space="preserve">
+    <value>Pokročilé</value>
+  </data>
+  <data name="Open_ProtectHidden" xml:space="preserve">
+    <value>Chránit skrytý kontejner (skryté heslo):</value>
+  </data>
+  <data name="Open_Pim" xml:space="preserve">
+    <value>PIM (jen kontejnery VeraCrypt):</value>
+  </data>
+  <data name="Open_Progress" xml:space="preserve">
+    <value>Otevírání… (asi 5 sekund, u skrytého kontejneru asi 10)</value>
+  </data>
+  <data name="Filter_All" xml:space="preserve">
+    <value>Všechny soubory</value>
+  </data>
+  <data name="Err_FileNotFound" xml:space="preserve">
+    <value>Soubor nebyl nalezen.</value>
+  </data>
+  <data name="Err_NoLetter" xml:space="preserve">
+    <value>Žádné volné písmeno jednotky.</value>
+  </data>
+  <data name="Err_BadPim" xml:space="preserve">
+    <value>PIM musí být celé číslo (0 nebo více).</value>
+  </data>
+  <data name="Err_EmptyPassword" xml:space="preserve">
+    <value>Zadejte heslo.</value>
+  </data>
+  <data name="Err_Keyfile" xml:space="preserve">
+    <value>Klíčový soubor nelze přečíst.</value>
+  </data>
+  <data name="Err_WrongPassword" xml:space="preserve">
+    <value>Nesprávné heslo nebo klíčový soubor – nebo soubor není kontejner.</value>
+  </data>
+  <data name="Err_AlreadyMounted" xml:space="preserve">
+    <value>Tento kontejner je už otevřený.</value>
+  </data>
+  <data name="Err_LetterInUse" xml:space="preserve">
+    <value>Písmeno se používá. Zvolte jiné.</value>
+  </data>
+  <data name="Err_FileInUse" xml:space="preserve">
+    <value>Soubor používá jiný program.</value>
+  </data>
+  <data name="Err_DriverLoad" xml:space="preserve">
+    <value>Šifrovací ovladač se nepodařilo načíst ({0}). Kontejnery nelze otevřít.</value>
+  </data>
+  <data name="Err_DriverVersion" xml:space="preserve">
+    <value>Šifrovací ovladač má nepodporovanou verzi. Nainstalujte MaxaVault znovu.</value>
+  </data>
+  <data name="Err_MountFailed" xml:space="preserve">
+    <value>Kontejner se nepodařilo otevřít.</value>
+  </data>
+  <data name="Help_Panic" xml:space="preserve">
+    <value>1) Uloží a zavře soubory z kontejneru v Excelu a Wordu (nejvýše 5 s; u ostatních programů pokus o Ctrl+S). 2) Násilně ukončí programy, které soubory z kontejneru stále drží. 3) Zavře všechny kontejnery. 4) Smaže dočasné kopie a stopy Office, vysype Koš a vymaže schránku. Ukládání lze vypnout v Nastavení → Panika – pak vše proběhne okamžitě.</value>
+  </data>
+  <data name="Help_OpenFile" xml:space="preserve">
+    <value>Soubor kontejneru. Program si ho po zavření nepamatuje a nepřidává ho do „Posledních“ ve Windows.</value>
+  </data>
+  <data name="Help_Password" xml:space="preserve">
+    <value>Heslo kontejneru. Zadáte-li heslo skrytého kontejneru, otevře se skrytý. Heslo se nepamatuje a hned po otevření se vymaže z paměti.</value>
+  </data>
+  <data name="Help_Keyfiles" xml:space="preserve">
+    <value>Pokud byl kontejner vytvořen s klíčovým souborem, vyberte stejný soubor (např. fotografii). Bez něj se kontejner neotevře. Dvojklik odebere soubor ze seznamu. Riziko: pokud se klíčový soubor změní nebo ztratí, kontejner nelze otevřít.</value>
+  </data>
+  <data name="Help_Letter" xml:space="preserve">
+    <value>Kontejner se pod tímto písmenem objeví jako jednotka v „Tento počítač“.</value>
+  </data>
+  <data name="Help_ReadOnly" xml:space="preserve">
+    <value>Soubory lze prohlížet, ale ne měnit. Hodí se, když chcete jen něco zkontrolovat.</value>
+  </data>
+  <data name="Help_ProtectHidden" xml:space="preserve">
+    <value>Pokud otevřete vnější část (návnadu) a budete do ní zapisovat, zadejte i heslo skrytého kontejneru, aby zápis nepřepsal skryté soubory. Pokud vás někdo sleduje, nezadávejte ho – pak do vnější části jednoduše nezapisujte.</value>
+  </data>
+  <data name="Help_Pim" xml:space="preserve">
+    <value>U kontejnerů MaxaVault nechte prázdné. U kontejneru vytvořeného ve VeraCryptu bez PIM zadejte 0; má-li PIM, zadejte jeho číslo.</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Nastavení</value>
+  </data>
+  <data name="Tab_General" xml:space="preserve">
+    <value>Obecné</value>
+  </data>
+  <data name="Tab_Panic" xml:space="preserve">
+    <value>Panika</value>
+  </data>
+  <data name="Tab_Blur" xml:space="preserve">
+    <value>Rozostření</value>
+  </data>
+  <data name="Tab_Autosave" xml:space="preserve">
+    <value>Automatické ukládání</value>
+  </data>
+  <data name="Tab_Security" xml:space="preserve">
+    <value>Zabezpečení</value>
+  </data>
+  <data name="Set_Language" xml:space="preserve">
+    <value>Jazyk programu:</value>
+  </data>
+  <data name="Help_Language" xml:space="preserve">
+    <value>Jazyk se změní okamžitě, bez restartu.</value>
+  </data>
+  <data name="Set_CloseOnSleep" xml:space="preserve">
+    <value>Zavírat kontejnery při uspání a hibernaci</value>
+  </data>
+  <data name="Help_CloseOnSleep" xml:space="preserve">
+    <value>Kontejnery se zavřou, když počítač přejde do spánku. Je to bezpečnější (když někdo vezme notebook), ale po probuzení je musíte otevřít znovu. Neuložené změny se ztratí.</value>
+  </data>
+  <data name="Set_AlwaysCloseOnShutdown" xml:space="preserve">
+    <value>Kontejnery se vždy zavřou při vypnutí nebo restartu Windows.</value>
+  </data>
+  <data name="Set_SaveOnPanic" xml:space="preserve">
+    <value>Před panikou uložit soubory z kontejneru</value>
+  </data>
+  <data name="Help_SaveOnPanic" xml:space="preserve">
+    <value>Při panice program nejprve uloží otevřené soubory z kontejneru (Excel a Word – spolehlivě, ostatní programy – pokus), nejvýše 5 sekund, a pak zavírá. Je-li volba vypnutá, panika zavírá okamžitě bez ukládání.</value>
+  </data>
+  <data name="Set_PanicHotkey" xml:space="preserve">
+    <value>Klávesová zkratka paniky:</value>
+  </data>
+  <data name="Help_Hotkey" xml:space="preserve">
+    <value>Klikněte do pole a stiskněte kombinaci (s Ctrl, Alt nebo Win). Delete ji vymaže. Pokud kombinaci používá jiný program, budete upozorněni.</value>
+  </data>
+  <data name="Set_SecureWipe" xml:space="preserve">
+    <value>Bezpečné mazání při vysypání Koše</value>
+  </data>
+  <data name="Help_SecureWipe" xml:space="preserve">
+    <value>Soubory v Koši se před smazáním přepíšou. Je to pomalejší. Na SSD není bezpečné smazání zaručeno.</value>
+  </data>
+  <data name="Set_BlurHotkey" xml:space="preserve">
+    <value>Klávesová zkratka rozostření:</value>
+  </data>
+  <data name="Help_Blur" xml:space="preserve">
+    <value>Rozostří jen okna se soubory z kontejneru – např. když za vámi někdo stojí. Stejná kombinace rozostření zruší.</value>
+  </data>
+  <data name="Set_BlurInfo" xml:space="preserve">
+    <value>Plovoucí tlačítko: jedno kliknutí rozostří/zaostří, dvojklik – panika.</value>
+  </data>
+  <data name="Set_Autosave" xml:space="preserve">
+    <value>Automaticky ukládat soubory z kontejneru</value>
+  </data>
+  <data name="Help_Autosave" xml:space="preserve">
+    <value>Program ukládá otevřené soubory z kontejneru na jejich místo v kontejneru. Uchovávají se poslední 3 verze každého souboru. Pokud právě píšete do buňky, počká. Nové, dosud neuložené soubory se automaticky neukládají.</value>
+  </data>
+  <data name="Set_AutosaveInterval" xml:space="preserve">
+    <value>Interval:</value>
+  </data>
+  <data name="Set_Minutes" xml:space="preserve">
+    <value>min</value>
+  </data>
+  <data name="Set_DisableAutoRecover" xml:space="preserve">
+    <value>Vypnout automatické obnovení Office, dokud je kontejner otevřený</value>
+  </data>
+  <data name="Help_AutoRecover" xml:space="preserve">
+    <value>Automatické obnovení Excelu a Wordu uchovává kopie souborů na jednotce C:, mimo kontejner. Vypne se jen po dobu, kdy je kontejner otevřený, a poté se obnoví. Místo něj funguje automatické ukládání MaxaVault.</value>
+  </data>
+  <data name="Set_ClearPagefile" xml:space="preserve">
+    <value>Vymazat stránkovací soubor při vypnutí Windows</value>
+  </data>
+  <data name="Help_Pagefile" xml:space="preserve">
+    <value>Windows někdy zapisují části paměti (včetně otevřených souborů) do stránkovacího souboru na disku. S touto volbou se při vypnutí vymaže. Vypínání se zpomalí (až o několik minut).</value>
+  </data>
+  <data name="Set_CleanTraces" xml:space="preserve">
+    <value>Čistit stopy kontejneru ve Windows</value>
+  </data>
+  <data name="Help_CleanTraces" xml:space="preserve">
+    <value>Odstraňuje záznamy o písmenu kontejneru a jeho souborech: poslední položky Windows a Office, Jump Listy, dialogy Otevřít/Uložit, adresní řádek, shellbags (procházené složky), Prefetch, záznamy Mount Manageru. Čistí, když je kontejner otevřený, po zavření a při ukončení. Vašich ostatních souborů a záznamů se nedotkne. Miniatury: dokud je kontejner otevřený, Windows je neukládají do mezipaměti (zobrazují se, ale neuchovávají); po zavření se smaže celá mezipaměť miniatur a ikon (Windows ji znovu vytvoří; zamčené soubory – při příštím spuštění Windows).</value>
+  </data>
+  <data name="Set_NoMemory" xml:space="preserve">
+    <value>Program si nepamatuje hesla, kontejnery ani soubory a nevede žádné protokoly. Ukládají se jen tato nastavení.</value>
+  </data>
+  <data name="Err_SameHotkey" xml:space="preserve">
+    <value>Klávesové zkratky paniky a rozostření se musí lišit.</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>Nápověda a informace</value>
+  </data>
+  <data name="About_Help" xml:space="preserve">
+    <value>Vyberte kontejner a stiskněte „Otevřít“ – objeví se jako jednotka. „Zavřít“ ho znovu zamkne. Červené tlačítko PANIKA zavře vše najednou. Každé nastavení má (?) s vysvětlením.</value>
+  </data>
+  <data name="About_EngineTitle" xml:space="preserve">
+    <value>Jádro a licence</value>
+  </data>
+  <data name="About_Donate" xml:space="preserve">
+    <value>Podpořit MaxaVault</value>
+  </data>
+  <data name="About_DonateSoon" xml:space="preserve">
+    <value> (brzy)</value>
+  </data>
+  <data name="Warn_HotkeyBusy" xml:space="preserve">
+    <value>Zkratku {0} používá jiný program a v MaxaVault nefunguje. Zvolte jinou kombinaci v Nastavení → Panika.</value>
+  </data>
+  <data name="Set_EmptyBin" xml:space="preserve">
+    <value>Při panice vysypat Koš</value>
+  </data>
+  <data name="Help_EmptyBin" xml:space="preserve">
+    <value>Při panice se vysype Koš Windows (na všech jednotkách) – mohou v něm být smazané soubory nebo kopie z kontejneru. Pozor: smaže se i vše ostatní v Koši.</value>
+  </data>
+  <data name="Traces_Title" xml:space="preserve">
+    <value>Stopy kontejneru ve Windows</value>
+  </data>
+  <data name="Traces_Clean" xml:space="preserve">
+    <value>Vyčistit</value>
+  </data>
+  <data name="Traces_ColKind" xml:space="preserve">
+    <value>Druh</value>
+  </data>
+  <data name="Traces_ColWhat" xml:space="preserve">
+    <value>Co</value>
+  </data>
+  <data name="Traces_ColWhere" xml:space="preserve">
+    <value>Kde</value>
+  </data>
+  <data name="Traces_Scanning" xml:space="preserve">
+    <value>Hledání…</value>
+  </data>
+  <data name="Traces_Info" xml:space="preserve">
+    <value>Hledají se stopy písmen kontejnerů: {0}. Nic se nesmaže, dokud nestisknete „Vyčistit“. Vašich ostatních souborů a záznamů se nedotkne.</value>
+  </data>
+  <data name="Traces_None" xml:space="preserve">
+    <value>Nebyly nalezeny žádné stopy.</value>
+  </data>
+  <data name="Traces_Found" xml:space="preserve">
+    <value>Nalezeno k vyčištění: {0}.</value>
+  </data>
+  <data name="Traces_FoundInfo" xml:space="preserve">
+    <value>Jen pro informaci: {0} (Jump List neznámého programu – odeberte záznam ručně kliknutím pravým tlačítkem na program na hlavním panelu).</value>
+  </data>
+  <data name="Traces_Done" xml:space="preserve">
+    <value>Vyčištěno: {0}. Neúspěšně: {1}.</value>
+  </data>
+  <data name="Set_ShowTraces" xml:space="preserve">
+    <value>Zobrazit stopy…</value>
+  </data>
+  <data name="Help_ShowTraces" xml:space="preserve">
+    <value>Ukáže, jaké stopy kontejnerů jsou nyní ve Windows – i z minulých relací. Nejprve jen seznam; maže se až po stisknutí „Vyčistit“.</value>
+  </data>
+  <data name="Tray_Show" xml:space="preserve">
+    <value>Zobrazit</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Zavřít všechny kontejnery a ukončit</value>
+  </data>
+  <data name="Wiz_Title" xml:space="preserve">
+    <value>Nový kontejner</value>
+  </data>
+  <data name="Wiz_Back" xml:space="preserve">
+    <value>Zpět</value>
+  </data>
+  <data name="Wiz_Next" xml:space="preserve">
+    <value>Další</value>
+  </data>
+  <data name="Wiz_Create" xml:space="preserve">
+    <value>Vytvořit</value>
+  </data>
+  <data name="Wiz_Step" xml:space="preserve">
+    <value>Krok {0} z {1}</value>
+  </data>
+  <data name="Wiz_P1" xml:space="preserve">
+    <value>Jaký druh kontejneru?</value>
+  </data>
+  <data name="Kind_Normal_File" xml:space="preserve">
+    <value>Běžný soubor</value>
+  </data>
+  <data name="Kind_Game" xml:space="preserve">
+    <value>Maskovaný jako herní data</value>
+  </data>
+  <data name="Kind_Vhd" xml:space="preserve">
+    <value>Maskovaný jako obraz virtuálního disku</value>
+  </data>
+  <data name="Kind_Archive" xml:space="preserve">
+    <value>Maskovaný jako archiv</value>
+  </data>
+  <data name="Kind_Movie" xml:space="preserve">
+    <value>Kontejner ve filmu</value>
+  </data>
+  <data name="Help_KindNormal" xml:space="preserve">
+    <value>Běžný zašifrovaný soubor s neutrálním názvem (např. backup.dat). Kdy použít: každodenní soukromé soubory na vlastním počítači. Vše uvnitř je zašifrované, ale soubor vypadá jako náhodná data – odborník může odhadnout, že jde o kontejner. Nejrychlejší a nejjednodušší druh.</value>
+  </data>
+  <data name="Help_KindMovie" xml:space="preserve">
+    <value>Soubor, který se v každém přehrávači přehraje jako skutečný film, ale s MaxaVault a heslem se otevře jako kontejner. Kdy použít: když má soubor obstát i při bližším pohledu – opravdu se přehrává. Vyberete skutečný film – originálu se nic nestane, vytvoří se nový soubor .mp4 (název musí končit .mp4). Pokud je třeba film překódovat, může vytvoření trvat hodinu i déle. Návnadou je samotný film, proto se nepřidává zvláštní skrytý kontejner. Pozor: pokud film přepíše jiný program (editor, převodník), kontejner je ztracen. Pokud ho někdy otevřete přímo ve VeraCryptu, zvolte SHA-512 a PIM 1415 – jinak VeraCrypt zkouší všechny algoritmy a otevírání trvá mnoho minut.</value>
+  </data>
+  <data name="Wiz_P4Film" xml:space="preserve">
+    <value>Heslo kontejneru ve filmu</value>
+  </data>
+  <data name="Film_Source" xml:space="preserve">
+    <value>Film:</value>
+  </data>
+  <data name="Help_FilmSource" xml:space="preserve">
+    <value>Vyberte skutečný film (MP4, MKV, AVI, MOV, WMV a další – také H.265/HEVC, AV1, 10bitový). Originál se nemění. Je potřeba ffmpeg (stáhne se poprvé, s vaším souhlasem). Zvolíte, zda se film překóduje, nebo si zachová kvalitu. Titulky, kapitoly a údaje o názvu se nepřenášejí. Nový soubor dostane data původního filmu.</value>
+  </data>
+  <data name="Film_Filter" xml:space="preserve">
+    <value>Filmy</value>
+  </data>
+  <data name="Film_Probing" xml:space="preserve">
+    <value>Čtení filmu…</value>
+  </data>
+  <data name="Film_Info" xml:space="preserve">
+    <value>Délka {0}, obraz {1}, velikost {2}</value>
+  </data>
+  <data name="Film_ErrProbe" xml:space="preserve">
+    <value>Tento soubor nelze přečíst jako film.</value>
+  </data>
+  <data name="Film_ErrNoSource" xml:space="preserve">
+    <value>Vyberte film.</value>
+  </data>
+  <data name="Film_ErrSameFile" xml:space="preserve">
+    <value>Nový soubor se musí lišit od původního filmu.</value>
+  </data>
+  <data name="Film_ContainerSize" xml:space="preserve">
+    <value>Velikost kontejneru:</value>
+  </data>
+  <data name="Help_FilmContainerSize" xml:space="preserve">
+    <value>Kolik místa pro vaše soubory je uvnitř filmu.</value>
+  </data>
+  <data name="Film_TotalSize" xml:space="preserve">
+    <value>Celková velikost souboru:</value>
+  </data>
+  <data name="Help_FilmTotalSize" xml:space="preserve">
+    <value>Jak velký bude hotový soubor (program ho vytvoří přesně v této velikosti). Nejvěrohodnější je přibližně velikost originálu. Co zbude po kontejneru, připadne filmu – pokud to nestačí, film se překóduje s nižším datovým tokem.</value>
+  </data>
+  <data name="Film_PlanCopy" xml:space="preserve">
+    <value>Pro film zbývá {0}. Film se vejde bez překódování – kvalita se nezmění.</value>
+  </data>
+  <data name="Film_PlanTranscode" xml:space="preserve">
+    <value>Pro film zbývá {0}. Film se překóduje: video asi {1} kbit/s (pro toto rozlišení se doporučuje alespoň {2} kbit/s).</value>
+  </data>
+  <data name="Film_WarnImpossible" xml:space="preserve">
+    <value>Pro film nezbývá dost místa. Zmenšete kontejner nebo zvětšete celkovou velikost.</value>
+  </data>
+  <data name="Film_WarnLowQuality" xml:space="preserve">
+    <value>Upozornění: datový tok je nízký – film bude vypadat špatně, což může působit podezřele.</value>
+  </data>
+  <data name="Film_WarnRatio" xml:space="preserve">
+    <value>Upozornění: kontejner tvoří velkou část souboru (přes 25 %). Odborník s analyzátorem MP4 si nesouladu snáze všimne. Doporučuje se nejvýše 20 %.</value>
+  </data>
+  <data name="Film_ErrImpossible" xml:space="preserve">
+    <value>Tyto velikosti nefungují – viz poznámka výše.</value>
+  </data>
+  <data name="Film_AskContinue" xml:space="preserve">
+    <value>Přesto pokračovat?</value>
+  </data>
+  <data name="Film_StageTranscode" xml:space="preserve">
+    <value>Překódování filmu: {0} %, zbývá asi {1}. Můžete zastavit tlačítkem "Zrušit".</value>
+  </data>
+  <data name="Film_StageRemux" xml:space="preserve">
+    <value>Převod filmu do MP4 (bez překódování): {0} %, zbývá asi {1}. Můžete zastavit tlačítkem "Zrušit".</value>
+  </data>
+  <data name="Film_ErrNoFfmpeg" xml:space="preserve">
+    <value>ffmpeg chybí nebo je poškozený – vyberte film znovu, aby se stáhl.</value>
+  </data>
+  <data name="Film_Done" xml:space="preserve">
+    <value>Kontejner ve filmu je hotový. V přehrávači se přehraje jako běžný film a v MaxaVault se otevře heslem.</value>
+  </data>
+  <data name="Wiz_WithHidden" xml:space="preserve">
+    <value>Se skrytým kontejnerem uvnitř (návnada + skutečné soubory)</value>
+  </data>
+  <data name="Help_Hidden" xml:space="preserve">
+    <value>Kontejner má dvě hesla. První otevře vnější část – návnadu s věrohodnými osobními soubory, které můžete pod nátlakem ukázat. Druhé otevře skrytý kontejner se skutečnými soubory. Nikdo nemůže dokázat, že skrytý existuje. Kdy použít: pokud by vás někdo mohl donutit prozradit heslo. Riziko: zápis do vnější části bez ochrany skrytého kontejneru může skryté soubory přepsat.</value>
+  </data>
+  <data name="Wiz_HiddenNote" xml:space="preserve">
+    <value>Upozornění: zápis do vnější části může přepsat skryté soubory, pokud není zapnutá ochrana. Proto program po vytvoření otevře vnější část s ochranou – tehdy přidejte návnadu. Později zapisujte do vnější části jen s ochranou („Otevřít“ → „Pokročilé“).</value>
+  </data>
+  <data name="Wiz_P2" xml:space="preserve">
+    <value>Kam a pod jakým názvem?</value>
+  </data>
+  <data name="Wiz_File" xml:space="preserve">
+    <value>Soubor kontejneru:</value>
+  </data>
+  <data name="Help_WizFile" xml:space="preserve">
+    <value>Zvolte neutrální název bez slov jako „tajné“ nebo „zašifrované“. Existující soubor se nikdy nepřepíše.</value>
+  </data>
+  <data name="Wiz_NameIdeas" xml:space="preserve">
+    <value>Nápady na název:</value>
+  </data>
+  <data name="Wiz_FreeSpace" xml:space="preserve">
+    <value>Volné místo na {0} – {1}</value>
+  </data>
+  <data name="Wiz_P3" xml:space="preserve">
+    <value>Jak velký?</value>
+  </data>
+  <data name="Wiz_Size" xml:space="preserve">
+    <value>Velikost kontejneru:</value>
+  </data>
+  <data name="Help_Size" xml:space="preserve">
+    <value>Celá velikost se na disku zabere hned. Program velikost upraví na nekulatou (± až 3 %), aby neprozradila kontejner. Vytvoření velkého kontejneru trvá déle – soubor se plní náhodnými daty.</value>
+  </data>
+  <data name="Wiz_HiddenSize" xml:space="preserve">
+    <value>Velikost skrytého kontejneru:</value>
+  </data>
+  <data name="Help_HiddenSize" xml:space="preserve">
+    <value>Skrytý je na konci kontejneru. Nejvýše 70 % velikosti, aby zbylo místo pro návnadu.</value>
+  </data>
+  <data name="Wiz_NaturalNote" xml:space="preserve">
+    <value>Nejméně 10 MB. Přesná velikost se bude mírně lišit (přirozená, nekulatá).</value>
+  </data>
+  <data name="Wiz_P4" xml:space="preserve">
+    <value>Heslo</value>
+  </data>
+  <data name="Wiz_P4Outer" xml:space="preserve">
+    <value>Heslo vnější části (návnady)</value>
+  </data>
+  <data name="Wiz_Confirm" xml:space="preserve">
+    <value>Zopakujte heslo:</value>
+  </data>
+  <data name="Help_NewPassword" xml:space="preserve">
+    <value>Doporučeno: alespoň 20 znaků, např. věta s číslicemi. Zapomenuté heslo NELZE obnovit – jen pomocí obnovovacího klíče z posledního kroku.</value>
+  </data>
+  <data name="Wiz_P5" xml:space="preserve">
+    <value>Heslo skrytého kontejneru</value>
+  </data>
+  <data name="Help_HiddenPassword" xml:space="preserve">
+    <value>Jiné než heslo návnady. Toto heslo nikdy nikomu neříkejte.</value>
+  </data>
+  <data name="Wiz_HiddenPwNote" xml:space="preserve">
+    <value>Klíčové soubory z předchozího kroku platí i pro skrytý kontejner.</value>
+  </data>
+  <data name="Wiz_P6" xml:space="preserve">
+    <value>Obnovovací klíč</value>
+  </data>
+  <data name="Wiz_MakeRecovery" xml:space="preserve">
+    <value>Vytvořit obnovovací klíč (doporučeno)</value>
+  </data>
+  <data name="Help_Recovery" xml:space="preserve">
+    <value>Pokud zapomenete heslo, nastavíte tímto klíčem nové. Klíč je vložen přímo v kontejneru a platí i po změně hesla. Napište si ho na papír – ne do počítače. Riziko: kdo najde papír i kontejner, dostane se dovnitř.</value>
+  </data>
+  <data name="Wiz_RecoveryMain" xml:space="preserve">
+    <value>Obnovovací klíč – napište si ho na papír:</value>
+  </data>
+  <data name="Wiz_RecoveryOuter" xml:space="preserve">
+    <value>Klíč pro vnější část (návnadu):</value>
+  </data>
+  <data name="Wiz_RecoveryHidden" xml:space="preserve">
+    <value>Klíč pro skrytý kontejner (uchovávejte ho odděleně):</value>
+  </data>
+  <data name="Wiz_Written" xml:space="preserve">
+    <value>Klíč(e) mám napsané na papíře</value>
+  </data>
+  <data name="Wiz_OpenDecoy" xml:space="preserve">
+    <value>Po vytvoření otevřít vnější část s ochranou, abych mohl(a) přidat návnadu</value>
+  </data>
+  <data name="Help_Decoy" xml:space="preserve">
+    <value>Návnada musí vypadat používaně: přidejte osobní soubory věrohodné velikosti (fotografie, dokumenty). Právě teď program zná obě hesla a při zápisu skrytý kontejner chrání.</value>
+  </data>
+  <data name="Wiz_Working" xml:space="preserve">
+    <value>Vytváření…</value>
+  </data>
+  <data name="Wiz_DontClose" xml:space="preserve">
+    <value>Nevypínejte počítač.</value>
+  </data>
+  <data name="Wiz_ErrFolder" xml:space="preserve">
+    <value>Složka neexistuje.</value>
+  </data>
+  <data name="Wiz_ErrExists" xml:space="preserve">
+    <value>Takový soubor už existuje. Zvolte jiný název – existující soubor se nikdy nepřepíše.</value>
+  </data>
+  <data name="Wiz_ErrSize" xml:space="preserve">
+    <value>Zadejte velikost alespoň 10 MB.</value>
+  </data>
+  <data name="Wiz_ErrNoSpace" xml:space="preserve">
+    <value>Nedostatek místa na disku (volné: {0}).</value>
+  </data>
+  <data name="Wiz_ErrHiddenSize" xml:space="preserve">
+    <value>Velikost skrytého musí být mezi 5 MB a {0}.</value>
+  </data>
+  <data name="Wiz_ErrTooLong" xml:space="preserve">
+    <value>Heslo je příliš dlouhé (nejvýše 128 bajtů).</value>
+  </data>
+  <data name="Wiz_ErrMismatch" xml:space="preserve">
+    <value>Hesla se neshodují.</value>
+  </data>
+  <data name="Wiz_ErrSameAsOuter" xml:space="preserve">
+    <value>Skryté heslo se musí lišit od hesla návnady.</value>
+  </data>
+  <data name="Wiz_AskWeak" xml:space="preserve">
+    <value>Heslo je slabé a mohlo by být prolomeno. Přesto pokračovat?</value>
+  </data>
+  <data name="Wiz_ErrWritten" xml:space="preserve">
+    <value>Potvrďte, že jste si klíč zapsali – nebo zrušte zaškrtnutí.</value>
+  </data>
+  <data name="Strength_Weak" xml:space="preserve">
+    <value>Slabé</value>
+  </data>
+  <data name="Strength_Medium" xml:space="preserve">
+    <value>Střední</value>
+  </data>
+  <data name="Strength_Strong" xml:space="preserve">
+    <value>Silné</value>
+  </data>
+  <data name="Strength_VeryStrong" xml:space="preserve">
+    <value>Velmi silné</value>
+  </data>
+  <data name="Wiz_StageFill" xml:space="preserve">
+    <value>Vytváření souboru a formátování…</value>
+  </data>
+  <data name="Wiz_StageRecovery" xml:space="preserve">
+    <value>Zápis obnovovacího klíče…</value>
+  </data>
+  <data name="Wiz_StageDecoy" xml:space="preserve">
+    <value>Otevírání vnější části s ochranou…</value>
+  </data>
+  <data name="Wiz_Failed" xml:space="preserve">
+    <value>Kontejner nebyl vytvořen.</value>
+  </data>
+  <data name="Wiz_Done" xml:space="preserve">
+    <value>Kontejner byl vytvořen. Otevřete ho pomocí „Otevřít“.</value>
+  </data>
+  <data name="Wiz_DoneDecoy" xml:space="preserve">
+    <value>Kontejner byl vytvořen. Vnější část je otevřená s ochranou – přidejte návnadu a zavřete ji.</value>
+  </data>
+  <data name="Help_KindGame" xml:space="preserve">
+    <value>Kontejner vypadá jako datový soubor hry (např. textures_02.pak) a program navrhne umístit ho do složky hry (Steam, Epic, C:\Games). Kdy použít: pokud jsou nainstalované hry – velké neznámé soubory jsou tam běžné. Rizika: aktualizace hry, kontrola souborů nebo odinstalace hry může neznámý soubor smazat nebo nahradit – mějte zálohu. Odborník si může všimnout, že soubor ke hře nepatří.</value>
+  </data>
+  <data name="Help_KindVhd" xml:space="preserve">
+    <value>Kontejner vypadá jako obraz virtuálního disku (např. stary_notebook.vhdx) – stará záloha nebo virtuální počítač. Kdy použít: pro velké kontejnery (několik GB), protože takové obrazy bývají velké. Rizika: pokud někdo na .vhdx dvakrát klikne, Windows se ho pokusí připojit a ohlásí, že je poškozený. Odborník může zjistit, že uvnitř není skutečný disk.</value>
+  </data>
+  <data name="Help_KindArchive" xml:space="preserve">
+    <value>Kontejner vypadá jako archiv (např. fotky_2019.7z). Kdy použít: střední velikosti, ve složce s dokumenty nebo zálohami. Rizika: archivační program (7-Zip, WinRAR) ohlásí, že je archiv poškozený – u starého archivu věrohodné, ale zvědavý člověk může pojmout podezření. Nikdy ho archivačním programem „neopravujte“ – kontejner se tím zničí.</value>
+  </data>
+  <data name="Film_ErrExtension" xml:space="preserve">
+    <value>Kontejner ve filmu musí mít příponu .mp4 (uvnitř je vždy MP4). Jiná přípona, např. .mkv, soubor prozradí při první kontrole.</value>
+  </data>
+  <data name="Tr_Title" xml:space="preserve">
+    <value>Překódování filmu</value>
+  </data>
+  <data name="Tr_Warning" xml:space="preserve">
+    <value>Film je třeba překódovat. To na dlouhou dobu zatíží procesor. Na slabém nebo starém počítači (zejména na starém notebooku se zaprášeným chlazením) to raději nedělejte: může se přehřát a uprostřed práce se restartovat nebo vypnout.</value>
+  </data>
+  <data name="Tr_Measuring" xml:space="preserve">
+    <value>Měření rychlosti na krátké ukázce filmu…</value>
+  </data>
+  <data name="Tr_Measured" xml:space="preserve">
+    <value>Očekávaný čas (změřeno na tomto počítači s tímto filmem):</value>
+  </data>
+  <data name="Tr_MeasureFailed" xml:space="preserve">
+    <value>Rychlost se nepodařilo změřit.</value>
+  </data>
+  <data name="Tr_Fast" xml:space="preserve">
+    <value>Rychle – {0} (všech {2} jader, ~100 %)</value>
+  </data>
+  <data name="Tr_Balanced" xml:space="preserve">
+    <value>Vyváženě – {0} ({1} z {2} jader; počítač zůstane použitelný)</value>
+  </data>
+  <data name="Tr_Gentle" xml:space="preserve">
+    <value>Šetrně – {0} ({1} z {2} jader, nízká priorita; pro staré počítače)</value>
+  </data>
+  <data name="Tr_TimeHM" xml:space="preserve">
+    <value>~{0} h {1} min</value>
+  </data>
+  <data name="Tr_TimeM" xml:space="preserve">
+    <value>~{0} min</value>
+  </data>
+  <data name="Tr_Note" xml:space="preserve">
+    <value>Během práce uvidíte průběh a zbývající čas a můžete kdykoli zastavit. Původní film se nemění.</value>
+  </data>
+  <data name="Tr_Start" xml:space="preserve">
+    <value>Spustit</value>
+  </data>
+  <data name="Help_LoadFast" xml:space="preserve">
+    <value>Využívá celý procesor. Nejkratší čas, ale počítač je mezitím pomalý a zahřívá se. Jen pro počítač s dobrým chlazením.</value>
+  </data>
+  <data name="Help_LoadBalanced" xml:space="preserve">
+    <value>Využívá asi polovinu procesoru s nižší prioritou. Trvá déle, ale můžete dál pracovat. Doporučeno.</value>
+  </data>
+  <data name="Help_LoadGentle" xml:space="preserve">
+    <value>Využívá asi čtvrtinu procesoru s nejnižší prioritou. Trvá nejdéle, ale počítač zahřívá nejméně. Pro staré notebooky.</value>
+  </data>
+  <data name="Film_WarnName" xml:space="preserve">
+    <value>Název obsahuje slova, která neodpovídají obsahu: {0}. Uvnitř je film vždy H.264 + AAC v MP4 – nástroj jako MediaInfo nesoulad hned ukáže.
+
+Přesto tento název ponechat?</value>
+  </data>
+  <data name="Set_SecureDesktop" xml:space="preserve">
+    <value>Zadávat hesla na zabezpečené obrazovce</value>
+  </data>
+  <data name="Help_SecureDesktop" xml:space="preserve">
+    <value>Po „Otevřít“ se obrazovka přepne na samostatnou chráněnou plochu (jako výzva UAC ve Windows) a heslo se zadává tam. Běžné keyloggery a programy pro snímání obrazovky běží na vaší normální ploše a nevidí ji. NECHRÁNÍ před virem s právy správce. Obrazovka se sama zavře po 2 minutách.</value>
+  </data>
+  <data name="Open_SecureNote" xml:space="preserve">
+    <value>Heslo se zadává na zabezpečené obrazovce po stisknutí „Otevřít“.</value>
+  </data>
+  <data name="Open_HiddenSecureNote" xml:space="preserve">
+    <value>Na zabezpečené obrazovce se zadává i heslo skrytého kontejneru.</value>
+  </data>
+  <data name="Err_SecureDesktop" xml:space="preserve">
+    <value>Zabezpečená obrazovka není k dispozici – zadejte heslo zde.</value>
+  </data>
+  <data name="Sec_Info" xml:space="preserve">
+    <value>Zabezpečená obrazovka: ostatní programy nevidí, co zde píšete. Enter – otevřít, Esc – zrušit.</value>
+  </data>
+  <data name="Set_ClearClipboard" xml:space="preserve">
+    <value>Vymazat schránku při panice a při ukončení</value>
+  </data>
+  <data name="Help_ClearClipboard" xml:space="preserve">
+    <value>Ve schránce může být text zkopírovaný ze souboru v kontejneru. Vymaže se při panice a při ukončení programu. Heslo vložené do pole pro heslo se ze schránky vždy hned odstraní. Pole pro heslo nelze kopírovat.</value>
+  </data>
+  <data name="Set_CheckAntivirus" xml:space="preserve">
+    <value>Kontrolovat antivirus při spuštění</value>
+  </data>
+  <data name="Help_CheckAntivirus" xml:space="preserve">
+    <value>Zeptá se Windows, který antivirus je registrován (Defender, Kaspersky, ESET, Avast a další) a zda je zapnutý a aktuální. Pokud ne – jen upozornění. MaxaVault není antivirus: keylogger nebo virus v počítači vidí, co děláte, ať používáte jakýkoli program.</value>
+  </data>
+  <data name="Av_Unknown" xml:space="preserve">
+    <value>Antivirus: v těchto Windows nelze zkontrolovat.</value>
+  </data>
+  <data name="Av_None" xml:space="preserve">
+    <value>Antivirus: ve Windows není žádný registrován.</value>
+  </data>
+  <data name="Av_Label" xml:space="preserve">
+    <value>Antivirus:</value>
+  </data>
+  <data name="Av_Off" xml:space="preserve">
+    <value>vypnutý</value>
+  </data>
+  <data name="Av_Old" xml:space="preserve">
+    <value>neaktuální</value>
+  </data>
+  <data name="Av_Ok" xml:space="preserve">
+    <value>zapnutý a aktuální</value>
+  </data>
+  <data name="Av_Warn" xml:space="preserve">
+    <value>Není zde žádný zapnutý a aktuální antivirus. Keylogger nebo virus by mohl vidět vaše hesla a soubory. Před použitím kontejnerů antivirus zapněte nebo aktualizujte.</value>
+  </data>
+  <data name="Sig_Valid" xml:space="preserve">
+    <value>Digitální podpis MaxaVault: platný.</value>
+  </data>
+  <data name="Sig_Unsigned" xml:space="preserve">
+    <value>Digitální podpis MaxaVault: tato verze není podepsaná – úpravu programu nelze zjistit. Stahujte jen z oficiálního webu.</value>
+  </data>
+  <data name="Sig_Invalid" xml:space="preserve">
+    <value>Digitální podpis MaxaVault: NEPLATNÝ – program byl po podepsání změněn.</value>
+  </data>
+  <data name="Sig_Unknown" xml:space="preserve">
+    <value>Digitální podpis MaxaVault: nelze zkontrolovat.</value>
+  </data>
+  <data name="Sig_InvalidWarn" xml:space="preserve">
+    <value>Digitální podpis MaxaVault je NEPLATNÝ – soubory programu byly po podepsání změněny. Nezadávejte hesla. Stáhněte MaxaVault znovu z oficiálního webu.</value>
+  </data>
+  <data name="Wiz_KeyfileTip" xml:space="preserve">
+    <value>Pro důležité kontejnery: přidejte klíčový soubor z USB klíčenky, kterou uchováváte odděleně – samotné heslo pak nestačí.</value>
+  </data>
+  <data name="Wiz_KeyfileLocal" xml:space="preserve">
+    <value>Klíčový soubor je v tomto počítači. Bezpečnější je na USB klíčence, kterou uchováváte odděleně.</value>
+  </data>
+  <data name="Film_ModeKeep" xml:space="preserve">
+    <value>Bez překódování – film si zachová kvalitu</value>
+  </data>
+  <data name="Film_ModeTranscode" xml:space="preserve">
+    <value>S překódováním – na celkovou velikost, kterou zvolím</value>
+  </data>
+  <data name="Help_FilmModeKeep" xml:space="preserve">
+    <value>Video se do MP4 přenese beze změny (H.264, HEVC/H.265 nebo AV1) – rychle (minuty) a bezeztrátově. Hotový soubor má velikost filmu plus kontejneru. HEVC se přehraje ve VLC, PotPlayeru, na televizích a ve Windows s bezplatným rozšířením HEVC. Zvuk, který MP4 nepřijímá (DTS, TrueHD), se převede na AAC; 5.1 zůstane 5.1.</value>
+  </data>
+  <data name="Help_FilmModeTranscode" xml:space="preserve">
+    <value>Film se překóduje do H.264, aby měl hotový soubor přesně zvolenou velikost (například velikost originálu). Přehraje se všude, ale trvá to dlouho (na tomto počítači asi hodinu) a kvalita je o něco nižší.</value>
+  </data>
+  <data name="Film_ErrProbeEmpty" xml:space="preserve">
+    <value>Vestavěný ffmpeg nevrátil žádná data. Možná ho blokuje antivirus – povolte v antiviru složku MaxaVault (ffmpeg\ffmpeg.exe a ffprobe.exe) a zkuste to znovu.</value>
+  </data>
+  <data name="Set_ExitOnPanic" xml:space="preserve">
+    <value>Po panice ukončit program</value>
+  </data>
+  <data name="Help_ExitOnPanic" xml:space="preserve">
+    <value>Po panice se MaxaVault sám zavře, takže na obrazovce nic neukazuje, že běžel. Vypnuto – program zůstane po zavření kontejnerů otevřený.</value>
+  </data>
+  <data name="Film_ErrContained" xml:space="preserve">
+    <value>Váš antivirus izoloval vestavěný ffmpeg (například COMODO "Auto-Containment"): běží, ale jeho soubory končí v sandboxu antiviru (C:\VTRoot), ne tam, kde je MaxaVault potřebuje. Přidejte složku MaxaVault (C:\Program Files\MaxaVault nebo složku přenosné verze) mezi důvěryhodné programy nebo do výjimek izolace antiviru a zkuste to znovu.</value>
+  </data>
+  <data name="Pw_Lower" xml:space="preserve">
+    <value>malá písmena</value>
+  </data>
+  <data name="Pw_Upper" xml:space="preserve">
+    <value>velká písmena</value>
+  </data>
+  <data name="Pw_Digits" xml:space="preserve">
+    <value>číslice</value>
+  </data>
+  <data name="Pw_Symbols" xml:space="preserve">
+    <value>symboly</value>
+  </data>
+  <data name="Pw_Other" xml:space="preserve">
+    <value>cyrilice/jiné</value>
+  </data>
+  <data name="Pw_TimeInstant" xml:space="preserve">
+    <value>okamžitě</value>
+  </data>
+  <data name="Pw_TimeSec" xml:space="preserve">
+    <value>{0} s</value>
+  </data>
+  <data name="Pw_TimeMin" xml:space="preserve">
+    <value>{0} min</value>
+  </data>
+  <data name="Pw_TimeHour" xml:space="preserve">
+    <value>{0} h</value>
+  </data>
+  <data name="Pw_TimeDay" xml:space="preserve">
+    <value>{0} dní</value>
+  </data>
+  <data name="Pw_TimeYear" xml:space="preserve">
+    <value>{0} let</value>
+  </data>
+  <data name="Pw_TimeHuge" xml:space="preserve">
+    <value>přes miliardu let</value>
+  </data>
+  <data name="Ff_Title" xml:space="preserve">
+    <value>ffmpeg pro kontejner ve filmu</value>
+  </data>
+  <data name="Ff_Intro" xml:space="preserve">
+    <value>Kontejner ve filmu potřebuje ffmpeg – bezplatný program pro video (licence LGPL). Není součástí MaxaVault.</value>
+  </data>
+  <data name="Ff_Note" xml:space="preserve">
+    <value>MaxaVault přijímá pouze přesně tuto verzi: soubor se ověřuje kontrolním součtem a jiná verze nebo upravený soubor se odmítne. ffmpeg, který už v počítači je, se nepoužije (může jít o jinou nebo upravenou verzi).</value>
+  </data>
+  <data name="Ff_Failed" xml:space="preserve">
+    <value>Soubor se nepodařilo připravit.</value>
+  </data>
+  <data name="Ff_Step1" xml:space="preserve">
+    <value>1. Stáhněte ověřenou verzi ffmpeg v prohlížeči (jeden soubor, asi {0}).</value>
+  </data>
+  <data name="Ff_OpenPage" xml:space="preserve">
+    <value>Otevřít stránku ke stažení</value>
+  </data>
+  <data name="Ff_Step2" xml:space="preserve">
+    <value>2. Až stahování skončí, vyberte soubor. MaxaVault ho zkontroluje a umístí vedle programu.</value>
+  </data>
+  <data name="Ff_PickFile" xml:space="preserve">
+    <value>Vybrat stažený soubor…</value>
+  </data>
+  <data name="Ff_AfterOpen" xml:space="preserve">
+    <value>Stahování v prohlížeči začalo. Až skončí, stiskněte „Vybrat stažený soubor…“.</value>
+  </data>
+  <data name="Ff_Checking" xml:space="preserve">
+    <value>Kontrola souboru…</value>
+  </data>
+  <data name="Ff_WrongFile" xml:space="preserve">
+    <value>Toto není očekávaný soubor ffmpeg (kontrolní součet nesouhlasí) – může jít o jinou nebo upravenou verzi, proto ho MaxaVault nepoužije. Stáhněte ho znovu tlačítkem „Otevřít stránku ke stažení“.</value>
+  </data>
+  <data name="Fl_Title" xml:space="preserve">
+    <value>Zašifrovat USB klíčenku</value>
+  </data>
+  <data name="Fl_Head" xml:space="preserve">
+    <value>Zašifrovat celou USB klíčenku</value>
+  </data>
+  <data name="Fl_Disk" xml:space="preserve">
+    <value>USB klíčenka:</value>
+  </data>
+  <data name="Fl_Refresh" xml:space="preserve">
+    <value>Obnovit</value>
+  </data>
+  <data name="Fl_NoDisk" xml:space="preserve">
+    <value>Nebyla nalezena žádná USB klíčenka ani paměťová karta. Vložte ji a stiskněte „Obnovit“. Interní a systémové disky se nikdy nezobrazují.</value>
+  </data>
+  <data name="Fl_Portable" xml:space="preserve">
+    <value>Vytvořit malý nezašifrovaný oddíl s přenosným MaxaVault</value>
+  </data>
+  <data name="Help_FlPortable" xml:space="preserve">
+    <value>Ano – klíčenka dostane malý nezašifrovaný oddíl (asi 320 MB) s MaxaVault zkopírovaným z této instalace (stejná verze, bez internetu) a zašifrovaný oddíl pro vše ostatní. Pohodlné: klíčenka se otevře na každém počítači. Je ale vidět, že je zašifrovaná programem MaxaVault. Ne – zašifruje se celá klíčenka a nezůstane žádná viditelná stopa po MaxaVault (k otevření potřebujete MaxaVault v počítači).</value>
+  </data>
+  <data name="Fl_Quick" xml:space="preserve">
+    <value>Rychle (stará data nevymaže)</value>
+  </data>
+  <data name="Help_FlQuick" xml:space="preserve">
+    <value>Vypnuto (doporučeno): celá klíčenka se nejprve zaplní náhodnými daty – staré soubory se zničí a nikdo nepozná, kolik z klíčenky je využito. Pomalé (asi 1–2 minuty na GB). Zapnuto: zapíše se jen začátek a konec – rychlé, ale starý obsah zůstane v nevyužitém místě čitelný, dokud se nepřepíše.</value>
+  </data>
+  <data name="Fl_Start" xml:space="preserve">
+    <value>Zašifrovat klíčenku</value>
+  </data>
+  <data name="Fl_Confirm" xml:space="preserve">
+    <value>VŠECHNO na {0} bude smazáno. Nelze to vrátit zpět. Pokračovat?</value>
+  </data>
+  <data name="Fl_Stage_partition" xml:space="preserve">
+    <value>Vytváření oddílů…</value>
+  </data>
+  <data name="Fl_Stage_copy" xml:space="preserve">
+    <value>Kopírování přenosného MaxaVault…</value>
+  </data>
+  <data name="Fl_Stage_fill" xml:space="preserve">
+    <value>Šifrování (plnění náhodnými daty)…</value>
+  </data>
+  <data name="Fl_Stage_format" xml:space="preserve">
+    <value>Formátování zašifrované části…</value>
+  </data>
+  <data name="Fl_Done" xml:space="preserve">
+    <value>Klíčenka je zašifrovaná. Otevřete ji pomocí „Otevřít“ → „USB klíčenka…“.</value>
+  </data>
+  <data name="Fl_DonePortable" xml:space="preserve">
+    <value>Klíčenka je zašifrovaná. Její malý oddíl obsahuje přenosný MaxaVault; zašifrovanou část otevřete pomocí „Otevřít“ → „USB klíčenka…“.</value>
+  </data>
+  <data name="Fl_Failed" xml:space="preserve">
+    <value>Klíčenku se nepodařilo zašifrovat.</value>
+  </data>
+  <data name="Fl_Whole" xml:space="preserve">
+    <value>celá klíčenka</value>
+  </data>
+  <data name="Fl_PartitionN" xml:space="preserve">
+    <value>oddíl {0} ({1})</value>
+  </data>
+  <data name="Fl_NoneToOpen" xml:space="preserve">
+    <value>Nebyla nalezena žádná USB klíčenka se zašifrovanou částí.</value>
+  </data>
+  <data name="Fl_UpdatePortable" xml:space="preserve">
+    <value>Na USB klíčence je starší přenosný MaxaVault ({0}) než tento ({1}). Aktualizovat přenosnou verzi na klíčence?</value>
+  </data>
+  <data name="Fl_Updated" xml:space="preserve">
+    <value>Přenosná verze na klíčence byla aktualizována.</value>
+  </data>
+  <data name="Fl_UpdateFailed" xml:space="preserve">
+    <value>Přenosnou verzi se nepodařilo aktualizovat.</value>
+  </data>
+  <data name="Item_Flash" xml:space="preserve">
+    <value>USB klíčenka ({0})</value>
+  </data>
+  <data name="Btn_Flash" xml:space="preserve">
+    <value>USB klíčenka…</value>
+  </data>
+  <data name="Kind_Flash" xml:space="preserve">
+    <value>Celá USB klíčenka</value>
+  </data>
+  <data name="Help_KindFlash" xml:space="preserve">
+    <value>Zašifruje celou USB klíčenku nebo paměťovou kartu (vše na ní se smaže). Zvolíte, zda se vytvoří malý nezašifrovaný oddíl s přenosným MaxaVault. Otevírá se jako každý kontejner – „Otevřít“ → „USB klíčenka…“ – a také ve VeraCryptu.</value>
+  </data>
+  <data name="Fl_HiddenPercent" xml:space="preserve">
+    <value>Velikost skrytého kontejneru (podíl zašifrované části):</value>
+  </data>
+  <data name="Fl_Stage_recovery" xml:space="preserve">
+    <value>Zápis obnovovacích klíčů…</value>
+  </data>
+  <data name="Fl_Stage_decoy" xml:space="preserve">
+    <value>Otevírání vnější části s ochranou…</value>
+  </data>
+  <data name="Pw_Stats2" xml:space="preserve">
+    <value>Počet znaků: {0} · {1}</value>
+  </data>
+  <data name="Pw_CrackHead" xml:space="preserve">
+    <value>Čas na prolomení (průměrný, přibližný):</value>
+  </data>
+  <data name="Pw_CrackOneGpu" xml:space="preserve">
+    <value>1 grafická karta – {0}</value>
+  </data>
+  <data name="Pw_CrackFarm" xml:space="preserve">
+    <value>1000 grafických karet – {0}</value>
+  </data>
+  <data name="Pw_CrackState" xml:space="preserve">
+    <value>stát s obrovskými prostředky – {0}</value>
+  </data>
+  <data name="Pw_KeyfileNote" xml:space="preserve">
+    <value>S klíčovým souborem je prolomení hesla prakticky nemožné – pokud je klíčový soubor uložen odděleně od kontejneru.</value>
+  </data>
+  <data name="Pw_Approx" xml:space="preserve">
+    <value>Odhad je přibližný. Nic z toho, co píšete, se neukládá.</value>
+  </data>
+  <data name="Zx_StraightRows" xml:space="preserve">
+    <value>Rovné řady kláves lze snadno uhodnout.</value>
+  </data>
+  <data name="Zx_ShortKeyboard" xml:space="preserve">
+    <value>Krátké vzory na klávesnici lze snadno uhodnout.</value>
+  </data>
+  <data name="Zx_LongerKeyboard" xml:space="preserve">
+    <value>Použijte delší vzor na klávesnici s více změnami směru.</value>
+  </data>
+  <data name="Zx_RepeatsPattern" xml:space="preserve">
+    <value>Opakování jako „abcabcabc“ je jen o málo těžší uhodnout než „abc“.</value>
+  </data>
+  <data name="Zx_RepeatsChar" xml:space="preserve">
+    <value>Opakování jako „aaa“ lze snadno uhodnout.</value>
+  </data>
+  <data name="Zx_AvoidRepeats" xml:space="preserve">
+    <value>Vyhněte se opakovaným slovům a znakům.</value>
+  </data>
+  <data name="Zx_Sequences" xml:space="preserve">
+    <value>Posloupnosti jako abc nebo 6543 lze snadno uhodnout.</value>
+  </data>
+  <data name="Zx_AvoidSequences" xml:space="preserve">
+    <value>Vyhněte se posloupnostem.</value>
+  </data>
+  <data name="Zx_RecentYears" xml:space="preserve">
+    <value>Nedávné roky lze snadno uhodnout.</value>
+  </data>
+  <data name="Zx_AvoidRecentYears" xml:space="preserve">
+    <value>Vyhněte se nedávným rokům.</value>
+  </data>
+  <data name="Zx_AvoidYearsYou" xml:space="preserve">
+    <value>Vyhněte se rokům, které s vámi souvisejí.</value>
+  </data>
+  <data name="Zx_AvoidDates" xml:space="preserve">
+    <value>Vyhněte se datům a rokům, které s vámi souvisejí.</value>
+  </data>
+  <data name="Zx_Dates" xml:space="preserve">
+    <value>Data lze často snadno uhodnout.</value>
+  </data>
+  <data name="Zx_Top10" xml:space="preserve">
+    <value>Toto je jedno z 10 nejčastějších hesel.</value>
+  </data>
+  <data name="Zx_Top100" xml:space="preserve">
+    <value>Toto je jedno ze 100 nejčastějších hesel.</value>
+  </data>
+  <data name="Zx_VeryCommon" xml:space="preserve">
+    <value>Toto je velmi časté heslo.</value>
+  </data>
+  <data name="Zx_SimilarCommon" xml:space="preserve">
+    <value>Toto se podobá často používanému heslu.</value>
+  </data>
+  <data name="Zx_SingleWord" xml:space="preserve">
+    <value>Jediné slovo lze snadno uhodnout.</value>
+  </data>
+  <data name="Zx_NamesAlone" xml:space="preserve">
+    <value>Samotná jména a příjmení lze snadno uhodnout.</value>
+  </data>
+  <data name="Zx_CommonNames" xml:space="preserve">
+    <value>Běžná jména a příjmení lze snadno uhodnout.</value>
+  </data>
+  <data name="Zx_FewWords" xml:space="preserve">
+    <value>Použijte několik slov a vyhněte se běžným frázím.</value>
+  </data>
+  <data name="Zx_NoNeedSymbols" xml:space="preserve">
+    <value>Symboly, číslice ani velká písmena nejsou nutné – důležitější je délka.</value>
+  </data>
+  <data name="Zx_AddWords" xml:space="preserve">
+    <value>Přidejte ještě jedno nebo dvě slova – méně obvyklá jsou lepší.</value>
+  </data>
+  <data name="Zx_Capitalization" xml:space="preserve">
+    <value>Velká písmena příliš nepomáhají.</value>
+  </data>
+  <data name="Zx_AllUpper" xml:space="preserve">
+    <value>Samá velká písmena lze uhodnout skoro stejně snadno jako samá malá.</value>
+  </data>
+  <data name="Zx_Reversed" xml:space="preserve">
+    <value>Obrácená slova není o moc těžší uhodnout.</value>
+  </data>
+  <data name="Zx_Substitutions" xml:space="preserve">
+    <value>Předvídatelné náhrady jako „@“ místo „a“ příliš nepomáhají.</value>
+  </data>
+  <data name="Set_AutoUpdate" xml:space="preserve">
+    <value>Aktualizovat automaticky</value>
+  </data>
+  <data name="Help_AutoUpdate" xml:space="preserve">
+    <value>Jednou denně při spuštění MaxaVault zkontroluje na maxasoft.app, zda existuje novější verze. Odesílá se jen název a verze programu – nic o vás ani o vašich kontejnerech. Nová verze se stáhne na pozadí, ověří se její digitální podpis a nainstaluje se, když MaxaVault ukončíte se všemi kontejnery zavřenými. Nikdy se neinstaluje, když je kontejner otevřený nebo po panice. Vypněte tuto volbu, pokud nechcete, aby síť viděla, že se na tomto počítači používá MaxaVault.</value>
+  </data>
+  <data name="Btn_CheckUpdate" xml:space="preserve">
+    <value>Zkontrolovat aktualizace</value>
+  </data>
+  <data name="Upd_Checking" xml:space="preserve">
+    <value>Kontrola…</value>
+  </data>
+  <data name="Upd_UpToDate" xml:space="preserve">
+    <value>Máte nejnovější verzi.</value>
+  </data>
+  <data name="Upd_Ready" xml:space="preserve">
+    <value>Verze {0} je připravena. Nainstaluje se, až MaxaVault ukončíte se všemi kontejnery zavřenými.</value>
+  </data>
+  <data name="Upd_Available" xml:space="preserve">
+    <value>Verze {0} je dostupná na GitHubu.</value>
+  </data>
+  <data name="Upd_Failed" xml:space="preserve">
+    <value>Kontrola se nezdařila. Zkuste to později.</value>
+  </data>
+</root>

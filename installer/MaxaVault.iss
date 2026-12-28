@@ -35,10 +35,12 @@ WizardStyle=modern
 AppMutex=Local\MaxaVault.App
 CloseApplications=no
 
-; Английски – пръв и по подразбиране (общото правило); инсталаторът не следва езика на Windows.
+; Предлага езика на Windows; ако не е сред 21-те – първия, английския.
 ; Избраният тук език се записва в {app}\language.txt и програмата го взема при първото пускане.
 ShowLanguageDialog=yes
-LanguageDetectionMethod=none
+LanguageDetectionMethod=uilanguage
+; Логото на MaxaSoft горе вдясно в прозорците на инсталатора.
+WizardSmallImageFile=maxasoft-logo-128.png
 #ifdef Sign
 ; Подпис Certum Open Source (tools\sign.ps1) – и за деинсталатора. Само с build-release.ps1 -Sign.
 SignTool=mvsign
@@ -53,17 +55,22 @@ Name: "fr"; MessagesFile: "compiler:Languages\French.isl"
 Name: "es"; MessagesFile: "compiler:Languages\Spanish.isl"
 Name: "it"; MessagesFile: "compiler:Languages\Italian.isl"
 Name: "pt"; MessagesFile: "compiler:Languages\Portuguese.isl"
+Name: "pt_BR"; MessagesFile: "compiler:Languages\BrazilianPortuguese.isl"
+Name: "nl"; MessagesFile: "compiler:Languages\Dutch.isl"
 Name: "pl"; MessagesFile: "compiler:Languages\Polish.isl"
+Name: "cs"; MessagesFile: "compiler:Languages\Czech.isl"
+Name: "hu"; MessagesFile: "compiler:Languages\Hungarian.isl"
+Name: "ro"; MessagesFile: "lang\ro.isl"
+Name: "ru"; MessagesFile: "compiler:Languages\Russian.isl"
+Name: "el"; MessagesFile: "lang\el.isl"
+Name: "tr"; MessagesFile: "compiler:Languages\Turkish.isl"
+Name: "sv"; MessagesFile: "compiler:Languages\Swedish.isl"
+Name: "ja"; MessagesFile: "compiler:Languages\Japanese.isl"
+Name: "ko"; MessagesFile: "compiler:Languages\Korean.isl"
+Name: "zh_CN"; MessagesFile: "lang\zh_CN.isl"
+Name: "id"; MessagesFile: "lang\id.isl"
 
 [CustomMessages]
-en.DesktopIcon=Desktop icon
-bg.DesktopIcon=Икона на работния плот
-de.DesktopIcon=Desktop-Symbol
-fr.DesktopIcon=Icône sur le bureau
-es.DesktopIcon=Icono en el escritorio
-it.DesktopIcon=Icona sul desktop
-pt.DesktopIcon=Ícone no ambiente de trabalho
-pl.DesktopIcon=Ikona na pulpicie
 en.DriverStatus=Installing the encryption driver...
 bg.DriverStatus=Слагане на драйвера за криптиране...
 de.DriverStatus=Verschlüsselungstreiber wird installiert...
@@ -80,14 +87,6 @@ es.DriverFailed=No se pudo instalar el controlador de cifrado (código %1). Maxa
 it.DriverFailed=Impossibile installare il driver di crittografia (codice %1). MaxaVault proverà a caricarlo all'avvio.
 pt.DriverFailed=Não foi possível instalar o controlador de encriptação (código %1). O MaxaVault tentará carregá-lo ao iniciar.
 pl.DriverFailed=Nie udało się zainstalować sterownika szyfrowania (kod %1). MaxaVault spróbuje go załadować przy uruchomieniu.
-en.LaunchApp=Start MaxaVault
-bg.LaunchApp=Пусни MaxaVault
-de.LaunchApp=MaxaVault starten
-fr.LaunchApp=Lancer MaxaVault
-es.LaunchApp=Iniciar MaxaVault
-it.LaunchApp=Avvia MaxaVault
-pt.LaunchApp=Iniciar o MaxaVault
-pl.LaunchApp=Uruchom MaxaVault
 
 en.ContainersOpen=Close the open containers in MaxaVault first, then uninstall again.
 bg.ContainersOpen=Първо затворете отворените контейнери в MaxaVault и после деинсталирайте отново.
@@ -97,9 +96,48 @@ es.ContainersOpen=Cierre primero los contenedores abiertos en MaxaVault y vuelva
 it.ContainersOpen=Chiudere prima i contenitori aperti in MaxaVault, poi disinstallare di nuovo.
 pt.ContainersOpen=Feche primeiro os contentores abertos no MaxaVault e volte a desinstalar.
 pl.ContainersOpen=Najpierw zamknij otwarte kontenery w MaxaVault, a następnie odinstaluj ponownie.
+pt_BR.DriverStatus=Instalando o driver de criptografia...
+nl.DriverStatus=Het versleutelingsstuurprogramma wordt geïnstalleerd...
+cs.DriverStatus=Instaluje se šifrovací ovladač...
+hu.DriverStatus=A titkosító illesztőprogram telepítése...
+ro.DriverStatus=Se instalează driverul de criptare...
+ru.DriverStatus=Установка драйвера шифрования...
+el.DriverStatus=Εγκατάσταση του προγράμματος οδήγησης κρυπτογράφησης...
+tr.DriverStatus=Şifreleme sürücüsü yükleniyor...
+sv.DriverStatus=Krypteringsdrivrutinen installeras...
+ja.DriverStatus=暗号化ドライバーをインストールしています...
+ko.DriverStatus=암호화 드라이버를 설치하는 중...
+zh_CN.DriverStatus=正在安装加密驱动程序...
+id.DriverStatus=Memasang driver enkripsi...
+pt_BR.DriverFailed=Não foi possível instalar o driver de criptografia (código %1). O MaxaVault tentará carregá-lo ao iniciar.
+nl.DriverFailed=Het versleutelingsstuurprogramma kon niet worden geïnstalleerd (code %1). MaxaVault probeert het bij het starten te laden.
+cs.DriverFailed=Šifrovací ovladač se nepodařilo nainstalovat (kód %1). MaxaVault se ho pokusí načíst při spuštění.
+hu.DriverFailed=A titkosító illesztőprogramot nem sikerült telepíteni (kód: %1). A MaxaVault indításkor megpróbálja betölteni.
+ro.DriverFailed=Driverul de criptare nu a putut fi instalat (cod %1). MaxaVault va încerca să îl încarce la pornire.
+ru.DriverFailed=Не удалось установить драйвер шифрования (код %1). MaxaVault попробует загрузить его при запуске.
+el.DriverFailed=Δεν ήταν δυνατή η εγκατάσταση του προγράμματος οδήγησης κρυπτογράφησης (κωδικός %1). Το MaxaVault θα προσπαθήσει να το φορτώσει κατά την εκκίνηση.
+tr.DriverFailed=Şifreleme sürücüsü yüklenemedi (kod %1). MaxaVault başlatıldığında yüklemeyi deneyecek.
+sv.DriverFailed=Krypteringsdrivrutinen kunde inte installeras (kod %1). MaxaVault försöker läsa in den vid start.
+ja.DriverFailed=暗号化ドライバーをインストールできませんでした (コード %1)。MaxaVault の起動時に読み込みを試みます。
+ko.DriverFailed=암호화 드라이버를 설치할 수 없습니다(코드 %1). MaxaVault가 시작할 때 불러오기를 시도합니다.
+zh_CN.DriverFailed=无法安装加密驱动程序(代码 %1)。MaxaVault 启动时会尝试加载它。
+id.DriverFailed=Driver enkripsi tidak dapat dipasang (kode %1). MaxaVault akan mencoba memuatnya saat dijalankan.
+pt_BR.ContainersOpen=Feche primeiro os contêineres abertos no MaxaVault e desinstale novamente.
+nl.ContainersOpen=Sluit eerst de geopende containers in MaxaVault en verwijder het programma daarna opnieuw.
+cs.ContainersOpen=Nejprve zavřete otevřené kontejnery v programu MaxaVault a potom odinstalaci spusťte znovu.
+hu.ContainersOpen=Először zárja be a megnyitott tárolókat a MaxaVaultban, majd indítsa újra az eltávolítást.
+ro.ContainersOpen=Închideți mai întâi containerele deschise în MaxaVault, apoi dezinstalați din nou.
+ru.ContainersOpen=Сначала закройте открытые контейнеры в MaxaVault, затем повторите удаление.
+el.ContainersOpen=Κλείστε πρώτα τα ανοιχτά κοντέινερ στο MaxaVault και μετά κάντε ξανά απεγκατάσταση.
+tr.ContainersOpen=Önce MaxaVault'taki açık kapsayıcıları kapatın, ardından yeniden kaldırın.
+sv.ContainersOpen=Stäng först de öppna behållarna i MaxaVault och avinstallera sedan igen.
+ja.ContainersOpen=先に MaxaVault で開いているコンテナを閉じてから、もう一度アンインストールしてください。
+ko.ContainersOpen=먼저 MaxaVault에서 열려 있는 컨테이너를 닫은 다음 다시 제거하세요.
+zh_CN.ContainersOpen=请先在 MaxaVault 中关闭已打开的容器,然后重新卸载。
+id.ContainersOpen=Tutup dahulu kontainer yang terbuka di MaxaVault, lalu hapus instalasi lagi.
 
 [Tasks]
-Name: "desktopicon"; Description: "{cm:DesktopIcon}"; Flags: unchecked
+Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; Flags: unchecked
 
 [Files]
 Source: "{#Src}\*"; DestDir: "{app}"; Flags: recursesubdirs ignoreversion
@@ -109,7 +147,7 @@ Name: "{autoprograms}\MaxaVault"; Filename: "{app}\MaxaVault.exe"
 Name: "{autodesktop}\MaxaVault"; Filename: "{app}\MaxaVault.exe"; Tasks: desktopicon
 
 [Run]
-Filename: "{app}\MaxaVault.exe"; Description: "{cm:LaunchApp}"; Flags: postinstall nowait skipifsilent unchecked shellexec
+Filename: "{app}\MaxaVault.exe"; Description: "{cm:LaunchProgram,MaxaVault}"; Flags: postinstall nowait skipifsilent unchecked shellexec
 
 [UninstallDelete]
 Type: files; Name: "{app}\language.txt"
@@ -125,12 +163,17 @@ Filename: "{app}\MaxaVault.exe"; Parameters: "--uninstall-driver"; Flags: runhid
 procedure CurStepChanged(CurStep: TSetupStep);
 var
   R: Integer;
+  L: String;
 begin
   if CurStep = ssPostInstall then
   begin
     // Езикът на инсталатора – за първото пускане на програмата. Тихото обновяване не го сменя.
     if not (WizardSilent and FileExists(ExpandConstant('{app}\language.txt'))) then
-      SaveStringToFile(ExpandConstant('{app}\language.txt'), ExpandConstant('{language}'), False);
+    begin
+      L := ActiveLanguage;
+      StringChangeEx(L, '_', '-', True);
+      SaveStringToFile(ExpandConstant('{app}\language.txt'), AnsiString(L), False);
+    end;
     WizardForm.StatusLabel.Caption := CustomMessage('DriverStatus');
     if not Exec(ExpandConstant('{app}\MaxaVault.exe'), '--install-driver', '', SW_HIDE, ewWaitUntilTerminated, R) then
       R := -1;

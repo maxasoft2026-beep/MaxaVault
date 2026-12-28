@@ -1,0 +1,1063 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Английски текстове (по подразбиране). Всеки ключ трябва да има превод в Strings.bg.resx. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>MaxaVault</value>
+  </data>
+  <data name="Menu_Settings" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="Menu_Help" xml:space="preserve">
+    <value>帮助</value>
+  </data>
+  <data name="Menu_RemoveFromList" xml:space="preserve">
+    <value>从列表中移除</value>
+  </data>
+  <data name="Btn_Open" xml:space="preserve">
+    <value>打开</value>
+  </data>
+  <data name="Btn_Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Btn_NewContainer" xml:space="preserve">
+    <value>新建容器</value>
+  </data>
+  <data name="Btn_Panic" xml:space="preserve">
+    <value>紧急关闭</value>
+  </data>
+  <data name="Btn_Browse" xml:space="preserve">
+    <value>浏览…</value>
+  </data>
+  <data name="Btn_AddKeyfile" xml:space="preserve">
+    <value>添加…</value>
+  </data>
+  <data name="Btn_Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Btn_Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="List_Empty" xml:space="preserve">
+    <value>没有容器。请按“打开”。程序关闭后不会记住容器。</value>
+  </data>
+  <data name="Lang_Label" xml:space="preserve">
+    <value>语言:</value>
+  </data>
+  <data name="Status_Version" xml:space="preserve">
+    <value>版本 {0} {1}</value>
+  </data>
+  <data name="Kind_Closed" xml:space="preserve">
+    <value>已关闭</value>
+  </data>
+  <data name="Kind_Normal" xml:space="preserve">
+    <value>已打开</value>
+  </data>
+  <data name="Kind_Hidden" xml:space="preserve">
+    <value>已打开(隐藏)</value>
+  </data>
+  <data name="Err_NoDriver" xml:space="preserve">
+    <value>未找到加密驱动程序。请重新安装 MaxaVault。</value>
+  </data>
+  <data name="Err_SettingsSave" xml:space="preserve">
+    <value>无法保存设置。</value>
+  </data>
+  <data name="Ask_ForceClose" xml:space="preserve">
+    <value>驱动器 {0} 上有打开的文件或程序。要强制关闭吗?未保存的更改将丢失。</value>
+  </data>
+  <data name="Err_CloseFailed" xml:space="preserve">
+    <value>无法关闭容器(代码 {0})。</value>
+  </data>
+  <data name="Info_WizardLater" xml:space="preserve">
+    <value>新建容器向导将在下一版本中提供。</value>
+  </data>
+  <data name="Ask_CloseOnExit" xml:space="preserve">
+    <value>有打开的容器({0})。
+
+是 – 关闭它们并退出。
+否 – 保持打开;程序会以图标形式留在右下角,以便在 Windows 关机时关闭它们。
+取消 – 返回。</value>
+  </data>
+  <data name="Open_Title" xml:space="preserve">
+    <value>打开容器</value>
+  </data>
+  <data name="Open_File" xml:space="preserve">
+    <value>容器(文件):</value>
+  </data>
+  <data name="Open_Password" xml:space="preserve">
+    <value>密码:</value>
+  </data>
+  <data name="Open_Keyfiles" xml:space="preserve">
+    <value>密钥文件(可选):</value>
+  </data>
+  <data name="Open_Letter" xml:space="preserve">
+    <value>驱动器号:</value>
+  </data>
+  <data name="Open_ReadOnly" xml:space="preserve">
+    <value>只读</value>
+  </data>
+  <data name="Open_Advanced" xml:space="preserve">
+    <value>高级</value>
+  </data>
+  <data name="Open_ProtectHidden" xml:space="preserve">
+    <value>保护隐藏容器(隐藏密码):</value>
+  </data>
+  <data name="Open_Pim" xml:space="preserve">
+    <value>PIM(仅限 VeraCrypt 容器):</value>
+  </data>
+  <data name="Open_Progress" xml:space="preserve">
+    <value>正在打开…(约 5 秒,隐藏容器约 10 秒)</value>
+  </data>
+  <data name="Filter_All" xml:space="preserve">
+    <value>所有文件</value>
+  </data>
+  <data name="Err_FileNotFound" xml:space="preserve">
+    <value>找不到文件。</value>
+  </data>
+  <data name="Err_NoLetter" xml:space="preserve">
+    <value>没有可用的驱动器号。</value>
+  </data>
+  <data name="Err_BadPim" xml:space="preserve">
+    <value>PIM 必须是整数(0 或更大)。</value>
+  </data>
+  <data name="Err_EmptyPassword" xml:space="preserve">
+    <value>请输入密码。</value>
+  </data>
+  <data name="Err_Keyfile" xml:space="preserve">
+    <value>无法读取密钥文件。</value>
+  </data>
+  <data name="Err_WrongPassword" xml:space="preserve">
+    <value>密码或密钥文件错误,或者该文件不是容器。</value>
+  </data>
+  <data name="Err_AlreadyMounted" xml:space="preserve">
+    <value>此容器已经打开。</value>
+  </data>
+  <data name="Err_LetterInUse" xml:space="preserve">
+    <value>该驱动器号已被使用。请选择其他驱动器号。</value>
+  </data>
+  <data name="Err_FileInUse" xml:space="preserve">
+    <value>该文件正被其他程序使用。</value>
+  </data>
+  <data name="Err_DriverLoad" xml:space="preserve">
+    <value>无法加载加密驱动程序({0})。无法打开容器。</value>
+  </data>
+  <data name="Err_DriverVersion" xml:space="preserve">
+    <value>加密驱动程序的版本不受支持。请重新安装 MaxaVault。</value>
+  </data>
+  <data name="Err_MountFailed" xml:space="preserve">
+    <value>无法打开容器。</value>
+  </data>
+  <data name="Help_Panic" xml:space="preserve">
+    <value>1) 在 Excel 和 Word 中保存并关闭容器中的文件(最多 5 秒;对其他程序会尝试 Ctrl+S)。2) 强制关闭仍在占用容器文件的程序。3) 关闭所有容器。4) 删除 Office 的临时副本和痕迹,清空回收站并清除剪贴板。可以在“设置”→“紧急关闭”中关闭保存功能,这样一切都会立即执行。</value>
+  </data>
+  <data name="Help_OpenFile" xml:space="preserve">
+    <value>容器文件。程序关闭后不会记住它,也不会将其添加到 Windows 的“最近使用的文件”中。</value>
+  </data>
+  <data name="Help_Password" xml:space="preserve">
+    <value>容器的密码。如果输入隐藏容器的密码,则会打开隐藏容器。密码不会被记住,打开后会立即从内存中清除。</value>
+  </data>
+  <data name="Help_Keyfiles" xml:space="preserve">
+    <value>如果容器是使用密钥文件创建的,请选择同一个文件(例如一张照片)。没有它,容器无法打开。双击可从列表中移除文件。风险:如果密钥文件被更改或丢失,容器将无法打开。</value>
+  </data>
+  <data name="Help_Letter" xml:space="preserve">
+    <value>容器将以此驱动器号作为驱动器显示在“此电脑”中。</value>
+  </data>
+  <data name="Help_ReadOnly" xml:space="preserve">
+    <value>可以查看文件,但不能更改。适合只想查看内容的情况。</value>
+  </data>
+  <data name="Help_ProtectHidden" xml:space="preserve">
+    <value>如果打开外层部分(诱饵)并要向其中写入,请同时输入隐藏容器的密码,以免写入时覆盖隐藏文件。如果有人在旁边看着,请不要输入,此时也不要向外层部分写入任何内容。</value>
+  </data>
+  <data name="Help_Pim" xml:space="preserve">
+    <value>MaxaVault 容器请留空。对于用 VeraCrypt 创建且没有 PIM 的容器,请输入 0;如果有 PIM,请输入其数值。</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="Tab_General" xml:space="preserve">
+    <value>常规</value>
+  </data>
+  <data name="Tab_Panic" xml:space="preserve">
+    <value>紧急关闭</value>
+  </data>
+  <data name="Tab_Blur" xml:space="preserve">
+    <value>模糊</value>
+  </data>
+  <data name="Tab_Autosave" xml:space="preserve">
+    <value>自动保存</value>
+  </data>
+  <data name="Tab_Security" xml:space="preserve">
+    <value>安全</value>
+  </data>
+  <data name="Set_Language" xml:space="preserve">
+    <value>程序语言:</value>
+  </data>
+  <data name="Help_Language" xml:space="preserve">
+    <value>语言会立即更改,无需重新启动。</value>
+  </data>
+  <data name="Set_CloseOnSleep" xml:space="preserve">
+    <value>睡眠和休眠时关闭容器</value>
+  </data>
+  <data name="Help_CloseOnSleep" xml:space="preserve">
+    <value>计算机进入睡眠状态时会关闭容器。这样更安全(例如有人拿走笔记本电脑),但唤醒后需要重新打开。未保存的更改会丢失。</value>
+  </data>
+  <data name="Set_AlwaysCloseOnShutdown" xml:space="preserve">
+    <value>Windows 关机或重新启动时,容器始终会关闭。</value>
+  </data>
+  <data name="Set_SaveOnPanic" xml:space="preserve">
+    <value>紧急关闭前保存容器中的文件</value>
+  </data>
+  <data name="Help_SaveOnPanic" xml:space="preserve">
+    <value>紧急关闭时,程序会先用最多 5 秒保存容器中打开的文件(Excel 和 Word 可靠,其他程序仅尝试),然后关闭。如果关闭此选项,则会立即关闭而不保存。</value>
+  </data>
+  <data name="Set_PanicHotkey" xml:space="preserve">
+    <value>紧急关闭热键:</value>
+  </data>
+  <data name="Help_Hotkey" xml:space="preserve">
+    <value>点击输入框并按下组合键(包含 Ctrl、Alt 或 Win)。按 Delete 可清除。如果其他程序正在使用该组合键,您会收到提示。</value>
+  </data>
+  <data name="Set_SecureWipe" xml:space="preserve">
+    <value>清空回收站时安全删除</value>
+  </data>
+  <data name="Help_SecureWipe" xml:space="preserve">
+    <value>回收站中的文件在删除前会被覆盖。速度较慢。在 SSD 上无法保证安全删除。</value>
+  </data>
+  <data name="Set_BlurHotkey" xml:space="preserve">
+    <value>模糊热键:</value>
+  </data>
+  <data name="Help_Blur" xml:space="preserve">
+    <value>只模糊显示容器文件的窗口,例如有人站在您身后时。再按一次同样的组合键即可恢复清晰。</value>
+  </data>
+  <data name="Set_BlurInfo" xml:space="preserve">
+    <value>悬浮按钮:单击可模糊/恢复,双击 – 紧急关闭。</value>
+  </data>
+  <data name="Set_Autosave" xml:space="preserve">
+    <value>自动保存容器中的文件</value>
+  </data>
+  <data name="Help_Autosave" xml:space="preserve">
+    <value>程序会将容器中打开的文件保存到其在容器中的原位置。每个文件保留最近 3 个版本。如果您正在单元格中输入,程序会等待。从未保存过的新文件不会自动保存。</value>
+  </data>
+  <data name="Set_AutosaveInterval" xml:space="preserve">
+    <value>间隔:</value>
+  </data>
+  <data name="Set_Minutes" xml:space="preserve">
+    <value>分钟</value>
+  </data>
+  <data name="Set_DisableAutoRecover" xml:space="preserve">
+    <value>容器打开时关闭 Office 自动恢复</value>
+  </data>
+  <data name="Help_AutoRecover" xml:space="preserve">
+    <value>Excel 和 Word 的自动恢复会在容器之外的 C: 驱动器上保留文件副本。它只在容器打开期间关闭,之后会恢复。期间由 MaxaVault 的自动保存代替。</value>
+  </data>
+  <data name="Set_ClearPagefile" xml:space="preserve">
+    <value>Windows 关机时清除页面文件</value>
+  </data>
+  <data name="Help_Pagefile" xml:space="preserve">
+    <value>Windows 有时会将部分内存内容(包括打开的文件)写入磁盘上的页面文件。启用此选项后,关机时会将其清除。关机会变慢(最多几分钟)。</value>
+  </data>
+  <data name="Set_CleanTraces" xml:space="preserve">
+    <value>清理容器在 Windows 中的痕迹</value>
+  </data>
+  <data name="Help_CleanTraces" xml:space="preserve">
+    <value>删除与容器驱动器号及其文件有关的记录:Windows 和 Office 最近使用的文件、跳转列表、“打开/保存”对话框、地址栏、shellbags(浏览过的文件夹)、Prefetch、Mount Manager 记录。在容器打开期间、关闭后和退出时进行清理。不会触及您的其他文件和记录。缩略图:容器打开期间,Windows 不会将其存入缓存(会显示但不保留);关闭后,整个缩略图和图标缓存会被删除(Windows 会重新创建;被锁定的文件将在下次启动 Windows 时删除)。</value>
+  </data>
+  <data name="Set_NoMemory" xml:space="preserve">
+    <value>程序不会记住密码、容器或文件,也不保留日志。只存储这些设置。</value>
+  </data>
+  <data name="Err_SameHotkey" xml:space="preserve">
+    <value>紧急关闭和模糊的热键不能相同。</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>帮助和信息</value>
+  </data>
+  <data name="About_Help" xml:space="preserve">
+    <value>选择一个容器并按“打开”,它会显示为一个驱动器。“关闭”会再次将其锁定。红色的“紧急关闭”按钮会一次关闭所有内容。每项设置旁都有带说明的 (?)。</value>
+  </data>
+  <data name="About_EngineTitle" xml:space="preserve">
+    <value>引擎和许可</value>
+  </data>
+  <data name="About_Donate" xml:space="preserve">
+    <value>支持 MaxaVault</value>
+  </data>
+  <data name="About_DonateSoon" xml:space="preserve">
+    <value> (即将推出)</value>
+  </data>
+  <data name="Warn_HotkeyBusy" xml:space="preserve">
+    <value>热键 {0} 已被其他程序使用,在 MaxaVault 中不起作用。请在“设置”→“紧急关闭”中选择其他组合键。</value>
+  </data>
+  <data name="Set_EmptyBin" xml:space="preserve">
+    <value>紧急关闭时清空回收站</value>
+  </data>
+  <data name="Help_EmptyBin" xml:space="preserve">
+    <value>紧急关闭时会清空 Windows 回收站(所有驱动器),因为其中可能有从容器中删除的文件或副本。注意:回收站中的所有其他内容也会被删除。</value>
+  </data>
+  <data name="Traces_Title" xml:space="preserve">
+    <value>容器在 Windows 中的痕迹</value>
+  </data>
+  <data name="Traces_Clean" xml:space="preserve">
+    <value>清理</value>
+  </data>
+  <data name="Traces_ColKind" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="Traces_ColWhat" xml:space="preserve">
+    <value>内容</value>
+  </data>
+  <data name="Traces_ColWhere" xml:space="preserve">
+    <value>位置</value>
+  </data>
+  <data name="Traces_Scanning" xml:space="preserve">
+    <value>正在搜索…</value>
+  </data>
+  <data name="Traces_Info" xml:space="preserve">
+    <value>正在搜索以下容器驱动器号的痕迹:{0}。在您按下“清理”之前不会删除任何内容。不会触及您的其他文件和记录。</value>
+  </data>
+  <data name="Traces_None" xml:space="preserve">
+    <value>未发现痕迹。</value>
+  </data>
+  <data name="Traces_Found" xml:space="preserve">
+    <value>发现可清理的项目:{0}。</value>
+  </data>
+  <data name="Traces_FoundInfo" xml:space="preserve">
+    <value>仅供参考:{0}(未知程序的跳转列表 – 请在任务栏上右键单击该程序,手动移除该记录)。</value>
+  </data>
+  <data name="Traces_Done" xml:space="preserve">
+    <value>已清理:{0}。失败:{1}。</value>
+  </data>
+  <data name="Set_ShowTraces" xml:space="preserve">
+    <value>显示痕迹…</value>
+  </data>
+  <data name="Help_ShowTraces" xml:space="preserve">
+    <value>显示 Windows 中目前存在的容器痕迹,包括以往会话留下的痕迹。首先只显示列表;按下“清理”后才会删除。</value>
+  </data>
+  <data name="Tray_Show" xml:space="preserve">
+    <value>显示</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>关闭所有容器并退出</value>
+  </data>
+  <data name="Wiz_Title" xml:space="preserve">
+    <value>新建容器</value>
+  </data>
+  <data name="Wiz_Back" xml:space="preserve">
+    <value>上一步</value>
+  </data>
+  <data name="Wiz_Next" xml:space="preserve">
+    <value>下一步</value>
+  </data>
+  <data name="Wiz_Create" xml:space="preserve">
+    <value>创建</value>
+  </data>
+  <data name="Wiz_Step" xml:space="preserve">
+    <value>第 {0} 步,共 {1} 步</value>
+  </data>
+  <data name="Wiz_P1" xml:space="preserve">
+    <value>哪种容器?</value>
+  </data>
+  <data name="Kind_Normal_File" xml:space="preserve">
+    <value>普通文件</value>
+  </data>
+  <data name="Kind_Game" xml:space="preserve">
+    <value>伪装成游戏数据</value>
+  </data>
+  <data name="Kind_Vhd" xml:space="preserve">
+    <value>伪装成虚拟磁盘映像</value>
+  </data>
+  <data name="Kind_Archive" xml:space="preserve">
+    <value>伪装成压缩文件</value>
+  </data>
+  <data name="Kind_Movie" xml:space="preserve">
+    <value>视频容器</value>
+  </data>
+  <data name="Help_KindNormal" xml:space="preserve">
+    <value>名称普通的加密文件(例如 backup.dat)。适用情况:您自己计算机上的日常私人文件。其中的所有内容都已加密,但文件看起来像随机数据,专家可能会猜到这是容器。这是最快、最简单的类型。</value>
+  </data>
+  <data name="Help_KindMovie" xml:space="preserve">
+    <value>该文件在任何播放器中都能像真正的视频一样播放,但使用 MaxaVault 和密码可以作为容器打开。适用情况:文件需要经得起仔细检查时,它确实可以播放。您选择一个真实的视频;原文件不会被改动,而是创建一个新的 .mp4 文件(名称必须以 .mp4 结尾)。如果视频需要重新编码,创建过程可能需要一小时或更长时间。视频本身就是诱饵,因此不会添加单独的隐藏容器。注意:如果其他程序(编辑器、转换器)重写该视频,容器将丢失。如果以后直接用 VeraCrypt 打开,请选择 SHA-512 和 PIM 1415,否则 VeraCrypt 会尝试所有算法,打开需要好几分钟。</value>
+  </data>
+  <data name="Wiz_P4Film" xml:space="preserve">
+    <value>视频中容器的密码</value>
+  </data>
+  <data name="Film_Source" xml:space="preserve">
+    <value>视频:</value>
+  </data>
+  <data name="Help_FilmSource" xml:space="preserve">
+    <value>选择一个真实的视频(MP4、MKV、AVI、MOV、WMV 等,也支持 H.265/HEVC、AV1、10 位)。原文件不会更改。需要 ffmpeg(首次使用时经您同意后下载)。您可以选择重新编码视频或保持其画质。字幕、章节和标题数据不会保留。新文件会使用原视频的日期。</value>
+  </data>
+  <data name="Film_Filter" xml:space="preserve">
+    <value>视频</value>
+  </data>
+  <data name="Film_Probing" xml:space="preserve">
+    <value>正在读取视频…</value>
+  </data>
+  <data name="Film_Info" xml:space="preserve">
+    <value>时长 {0},画面 {1},大小 {2}</value>
+  </data>
+  <data name="Film_ErrProbe" xml:space="preserve">
+    <value>无法将此文件作为视频读取。</value>
+  </data>
+  <data name="Film_ErrNoSource" xml:space="preserve">
+    <value>请选择一个视频。</value>
+  </data>
+  <data name="Film_ErrSameFile" xml:space="preserve">
+    <value>新文件不能与原视频相同。</value>
+  </data>
+  <data name="Film_ContainerSize" xml:space="preserve">
+    <value>容器大小:</value>
+  </data>
+  <data name="Help_FilmContainerSize" xml:space="preserve">
+    <value>视频中为您的文件预留的空间。</value>
+  </data>
+  <data name="Film_TotalSize" xml:space="preserve">
+    <value>文件总大小:</value>
+  </data>
+  <data name="Help_FilmTotalSize" xml:space="preserve">
+    <value>完成后文件的大小(程序会精确生成此大小)。最合理的是接近原视频的大小。容器之外的剩余空间归视频使用;如果不够,视频会以较低的码率重新编码。</value>
+  </data>
+  <data name="Film_PlanCopy" xml:space="preserve">
+    <value>留给视频的空间为 {0}。视频无需重新编码即可放入,画质不变。</value>
+  </data>
+  <data name="Film_PlanTranscode" xml:space="preserve">
+    <value>留给视频的空间为 {0}。视频将重新编码:视频码率约 {1} kbit/s(此分辨率建议至少 {2} kbit/s)。</value>
+  </data>
+  <data name="Film_WarnImpossible" xml:space="preserve">
+    <value>留给视频的空间不足。请减小容器或增大总大小。</value>
+  </data>
+  <data name="Film_WarnLowQuality" xml:space="preserve">
+    <value>警告:码率较低,视频画质会很差,可能显得可疑。</value>
+  </data>
+  <data name="Film_WarnRatio" xml:space="preserve">
+    <value>警告:容器占文件的很大一部分(超过 25%)。使用 MP4 分析工具的专家更容易发现不一致之处。建议不超过 20%。</value>
+  </data>
+  <data name="Film_ErrImpossible" xml:space="preserve">
+    <value>这些大小不可行,请参阅上面的说明。</value>
+  </data>
+  <data name="Film_AskContinue" xml:space="preserve">
+    <value>仍要继续吗?</value>
+  </data>
+  <data name="Film_StageTranscode" xml:space="preserve">
+    <value>正在重新编码视频:{0}%,大约还需 {1}。可以按"取消"停止。</value>
+  </data>
+  <data name="Film_StageRemux" xml:space="preserve">
+    <value>正在将视频转为 MP4(不重新编码):{0}%,大约还需 {1}。可以按"取消"停止。</value>
+  </data>
+  <data name="Film_ErrNoFfmpeg" xml:space="preserve">
+    <value>ffmpeg 缺失或已损坏。请重新选择视频以下载它。</value>
+  </data>
+  <data name="Film_Done" xml:space="preserve">
+    <value>视频容器已准备就绪。它在播放器中像普通视频一样播放,在 MaxaVault 中用密码打开。</value>
+  </data>
+  <data name="Wiz_WithHidden" xml:space="preserve">
+    <value>内含隐藏容器(诱饵 + 真实文件)</value>
+  </data>
+  <data name="Help_Hidden" xml:space="preserve">
+    <value>该容器有两个密码。第一个打开外层部分,即诱饵,里面是可信的个人文件,在受到胁迫时可以展示。第二个打开存有真实文件的隐藏容器。没有人能证明隐藏容器存在。适用情况:有人可能强迫您说出密码时。风险:在没有隐藏容器保护的情况下写入外层部分,可能会覆盖隐藏文件。</value>
+  </data>
+  <data name="Wiz_HiddenNote" xml:space="preserve">
+    <value>警告:如果未启用保护,写入外层部分可能会覆盖隐藏文件。因此创建完成后,程序会以保护方式打开外层部分,请在那时添加诱饵。以后也只能在保护状态下写入外层部分(“打开”→“高级”)。</value>
+  </data>
+  <data name="Wiz_P2" xml:space="preserve">
+    <value>保存在哪里,用什么名称?</value>
+  </data>
+  <data name="Wiz_File" xml:space="preserve">
+    <value>容器文件:</value>
+  </data>
+  <data name="Help_WizFile" xml:space="preserve">
+    <value>请选择普通的名称,不要包含“秘密”或“加密”之类的字词。绝不会覆盖现有文件。</value>
+  </data>
+  <data name="Wiz_NameIdeas" xml:space="preserve">
+    <value>名称建议:</value>
+  </data>
+  <data name="Wiz_FreeSpace" xml:space="preserve">
+    <value>{0} 上的可用空间 – {1}</value>
+  </data>
+  <data name="Wiz_P3" xml:space="preserve">
+    <value>多大?</value>
+  </data>
+  <data name="Wiz_Size" xml:space="preserve">
+    <value>容器大小:</value>
+  </data>
+  <data name="Help_Size" xml:space="preserve">
+    <value>会立即在磁盘上占用全部大小。程序会将大小调整为非整数(最多 ±3%),以免暴露这是容器。创建大容器需要时间,因为文件要用随机数据填充。</value>
+  </data>
+  <data name="Wiz_HiddenSize" xml:space="preserve">
+    <value>隐藏容器大小:</value>
+  </data>
+  <data name="Help_HiddenSize" xml:space="preserve">
+    <value>隐藏容器位于容器末尾。最多为总大小的 70%,以便为诱饵留出空间。</value>
+  </data>
+  <data name="Wiz_NaturalNote" xml:space="preserve">
+    <value>最小 10 MB。实际大小会略有不同(自然的非整数值)。</value>
+  </data>
+  <data name="Wiz_P4" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="Wiz_P4Outer" xml:space="preserve">
+    <value>外层部分(诱饵)的密码</value>
+  </data>
+  <data name="Wiz_Confirm" xml:space="preserve">
+    <value>再次输入密码:</value>
+  </data>
+  <data name="Help_NewPassword" xml:space="preserve">
+    <value>建议:至少 20 个字符,例如一句包含数字的话。忘记的密码无法恢复,除非使用最后一步的恢复密钥。</value>
+  </data>
+  <data name="Wiz_P5" xml:space="preserve">
+    <value>隐藏容器的密码</value>
+  </data>
+  <data name="Help_HiddenPassword" xml:space="preserve">
+    <value>要与诱饵密码不同。绝不要将此密码告诉任何人。</value>
+  </data>
+  <data name="Wiz_HiddenPwNote" xml:space="preserve">
+    <value>上一步的密钥文件同样适用于隐藏容器。</value>
+  </data>
+  <data name="Wiz_P6" xml:space="preserve">
+    <value>恢复密钥</value>
+  </data>
+  <data name="Wiz_MakeRecovery" xml:space="preserve">
+    <value>创建恢复密钥(推荐)</value>
+  </data>
+  <data name="Help_Recovery" xml:space="preserve">
+    <value>如果忘记密码,可以用此密钥设置新密码。密钥嵌入在容器本身中,更改密码后仍然有效。请写在纸上,不要存在计算机中。风险:同时找到这张纸和容器的人可以进入。</value>
+  </data>
+  <data name="Wiz_RecoveryMain" xml:space="preserve">
+    <value>恢复密钥 – 请写在纸上:</value>
+  </data>
+  <data name="Wiz_RecoveryOuter" xml:space="preserve">
+    <value>外层部分(诱饵)的密钥:</value>
+  </data>
+  <data name="Wiz_RecoveryHidden" xml:space="preserve">
+    <value>隐藏容器的密钥(请分开保管):</value>
+  </data>
+  <data name="Wiz_Written" xml:space="preserve">
+    <value>我已将密钥写在纸上</value>
+  </data>
+  <data name="Wiz_OpenDecoy" xml:space="preserve">
+    <value>创建后以保护方式打开外层部分,以便我添加诱饵</value>
+  </data>
+  <data name="Help_Decoy" xml:space="preserve">
+    <value>诱饵必须看起来像在使用中:请添加大小合理的个人文件(照片、文档)。此时程序知道两个密码,会在您写入时保护隐藏容器。</value>
+  </data>
+  <data name="Wiz_Working" xml:space="preserve">
+    <value>正在创建…</value>
+  </data>
+  <data name="Wiz_DontClose" xml:space="preserve">
+    <value>请不要关闭计算机。</value>
+  </data>
+  <data name="Wiz_ErrFolder" xml:space="preserve">
+    <value>文件夹不存在。</value>
+  </data>
+  <data name="Wiz_ErrExists" xml:space="preserve">
+    <value>该文件已存在。请选择其他名称,绝不会覆盖现有文件。</value>
+  </data>
+  <data name="Wiz_ErrSize" xml:space="preserve">
+    <value>请输入至少 10 MB 的大小。</value>
+  </data>
+  <data name="Wiz_ErrNoSpace" xml:space="preserve">
+    <value>磁盘空间不足(可用:{0})。</value>
+  </data>
+  <data name="Wiz_ErrHiddenSize" xml:space="preserve">
+    <value>隐藏容器的大小必须在 5 MB 到 {0} 之间。</value>
+  </data>
+  <data name="Wiz_ErrTooLong" xml:space="preserve">
+    <value>密码太长(最多 128 字节)。</value>
+  </data>
+  <data name="Wiz_ErrMismatch" xml:space="preserve">
+    <value>两次输入的密码不一致。</value>
+  </data>
+  <data name="Wiz_ErrSameAsOuter" xml:space="preserve">
+    <value>隐藏密码必须与诱饵密码不同。</value>
+  </data>
+  <data name="Wiz_AskWeak" xml:space="preserve">
+    <value>密码较弱,可能被破解。仍要继续吗?</value>
+  </data>
+  <data name="Wiz_ErrWritten" xml:space="preserve">
+    <value>请确认您已写下密钥,或取消勾选该选项。</value>
+  </data>
+  <data name="Strength_Weak" xml:space="preserve">
+    <value>弱</value>
+  </data>
+  <data name="Strength_Medium" xml:space="preserve">
+    <value>中等</value>
+  </data>
+  <data name="Strength_Strong" xml:space="preserve">
+    <value>强</value>
+  </data>
+  <data name="Strength_VeryStrong" xml:space="preserve">
+    <value>非常强</value>
+  </data>
+  <data name="Wiz_StageFill" xml:space="preserve">
+    <value>正在创建文件并格式化…</value>
+  </data>
+  <data name="Wiz_StageRecovery" xml:space="preserve">
+    <value>正在写入恢复密钥…</value>
+  </data>
+  <data name="Wiz_StageDecoy" xml:space="preserve">
+    <value>正在以保护方式打开外层部分…</value>
+  </data>
+  <data name="Wiz_Failed" xml:space="preserve">
+    <value>未能创建容器。</value>
+  </data>
+  <data name="Wiz_Done" xml:space="preserve">
+    <value>容器已创建。请用“打开”来打开它。</value>
+  </data>
+  <data name="Wiz_DoneDecoy" xml:space="preserve">
+    <value>容器已创建。外层部分已在保护状态下打开,请添加诱饵,然后关闭。</value>
+  </data>
+  <data name="Help_KindGame" xml:space="preserve">
+    <value>容器看起来像游戏数据文件(例如 textures_02.pak),程序会建议将其放在游戏文件夹中(Steam、Epic、C:\Games)。适用情况:已安装游戏时,那里有大的未知文件很正常。风险:游戏更新、文件检查或卸载可能会删除或替换未知文件,请保留备份。专家可能会发现该文件不属于该游戏。</value>
+  </data>
+  <data name="Help_KindVhd" xml:space="preserve">
+    <value>容器看起来像虚拟磁盘映像(例如 old_laptop.vhdx),即旧备份或虚拟机。适用情况:大容器(几 GB),因为这类映像通常很大。风险:如果有人双击 .vhdx,Windows 会尝试附加它并报告其已损坏。专家可以查出其中没有真正的磁盘。</value>
+  </data>
+  <data name="Help_KindArchive" xml:space="preserve">
+    <value>容器看起来像压缩文件(例如 photos_2019.7z)。适用情况:中等大小,放在有文档或备份的文件夹中。风险:压缩软件(7-Zip、WinRAR)会提示压缩文件已损坏,这对旧压缩文件来说很合理,但好奇的人可能会起疑。切勿用压缩软件“修复”它,否则会毁掉容器。</value>
+  </data>
+  <data name="Film_ErrExtension" xml:space="preserve">
+    <value>视频容器的扩展名必须是 .mp4(其内部始终是 MP4)。使用其他扩展名(例如 .mkv)会在第一次检查时暴露该文件。</value>
+  </data>
+  <data name="Tr_Title" xml:space="preserve">
+    <value>重新编码视频</value>
+  </data>
+  <data name="Tr_Warning" xml:space="preserve">
+    <value>视频需要重新编码。这会长时间占用处理器。在性能较弱或较旧的计算机上(尤其是散热器积灰的旧笔记本电脑),最好不要这样做:它可能会过热,并在中途重新启动或关机。</value>
+  </data>
+  <data name="Tr_Measuring" xml:space="preserve">
+    <value>正在用视频的一小段测量速度…</value>
+  </data>
+  <data name="Tr_Measured" xml:space="preserve">
+    <value>预计时间(在此计算机上用此视频测得):</value>
+  </data>
+  <data name="Tr_MeasureFailed" xml:space="preserve">
+    <value>无法测量速度。</value>
+  </data>
+  <data name="Tr_Fast" xml:space="preserve">
+    <value>快速 – {0}(全部 {2} 个核心,~100%)</value>
+  </data>
+  <data name="Tr_Balanced" xml:space="preserve">
+    <value>平衡 – {0}({2} 个核心中的 {1} 个;计算机仍可使用)</value>
+  </data>
+  <data name="Tr_Gentle" xml:space="preserve">
+    <value>温和 – {0}({2} 个核心中的 {1} 个,低优先级;适合旧计算机)</value>
+  </data>
+  <data name="Tr_TimeHM" xml:space="preserve">
+    <value>~{0} 小时 {1} 分钟</value>
+  </data>
+  <data name="Tr_TimeM" xml:space="preserve">
+    <value>~{0} 分钟</value>
+  </data>
+  <data name="Tr_Note" xml:space="preserve">
+    <value>处理期间您会看到进度和剩余时间,并可随时停止。原视频不会更改。</value>
+  </data>
+  <data name="Tr_Start" xml:space="preserve">
+    <value>开始</value>
+  </data>
+  <data name="Help_LoadFast" xml:space="preserve">
+    <value>使用整个处理器。时间最短,但期间计算机会变慢并发热。仅适合散热良好的计算机。</value>
+  </data>
+  <data name="Help_LoadBalanced" xml:space="preserve">
+    <value>以较低的优先级使用约一半的处理器。时间较长,但您可以继续工作。推荐。</value>
+  </data>
+  <data name="Help_LoadGentle" xml:space="preserve">
+    <value>以最低的优先级使用约四分之一的处理器。时间最长,但计算机发热最少。适合旧笔记本电脑。</value>
+  </data>
+  <data name="Film_WarnName" xml:space="preserve">
+    <value>名称中包含与内容不符的字词:{0}。视频内部始终是 MP4 中的 H.264 + AAC,用 MediaInfo 之类的工具可以立即看出不一致。
+
+仍要保留此名称吗?</value>
+  </data>
+  <data name="Set_SecureDesktop" xml:space="preserve">
+    <value>在安全屏幕上输入密码</value>
+  </data>
+  <data name="Help_SecureDesktop" xml:space="preserve">
+    <value>按“打开”后,屏幕会切换到单独的受保护桌面(类似 Windows 的 UAC 提示),并在那里输入密码。普通的键盘记录程序和屏幕截取程序在您的正常桌面上运行,看不到它。它不能防范具有管理员权限的病毒。该屏幕会在 2 分钟后自动关闭。</value>
+  </data>
+  <data name="Open_SecureNote" xml:space="preserve">
+    <value>按“打开”后,在安全屏幕上输入密码。</value>
+  </data>
+  <data name="Open_HiddenSecureNote" xml:space="preserve">
+    <value>隐藏容器的密码也在安全屏幕上输入。</value>
+  </data>
+  <data name="Err_SecureDesktop" xml:space="preserve">
+    <value>安全屏幕不可用,请在此处输入密码。</value>
+  </data>
+  <data name="Sec_Info" xml:space="preserve">
+    <value>安全屏幕:其他程序看不到您在此处输入的内容。Enter – 打开,Esc – 取消。</value>
+  </data>
+  <data name="Set_ClearClipboard" xml:space="preserve">
+    <value>紧急关闭和退出时清除剪贴板</value>
+  </data>
+  <data name="Help_ClearClipboard" xml:space="preserve">
+    <value>剪贴板中可能有从容器文件中复制的文本。紧急关闭和退出程序时会将其清除。粘贴到密码框中的密码始终会立即从剪贴板中删除。密码框中的内容无法复制。</value>
+  </data>
+  <data name="Set_CheckAntivirus" xml:space="preserve">
+    <value>启动时检查杀毒软件</value>
+  </data>
+  <data name="Help_CheckAntivirus" xml:space="preserve">
+    <value>询问 Windows 注册了哪种杀毒软件(Defender、Kaspersky、ESET、Avast 等),以及它是否已启用并为最新。如果不是,只会显示警告。MaxaVault 不是杀毒软件:无论使用什么程序,计算机上的键盘记录程序或病毒都能看到您的操作。</value>
+  </data>
+  <data name="Av_Unknown" xml:space="preserve">
+    <value>杀毒软件:无法在此 Windows 上检查。</value>
+  </data>
+  <data name="Av_None" xml:space="preserve">
+    <value>杀毒软件:Windows 中没有注册。</value>
+  </data>
+  <data name="Av_Label" xml:space="preserve">
+    <value>杀毒软件:</value>
+  </data>
+  <data name="Av_Off" xml:space="preserve">
+    <value>已关闭</value>
+  </data>
+  <data name="Av_Old" xml:space="preserve">
+    <value>已过期</value>
+  </data>
+  <data name="Av_Ok" xml:space="preserve">
+    <value>已启用且为最新</value>
+  </data>
+  <data name="Av_Warn" xml:space="preserve">
+    <value>没有已启用且为最新的杀毒软件。键盘记录程序或病毒可能会看到您的密码和文件。使用容器之前,请启用或更新杀毒软件。</value>
+  </data>
+  <data name="Sig_Valid" xml:space="preserve">
+    <value>MaxaVault 的数字签名:有效。</value>
+  </data>
+  <data name="Sig_Unsigned" xml:space="preserve">
+    <value>MaxaVault 的数字签名:此版本未签名,无法检测程序是否被修改。请仅从官方网站下载。</value>
+  </data>
+  <data name="Sig_Invalid" xml:space="preserve">
+    <value>MaxaVault 的数字签名:无效 – 程序在签名后被修改过。</value>
+  </data>
+  <data name="Sig_Unknown" xml:space="preserve">
+    <value>MaxaVault 的数字签名:无法检查。</value>
+  </data>
+  <data name="Sig_InvalidWarn" xml:space="preserve">
+    <value>MaxaVault 的数字签名无效 – 程序文件在签名后被更改过。请不要输入密码。请从官方网站重新下载 MaxaVault。</value>
+  </data>
+  <data name="Wiz_KeyfileTip" xml:space="preserve">
+    <value>对于重要的容器:请添加存放在另行保管的 U 盘上的密钥文件,这样仅有密码是不够的。</value>
+  </data>
+  <data name="Wiz_KeyfileLocal" xml:space="preserve">
+    <value>密钥文件在这台计算机上。放在另行保管的 U 盘上更安全。</value>
+  </data>
+  <data name="Film_ModeKeep" xml:space="preserve">
+    <value>不重新编码 – 视频保持原画质</value>
+  </data>
+  <data name="Film_ModeTranscode" xml:space="preserve">
+    <value>重新编码 – 达到我选择的总大小</value>
+  </data>
+  <data name="Help_FilmModeKeep" xml:space="preserve">
+    <value>视频原样转为 MP4(H.264、HEVC/H.265 或 AV1),速度快(几分钟)且无损。完成的文件大小为视频加容器。HEVC 可以在 VLC、PotPlayer、电视以及安装了免费 HEVC 扩展的 Windows 中播放。MP4 不支持的声音(DTS、TrueHD)会转为 AAC;5.1 仍为 5.1。</value>
+  </data>
+  <data name="Help_FilmModeTranscode" xml:space="preserve">
+    <value>视频会重新编码为 H.264,使完成的文件正好是您选择的大小(例如原视频的大小)。在任何地方都能播放,但耗时较长(在此计算机上约一小时),画质会略有下降。</value>
+  </data>
+  <data name="Film_ErrProbeEmpty" xml:space="preserve">
+    <value>内置的 ffmpeg 没有返回数据。可能是杀毒软件阻止了它。请在杀毒软件中允许 MaxaVault 文件夹(ffmpeg\ffmpeg.exe 和 ffprobe.exe),然后重试。</value>
+  </data>
+  <data name="Set_ExitOnPanic" xml:space="preserve">
+    <value>紧急关闭后退出程序</value>
+  </data>
+  <data name="Help_ExitOnPanic" xml:space="preserve">
+    <value>紧急关闭后 MaxaVault 也会自行关闭,屏幕上不会留下它运行过的迹象。关闭此选项时,程序在关闭容器后仍保持打开。</value>
+  </data>
+  <data name="Film_ErrContained" xml:space="preserve">
+    <value>您的杀毒软件隔离了内置的 ffmpeg(例如 COMODO 的 "Auto-Containment"):它可以运行,但其文件会进入杀毒软件的沙盒(C:\VTRoot),而不是 MaxaVault 需要的位置。请将 MaxaVault 文件夹(C:\Program Files\MaxaVault 或便携版文件夹)添加到受信任的程序或隔离排除项中,然后重试。</value>
+  </data>
+  <data name="Pw_Lower" xml:space="preserve">
+    <value>小写字母</value>
+  </data>
+  <data name="Pw_Upper" xml:space="preserve">
+    <value>大写字母</value>
+  </data>
+  <data name="Pw_Digits" xml:space="preserve">
+    <value>数字</value>
+  </data>
+  <data name="Pw_Symbols" xml:space="preserve">
+    <value>符号</value>
+  </data>
+  <data name="Pw_Other" xml:space="preserve">
+    <value>西里尔字母/其他</value>
+  </data>
+  <data name="Pw_TimeInstant" xml:space="preserve">
+    <value>瞬间</value>
+  </data>
+  <data name="Pw_TimeSec" xml:space="preserve">
+    <value>{0} 秒</value>
+  </data>
+  <data name="Pw_TimeMin" xml:space="preserve">
+    <value>{0} 分钟</value>
+  </data>
+  <data name="Pw_TimeHour" xml:space="preserve">
+    <value>{0} 小时</value>
+  </data>
+  <data name="Pw_TimeDay" xml:space="preserve">
+    <value>{0} 天</value>
+  </data>
+  <data name="Pw_TimeYear" xml:space="preserve">
+    <value>{0} 年</value>
+  </data>
+  <data name="Pw_TimeHuge" xml:space="preserve">
+    <value>超过十亿年</value>
+  </data>
+  <data name="Ff_Title" xml:space="preserve">
+    <value>视频容器所需的 ffmpeg</value>
+  </data>
+  <data name="Ff_Intro" xml:space="preserve">
+    <value>视频容器需要 ffmpeg,这是一款免费的视频程序(LGPL 许可)。MaxaVault 中不包含它。</value>
+  </data>
+  <data name="Ff_Note" xml:space="preserve">
+    <value>MaxaVault 只接受这一特定版本:文件通过校验和进行检查,其他版本或被修改过的文件会被拒绝。不会使用计算机上已有的 ffmpeg(它可能是其他版本或被修改过)。</value>
+  </data>
+  <data name="Ff_Failed" xml:space="preserve">
+    <value>无法设置该文件。</value>
+  </data>
+  <data name="Ff_Step1" xml:space="preserve">
+    <value>1. 在浏览器中下载经过检查的 ffmpeg 版本(一个文件,约 {0})。</value>
+  </data>
+  <data name="Ff_OpenPage" xml:space="preserve">
+    <value>打开下载页面</value>
+  </data>
+  <data name="Ff_Step2" xml:space="preserve">
+    <value>2. 下载完成后,选择该文件。MaxaVault 会进行检查,并将其放在程序旁边。</value>
+  </data>
+  <data name="Ff_PickFile" xml:space="preserve">
+    <value>选择已下载的文件…</value>
+  </data>
+  <data name="Ff_AfterOpen" xml:space="preserve">
+    <value>浏览器中已开始下载。完成后,请按“选择已下载的文件…”。</value>
+  </data>
+  <data name="Ff_Checking" xml:space="preserve">
+    <value>正在检查文件…</value>
+  </data>
+  <data name="Ff_WrongFile" xml:space="preserve">
+    <value>这不是预期的 ffmpeg 文件(校验和不匹配)。它可能是其他版本或被修改过,因此 MaxaVault 不会使用它。请用“打开下载页面”按钮重新下载。</value>
+  </data>
+  <data name="Fl_Title" xml:space="preserve">
+    <value>加密 U 盘</value>
+  </data>
+  <data name="Fl_Head" xml:space="preserve">
+    <value>加密整个 U 盘</value>
+  </data>
+  <data name="Fl_Disk" xml:space="preserve">
+    <value>U 盘:</value>
+  </data>
+  <data name="Fl_Refresh" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="Fl_NoDisk" xml:space="preserve">
+    <value>未找到 U 盘或存储卡。请插入后按“刷新”。绝不会显示内置磁盘和系统磁盘。</value>
+  </data>
+  <data name="Fl_Portable" xml:space="preserve">
+    <value>创建一个包含便携版 MaxaVault 的未加密小分区</value>
+  </data>
+  <data name="Help_FlPortable" xml:space="preserve">
+    <value>是 – U 盘上会有一个未加密的小分区(约 320 MB),其中包含从此安装复制的 MaxaVault(相同版本,无需联网),以及一个用于存放其他所有内容的加密分区。很方便:可以在任何计算机上打开 U 盘。但这会表明 U 盘是用 MaxaVault 加密的。否 – 加密整个 U 盘,不留下 MaxaVault 的可见痕迹(需要计算机上有 MaxaVault 才能打开)。</value>
+  </data>
+  <data name="Fl_Quick" xml:space="preserve">
+    <value>快速(不擦除旧数据)</value>
+  </data>
+  <data name="Help_FlQuick" xml:space="preserve">
+    <value>关闭(推荐):先用随机数据填满整个 U 盘,旧文件会被销毁,没有人能看出 U 盘用了多少。速度慢(每 GB 约 1–2 分钟)。开启:只写入开头和结尾,速度快,但旧内容在被覆盖之前仍可从未使用的空间中读取。</value>
+  </data>
+  <data name="Fl_Start" xml:space="preserve">
+    <value>加密 U 盘</value>
+  </data>
+  <data name="Fl_Confirm" xml:space="preserve">
+    <value>{0} 上的所有内容都将被删除。此操作无法撤销。要继续吗?</value>
+  </data>
+  <data name="Fl_Stage_partition" xml:space="preserve">
+    <value>正在创建分区…</value>
+  </data>
+  <data name="Fl_Stage_copy" xml:space="preserve">
+    <value>正在复制便携版 MaxaVault…</value>
+  </data>
+  <data name="Fl_Stage_fill" xml:space="preserve">
+    <value>正在加密(用随机数据填充)…</value>
+  </data>
+  <data name="Fl_Stage_format" xml:space="preserve">
+    <value>正在格式化加密部分…</value>
+  </data>
+  <data name="Fl_Done" xml:space="preserve">
+    <value>U 盘已加密。请通过“打开”→“U 盘…”打开它。</value>
+  </data>
+  <data name="Fl_DonePortable" xml:space="preserve">
+    <value>U 盘已加密。其小分区中有便携版 MaxaVault;请通过“打开”→“U 盘…”打开加密部分。</value>
+  </data>
+  <data name="Fl_Failed" xml:space="preserve">
+    <value>无法加密 U 盘。</value>
+  </data>
+  <data name="Fl_Whole" xml:space="preserve">
+    <value>整个 U 盘</value>
+  </data>
+  <data name="Fl_PartitionN" xml:space="preserve">
+    <value>分区 {0}({1})</value>
+  </data>
+  <data name="Fl_NoneToOpen" xml:space="preserve">
+    <value>未找到含有加密部分的 U 盘。</value>
+  </data>
+  <data name="Fl_UpdatePortable" xml:space="preserve">
+    <value>U 盘上的便携版 MaxaVault({0})比当前版本({1})旧。要更新 U 盘上的便携版吗?</value>
+  </data>
+  <data name="Fl_Updated" xml:space="preserve">
+    <value>U 盘上的便携版已更新。</value>
+  </data>
+  <data name="Fl_UpdateFailed" xml:space="preserve">
+    <value>无法更新便携版。</value>
+  </data>
+  <data name="Item_Flash" xml:space="preserve">
+    <value>U 盘({0})</value>
+  </data>
+  <data name="Btn_Flash" xml:space="preserve">
+    <value>U 盘…</value>
+  </data>
+  <data name="Kind_Flash" xml:space="preserve">
+    <value>整个 U 盘</value>
+  </data>
+  <data name="Help_KindFlash" xml:space="preserve">
+    <value>加密整个 U 盘或存储卡(其中的所有内容都会被删除)。您可以选择是否创建一个包含便携版 MaxaVault 的未加密小分区。打开方式与其他容器相同,即“打开”→“U 盘…”,也可以用 VeraCrypt 打开。</value>
+  </data>
+  <data name="Fl_HiddenPercent" xml:space="preserve">
+    <value>隐藏容器大小(占加密部分的比例):</value>
+  </data>
+  <data name="Fl_Stage_recovery" xml:space="preserve">
+    <value>正在写入恢复密钥…</value>
+  </data>
+  <data name="Fl_Stage_decoy" xml:space="preserve">
+    <value>正在以保护方式打开外层部分…</value>
+  </data>
+  <data name="Pw_Stats2" xml:space="preserve">
+    <value>{0} 个字符 · {1}</value>
+  </data>
+  <data name="Pw_CrackHead" xml:space="preserve">
+    <value>破解所需时间(平均,大约):</value>
+  </data>
+  <data name="Pw_CrackOneGpu" xml:space="preserve">
+    <value>1 块显卡 – {0}</value>
+  </data>
+  <data name="Pw_CrackFarm" xml:space="preserve">
+    <value>1000 块显卡 – {0}</value>
+  </data>
+  <data name="Pw_CrackState" xml:space="preserve">
+    <value>拥有巨大资源的国家 – {0}</value>
+  </data>
+  <data name="Pw_KeyfileNote" xml:space="preserve">
+    <value>使用密钥文件后,几乎不可能破解密码,前提是密钥文件与容器分开保管。</value>
+  </data>
+  <data name="Pw_Approx" xml:space="preserve">
+    <value>此估计为近似值。不会保存您输入的任何内容。</value>
+  </data>
+  <data name="Zx_StraightRows" xml:space="preserve">
+    <value>键盘上成排的按键很容易猜到。</value>
+  </data>
+  <data name="Zx_ShortKeyboard" xml:space="preserve">
+    <value>简短的键盘图案很容易猜到。</value>
+  </data>
+  <data name="Zx_LongerKeyboard" xml:space="preserve">
+    <value>请使用更长、转折更多的键盘图案。</value>
+  </data>
+  <data name="Zx_RepeatsPattern" xml:space="preserve">
+    <value>像“abcabcabc”这样的重复只比“abc”稍难猜一点。</value>
+  </data>
+  <data name="Zx_RepeatsChar" xml:space="preserve">
+    <value>像“aaa”这样的重复很容易猜到。</value>
+  </data>
+  <data name="Zx_AvoidRepeats" xml:space="preserve">
+    <value>避免重复的单词和字符。</value>
+  </data>
+  <data name="Zx_Sequences" xml:space="preserve">
+    <value>像 abc 或 6543 这样的序列很容易猜到。</value>
+  </data>
+  <data name="Zx_AvoidSequences" xml:space="preserve">
+    <value>避免使用序列。</value>
+  </data>
+  <data name="Zx_RecentYears" xml:space="preserve">
+    <value>最近的年份很容易猜到。</value>
+  </data>
+  <data name="Zx_AvoidRecentYears" xml:space="preserve">
+    <value>避免使用最近的年份。</value>
+  </data>
+  <data name="Zx_AvoidYearsYou" xml:space="preserve">
+    <value>避免使用与您有关的年份。</value>
+  </data>
+  <data name="Zx_AvoidDates" xml:space="preserve">
+    <value>避免使用与您有关的日期和年份。</value>
+  </data>
+  <data name="Zx_Dates" xml:space="preserve">
+    <value>日期通常很容易猜到。</value>
+  </data>
+  <data name="Zx_Top10" xml:space="preserve">
+    <value>这是最常见的 10 个密码之一。</value>
+  </data>
+  <data name="Zx_Top100" xml:space="preserve">
+    <value>这是最常见的 100 个密码之一。</value>
+  </data>
+  <data name="Zx_VeryCommon" xml:space="preserve">
+    <value>这是一个非常常见的密码。</value>
+  </data>
+  <data name="Zx_SimilarCommon" xml:space="preserve">
+    <value>这与常用密码相似。</value>
+  </data>
+  <data name="Zx_SingleWord" xml:space="preserve">
+    <value>单个单词很容易猜到。</value>
+  </data>
+  <data name="Zx_NamesAlone" xml:space="preserve">
+    <value>仅有名字或姓氏很容易猜到。</value>
+  </data>
+  <data name="Zx_CommonNames" xml:space="preserve">
+    <value>常见的名字和姓氏很容易猜到。</value>
+  </data>
+  <data name="Zx_FewWords" xml:space="preserve">
+    <value>使用几个单词,避免常用短语。</value>
+  </data>
+  <data name="Zx_NoNeedSymbols" xml:space="preserve">
+    <value>不必使用符号、数字或大写字母,长度更重要。</value>
+  </data>
+  <data name="Zx_AddWords" xml:space="preserve">
+    <value>再添加一两个单词,不常见的单词更好。</value>
+  </data>
+  <data name="Zx_Capitalization" xml:space="preserve">
+    <value>大写字母帮助不大。</value>
+  </data>
+  <data name="Zx_AllUpper" xml:space="preserve">
+    <value>全部大写几乎和全部小写一样容易猜到。</value>
+  </data>
+  <data name="Zx_Reversed" xml:space="preserve">
+    <value>倒写的单词并不会难猜很多。</value>
+  </data>
+  <data name="Zx_Substitutions" xml:space="preserve">
+    <value>像用“@”代替“a”这样可预测的替换帮助不大。</value>
+  </data>
+  <data name="Set_AutoUpdate" xml:space="preserve">
+    <value>自动更新</value>
+  </data>
+  <data name="Help_AutoUpdate" xml:space="preserve">
+    <value>MaxaVault 每天启动时会在 maxasoft.app 上检查一次是否有新版本。只发送程序的名称和版本,不发送任何关于您或您的容器的信息。新版本在后台下载,经过数字签名检查后,在您关闭所有容器并退出 MaxaVault 时安装。容器打开时或紧急关闭后绝不会安装。如果您不希望网络上看到此计算机使用 MaxaVault,请关闭此选项。</value>
+  </data>
+  <data name="Btn_CheckUpdate" xml:space="preserve">
+    <value>检查更新</value>
+  </data>
+  <data name="Upd_Checking" xml:space="preserve">
+    <value>正在检查…</value>
+  </data>
+  <data name="Upd_UpToDate" xml:space="preserve">
+    <value>您使用的是最新版本。</value>
+  </data>
+  <data name="Upd_Ready" xml:space="preserve">
+    <value>版本 {0} 已准备就绪。关闭所有容器并退出 MaxaVault 时将会安装。</value>
+  </data>
+  <data name="Upd_Available" xml:space="preserve">
+    <value>版本 {0} 可在 GitHub 上获取。</value>
+  </data>
+  <data name="Upd_Failed" xml:space="preserve">
+    <value>检查未成功。请稍后重试。</value>
+  </data>
+</root>

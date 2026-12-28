@@ -204,7 +204,7 @@ Abbrechen – zurück.</value>
     <value>Programmsprache:</value>
   </data>
   <data name="Help_Language" xml:space="preserve">
-    <value>Die Sprache wechselt sofort, ohne Neustart. Sprachen: Englisch, Bulgarisch, Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch, Polnisch.</value>
+    <value>Die Sprache ändert sich sofort, ohne Neustart.</value>
   </data>
   <data name="Set_CloseOnSleep" xml:space="preserve">
     <value>Container bei Energiesparmodus und Ruhezustand schließen</value>

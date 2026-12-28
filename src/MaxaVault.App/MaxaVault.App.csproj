@@ -16,7 +16,7 @@
     <RootNamespace>MaxaVault.App</RootNamespace>
     <!-- Администраторски права: нужни за монтиране и за почистване на следите. -->
     <ApplicationManifest>app.manifest</ApplicationManifest>
-    <!-- Само български и английски във v1. -->
+    <!-- Преводите на чуждите библиотеки не ни трябват; нашите 20 (Strings.*.resx) влизат винаги. -->
     <SatelliteResourceLanguages>bg</SatelliteResourceLanguages>
     <!-- Светла/тъмна тема по Windows (Fluent ThemeMode в WPF – още с пометка „експериментално“). -->
     <NoWarn>$(NoWarn);WPF0001</NoWarn>
@@ -29,6 +29,7 @@
   <ItemGroup>
     <Resource Include="Assets\maxavault.ico" />
     <Resource Include="Assets\logo.png" />
+    <Resource Include="Assets\maxasoft-logo.png" />
   </ItemGroup>
 
   <ItemGroup>

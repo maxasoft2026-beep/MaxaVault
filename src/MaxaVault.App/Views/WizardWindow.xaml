@@ -3,7 +3,7 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:l="clr-namespace:MaxaVault.App.Localization"
         xmlns:c="clr-namespace:MaxaVault.App.Controls"
-        Title="{l:T Wiz_Title}" Width="560" Height="520" ResizeMode="NoResize"
+        Title="{l:T Wiz_Title}" Width="560" Height="590" ResizeMode="NoResize"
         WindowStartupLocation="CenterOwner" ShowInTaskbar="False">
     <Window.Resources>
         <Style x:Key="Head" TargetType="TextBlock">
@@ -113,18 +113,18 @@
                         </StackPanel>
                     </StackPanel>
                     <StackPanel Style="{StaticResource Row}">
-                        <TextBlock Text="{l:T Film_ContainerSize}" Width="200" VerticalAlignment="Center"/>
+                        <TextBlock Text="{l:T Film_ContainerSize}" Width="200" VerticalAlignment="Center" TextWrapping="Wrap"/>
                         <TextBox x:Name="FilmContainerBox" Width="90" Text="1" TextChanged="FilmSize_Changed"/>
-                        <ComboBox x:Name="FilmContainerUnit" Width="70" Margin="6,0,0,0" SelectedIndex="1" SelectionChanged="FilmSize_Changed">
+                        <ComboBox x:Name="FilmContainerUnit" Width="82" Margin="6,0,0,0" SelectedIndex="1" SelectionChanged="FilmSize_Changed">
                             <ComboBoxItem Content="MB"/>
                             <ComboBoxItem Content="GB"/>
                         </ComboBox>
                         <c:HelpMark Key="Help_FilmContainerSize"/>
                     </StackPanel>
                     <StackPanel Style="{StaticResource Row}">
-                        <TextBlock Text="{l:T Film_TotalSize}" Width="200" VerticalAlignment="Center"/>
+                        <TextBlock Text="{l:T Film_TotalSize}" Width="200" VerticalAlignment="Center" TextWrapping="Wrap"/>
                         <TextBox x:Name="FilmTotalBox" Width="90" TextChanged="FilmSize_Changed"/>
-                        <ComboBox x:Name="FilmTotalUnit" Width="70" Margin="6,0,0,0" SelectedIndex="1" SelectionChanged="FilmSize_Changed">
+                        <ComboBox x:Name="FilmTotalUnit" Width="82" Margin="6,0,0,0" SelectedIndex="1" SelectionChanged="FilmSize_Changed">
                             <ComboBoxItem Content="MB"/>
                             <ComboBoxItem Content="GB"/>
                         </ComboBox>
@@ -134,18 +134,18 @@
                     <TextBlock x:Name="FilmWarnText" TextWrapping="Wrap" Foreground="{StaticResource PanicBrush}"/>
                 </StackPanel>
                 <StackPanel x:Name="SizeRow" Style="{StaticResource Row}">
-                    <TextBlock Text="{l:T Wiz_Size}" Width="200" VerticalAlignment="Center"/>
+                    <TextBlock Text="{l:T Wiz_Size}" Width="200" VerticalAlignment="Center" TextWrapping="Wrap"/>
                     <TextBox x:Name="SizeBox" Width="90" Text="1"/>
-                    <ComboBox x:Name="SizeUnit" Width="70" Margin="6,0,0,0" SelectedIndex="1">
+                    <ComboBox x:Name="SizeUnit" Width="82" Margin="6,0,0,0" SelectedIndex="1">
                         <ComboBoxItem Content="MB"/>
                         <ComboBoxItem Content="GB"/>
                     </ComboBox>
                     <c:HelpMark Key="Help_Size"/>
                 </StackPanel>
                 <StackPanel x:Name="HiddenSizeRow" Style="{StaticResource Row}">
-                    <TextBlock Text="{l:T Wiz_HiddenSize}" Width="200" VerticalAlignment="Center"/>
+                    <TextBlock Text="{l:T Wiz_HiddenSize}" Width="200" VerticalAlignment="Center" TextWrapping="Wrap"/>
                     <TextBox x:Name="HiddenSizeBox" Width="90" Text="500"/>
-                    <ComboBox x:Name="HiddenSizeUnit" Width="70" Margin="6,0,0,0" SelectedIndex="0">
+                    <ComboBox x:Name="HiddenSizeUnit" Width="82" Margin="6,0,0,0" SelectedIndex="0">
                         <ComboBoxItem Content="MB"/>
                         <ComboBoxItem Content="GB"/>
                     </ComboBox>

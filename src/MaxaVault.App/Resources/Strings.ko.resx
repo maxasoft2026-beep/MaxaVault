@@ -1,0 +1,1063 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Английски текстове (по подразбиране). Всеки ключ трябва да има превод в Strings.bg.resx. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>MaxaVault</value>
+  </data>
+  <data name="Menu_Settings" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="Menu_Help" xml:space="preserve">
+    <value>도움말</value>
+  </data>
+  <data name="Menu_RemoveFromList" xml:space="preserve">
+    <value>목록에서 제거</value>
+  </data>
+  <data name="Btn_Open" xml:space="preserve">
+    <value>열기</value>
+  </data>
+  <data name="Btn_Close" xml:space="preserve">
+    <value>닫기</value>
+  </data>
+  <data name="Btn_NewContainer" xml:space="preserve">
+    <value>새 컨테이너</value>
+  </data>
+  <data name="Btn_Panic" xml:space="preserve">
+    <value>패닉</value>
+  </data>
+  <data name="Btn_Browse" xml:space="preserve">
+    <value>찾아보기…</value>
+  </data>
+  <data name="Btn_AddKeyfile" xml:space="preserve">
+    <value>추가…</value>
+  </data>
+  <data name="Btn_Cancel" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="Btn_Save" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="List_Empty" xml:space="preserve">
+    <value>컨테이너가 없습니다. “열기”를 누르세요. 프로그램은 종료된 후 컨테이너를 기억하지 않습니다.</value>
+  </data>
+  <data name="Lang_Label" xml:space="preserve">
+    <value>언어:</value>
+  </data>
+  <data name="Status_Version" xml:space="preserve">
+    <value>버전 {0} {1}</value>
+  </data>
+  <data name="Kind_Closed" xml:space="preserve">
+    <value>닫힘</value>
+  </data>
+  <data name="Kind_Normal" xml:space="preserve">
+    <value>열림</value>
+  </data>
+  <data name="Kind_Hidden" xml:space="preserve">
+    <value>열림(숨김)</value>
+  </data>
+  <data name="Err_NoDriver" xml:space="preserve">
+    <value>암호화 드라이버를 찾을 수 없습니다. MaxaVault를 다시 설치하세요.</value>
+  </data>
+  <data name="Err_SettingsSave" xml:space="preserve">
+    <value>설정을 저장할 수 없습니다.</value>
+  </data>
+  <data name="Ask_ForceClose" xml:space="preserve">
+    <value>드라이브 {0}에 열려 있는 파일이나 프로그램이 있습니다. 강제로 닫을까요? 저장하지 않은 변경 내용은 사라집니다.</value>
+  </data>
+  <data name="Err_CloseFailed" xml:space="preserve">
+    <value>컨테이너를 닫을 수 없습니다(코드 {0}).</value>
+  </data>
+  <data name="Info_WizardLater" xml:space="preserve">
+    <value>새 컨테이너 마법사는 다음 버전에 추가됩니다.</value>
+  </data>
+  <data name="Ask_CloseOnExit" xml:space="preserve">
+    <value>열려 있는 컨테이너가 있습니다({0}).
+
+예 – 닫고 종료합니다.
+아니요 – 열어 둡니다. Windows가 종료될 때 닫을 수 있도록 프로그램이 오른쪽 아래에 아이콘으로 남습니다.
+취소 – 돌아갑니다.</value>
+  </data>
+  <data name="Open_Title" xml:space="preserve">
+    <value>컨테이너 열기</value>
+  </data>
+  <data name="Open_File" xml:space="preserve">
+    <value>컨테이너(파일):</value>
+  </data>
+  <data name="Open_Password" xml:space="preserve">
+    <value>암호:</value>
+  </data>
+  <data name="Open_Keyfiles" xml:space="preserve">
+    <value>키 파일(선택 사항):</value>
+  </data>
+  <data name="Open_Letter" xml:space="preserve">
+    <value>드라이브 문자:</value>
+  </data>
+  <data name="Open_ReadOnly" xml:space="preserve">
+    <value>읽기 전용</value>
+  </data>
+  <data name="Open_Advanced" xml:space="preserve">
+    <value>고급</value>
+  </data>
+  <data name="Open_ProtectHidden" xml:space="preserve">
+    <value>숨김 컨테이너 보호(숨김 암호):</value>
+  </data>
+  <data name="Open_Pim" xml:space="preserve">
+    <value>PIM(VeraCrypt 컨테이너만):</value>
+  </data>
+  <data name="Open_Progress" xml:space="preserve">
+    <value>여는 중… (약 5초, 숨김 컨테이너는 약 10초)</value>
+  </data>
+  <data name="Filter_All" xml:space="preserve">
+    <value>모든 파일</value>
+  </data>
+  <data name="Err_FileNotFound" xml:space="preserve">
+    <value>파일을 찾을 수 없습니다.</value>
+  </data>
+  <data name="Err_NoLetter" xml:space="preserve">
+    <value>사용 가능한 드라이브 문자가 없습니다.</value>
+  </data>
+  <data name="Err_BadPim" xml:space="preserve">
+    <value>PIM은 정수(0 이상)여야 합니다.</value>
+  </data>
+  <data name="Err_EmptyPassword" xml:space="preserve">
+    <value>암호를 입력하세요.</value>
+  </data>
+  <data name="Err_Keyfile" xml:space="preserve">
+    <value>키 파일을 읽을 수 없습니다.</value>
+  </data>
+  <data name="Err_WrongPassword" xml:space="preserve">
+    <value>암호나 키 파일이 잘못되었거나 파일이 컨테이너가 아닙니다.</value>
+  </data>
+  <data name="Err_AlreadyMounted" xml:space="preserve">
+    <value>이 컨테이너는 이미 열려 있습니다.</value>
+  </data>
+  <data name="Err_LetterInUse" xml:space="preserve">
+    <value>사용 중인 문자입니다. 다른 문자를 선택하세요.</value>
+  </data>
+  <data name="Err_FileInUse" xml:space="preserve">
+    <value>다른 프로그램이 파일을 사용하고 있습니다.</value>
+  </data>
+  <data name="Err_DriverLoad" xml:space="preserve">
+    <value>암호화 드라이버를 불러올 수 없습니다({0}). 컨테이너를 열 수 없습니다.</value>
+  </data>
+  <data name="Err_DriverVersion" xml:space="preserve">
+    <value>지원되지 않는 버전의 암호화 드라이버입니다. MaxaVault를 다시 설치하세요.</value>
+  </data>
+  <data name="Err_MountFailed" xml:space="preserve">
+    <value>컨테이너를 열 수 없습니다.</value>
+  </data>
+  <data name="Help_Panic" xml:space="preserve">
+    <value>1) Excel과 Word에서 컨테이너의 파일을 저장하고 닫습니다(최대 5초, 다른 프로그램은 Ctrl+S 시도). 2) 컨테이너의 파일을 계속 사용하는 프로그램을 강제로 닫습니다. 3) 모든 컨테이너를 닫습니다. 4) Office 임시 복사본과 흔적을 삭제하고 휴지통과 클립보드를 비웁니다. 저장은 설정 → 패닉에서 끌 수 있으며, 그러면 모든 작업이 즉시 실행됩니다.</value>
+  </data>
+  <data name="Help_OpenFile" xml:space="preserve">
+    <value>컨테이너 파일입니다. 프로그램은 닫은 후 이 파일을 기억하지 않으며 Windows의 “최근 항목”에 추가하지 않습니다.</value>
+  </data>
+  <data name="Help_Password" xml:space="preserve">
+    <value>컨테이너의 암호입니다. 숨김 컨테이너의 암호를 입력하면 숨김 컨테이너가 열립니다. 암호는 기억되지 않으며 연 직후 메모리에서 지워집니다.</value>
+  </data>
+  <data name="Help_Keyfiles" xml:space="preserve">
+    <value>키 파일로 만든 컨테이너라면 같은 파일(예: 사진)을 선택하세요. 키 파일이 없으면 컨테이너가 열리지 않습니다. 두 번 클릭하면 목록에서 파일이 제거됩니다. 위험: 키 파일이 변경되거나 분실되면 컨테이너를 열 수 없습니다.</value>
+  </data>
+  <data name="Help_Letter" xml:space="preserve">
+    <value>컨테이너가 이 문자의 드라이브로 “내 PC”에 표시됩니다.</value>
+  </data>
+  <data name="Help_ReadOnly" xml:space="preserve">
+    <value>파일을 볼 수만 있고 변경할 수는 없습니다. 무언가를 확인만 할 때 유용합니다.</value>
+  </data>
+  <data name="Help_ProtectHidden" xml:space="preserve">
+    <value>외부 영역(미끼)을 열어 쓰기 작업을 할 때는 숨김 파일을 덮어쓰지 않도록 숨김 컨테이너의 암호도 입력하세요. 누군가 보고 있다면 입력하지 말고, 외부 영역에 아무것도 쓰지 마세요.</value>
+  </data>
+  <data name="Help_Pim" xml:space="preserve">
+    <value>MaxaVault 컨테이너는 비워 두세요. VeraCrypt에서 PIM 없이 만든 컨테이너는 0을, PIM이 있으면 해당 숫자를 입력하세요.</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="Tab_General" xml:space="preserve">
+    <value>일반</value>
+  </data>
+  <data name="Tab_Panic" xml:space="preserve">
+    <value>패닉</value>
+  </data>
+  <data name="Tab_Blur" xml:space="preserve">
+    <value>흐리게</value>
+  </data>
+  <data name="Tab_Autosave" xml:space="preserve">
+    <value>자동 저장</value>
+  </data>
+  <data name="Tab_Security" xml:space="preserve">
+    <value>보안</value>
+  </data>
+  <data name="Set_Language" xml:space="preserve">
+    <value>프로그램 언어:</value>
+  </data>
+  <data name="Help_Language" xml:space="preserve">
+    <value>다시 시작하지 않아도 언어가 즉시 바뀝니다.</value>
+  </data>
+  <data name="Set_CloseOnSleep" xml:space="preserve">
+    <value>절전 및 최대 절전 모드에서 컨테이너 닫기</value>
+  </data>
+  <data name="Help_CloseOnSleep" xml:space="preserve">
+    <value>컴퓨터가 절전 모드로 들어가면 컨테이너가 닫힙니다. 누군가 노트북을 가져갈 경우 더 안전하지만, 절전 모드가 해제되면 다시 열어야 합니다. 저장하지 않은 변경 내용은 사라집니다.</value>
+  </data>
+  <data name="Set_AlwaysCloseOnShutdown" xml:space="preserve">
+    <value>Windows가 종료되거나 다시 시작될 때 컨테이너는 항상 닫힙니다.</value>
+  </data>
+  <data name="Set_SaveOnPanic" xml:space="preserve">
+    <value>패닉 전에 컨테이너의 파일 저장</value>
+  </data>
+  <data name="Help_SaveOnPanic" xml:space="preserve">
+    <value>패닉 시 프로그램은 먼저 열려 있는 컨테이너 파일을 최대 5초 동안 저장한 다음(Excel과 Word는 확실히, 다른 프로그램은 시도) 닫습니다. 꺼져 있으면 저장하지 않고 즉시 닫습니다.</value>
+  </data>
+  <data name="Set_PanicHotkey" xml:space="preserve">
+    <value>패닉 단축키:</value>
+  </data>
+  <data name="Help_Hotkey" xml:space="preserve">
+    <value>입력란을 클릭하고 조합(Ctrl, Alt 또는 Win 포함)을 누르세요. Delete 키로 지웁니다. 다른 프로그램이 이 조합을 사용하면 경고가 표시됩니다.</value>
+  </data>
+  <data name="Set_SecureWipe" xml:space="preserve">
+    <value>휴지통을 비울 때 안전하게 삭제</value>
+  </data>
+  <data name="Help_SecureWipe" xml:space="preserve">
+    <value>휴지통의 파일을 삭제하기 전에 덮어씁니다. 더 느립니다. SSD에서는 안전한 삭제가 보장되지 않습니다.</value>
+  </data>
+  <data name="Set_BlurHotkey" xml:space="preserve">
+    <value>흐리게 단축키:</value>
+  </data>
+  <data name="Help_Blur" xml:space="preserve">
+    <value>컨테이너의 파일이 있는 창만 흐리게 합니다. 예를 들어 뒤에 누가 서 있을 때 사용하세요. 같은 조합을 누르면 다시 선명해집니다.</value>
+  </data>
+  <data name="Set_BlurInfo" xml:space="preserve">
+    <value>떠 있는 단추: 한 번 클릭하면 흐리게/선명하게, 두 번 클릭하면 패닉.</value>
+  </data>
+  <data name="Set_Autosave" xml:space="preserve">
+    <value>컨테이너의 파일 자동 저장</value>
+  </data>
+  <data name="Help_Autosave" xml:space="preserve">
+    <value>프로그램이 열려 있는 컨테이너 파일을 컨테이너 안의 원래 위치에 저장합니다. 각 파일의 최근 버전 3개가 보관됩니다. 셀에 입력 중이면 기다립니다. 한 번도 저장하지 않은 새 파일은 자동 저장되지 않습니다.</value>
+  </data>
+  <data name="Set_AutosaveInterval" xml:space="preserve">
+    <value>간격:</value>
+  </data>
+  <data name="Set_Minutes" xml:space="preserve">
+    <value>분</value>
+  </data>
+  <data name="Set_DisableAutoRecover" xml:space="preserve">
+    <value>컨테이너가 열려 있는 동안 Office 자동 복구 끄기</value>
+  </data>
+  <data name="Help_AutoRecover" xml:space="preserve">
+    <value>Excel과 Word의 자동 복구는 컨테이너 밖의 C: 드라이브에 파일 복사본을 보관합니다. 컨테이너가 열려 있는 동안에만 꺼지고 이후 복원됩니다. 대신 MaxaVault의 자동 저장이 작동합니다.</value>
+  </data>
+  <data name="Set_ClearPagefile" xml:space="preserve">
+    <value>Windows가 종료될 때 페이지 파일 지우기</value>
+  </data>
+  <data name="Help_Pagefile" xml:space="preserve">
+    <value>Windows는 때때로 메모리의 일부(열린 파일 포함)를 디스크의 페이지 파일에 기록합니다. 이 옵션을 사용하면 종료할 때 지워집니다. 종료가 느려집니다(최대 몇 분).</value>
+  </data>
+  <data name="Set_CleanTraces" xml:space="preserve">
+    <value>Windows에 남은 컨테이너 흔적 지우기</value>
+  </data>
+  <data name="Help_CleanTraces" xml:space="preserve">
+    <value>컨테이너의 드라이브 문자와 파일에 대한 항목을 제거합니다: Windows 및 Office 최근 항목, 점프 목록, 열기/저장 대화 상자, 주소 표시줄, shellbags(탐색한 폴더), Prefetch, Mount Manager 항목. 컨테이너가 열려 있는 동안, 닫은 후, 종료할 때 지웁니다. 다른 파일과 항목은 건드리지 않습니다. 미리 보기 사진: 컨테이너가 열려 있는 동안 Windows는 캐시에 저장하지 않습니다(표시되지만 보관되지 않음). 닫은 후 미리 보기 사진 및 아이콘 캐시 전체가 삭제됩니다(Windows가 다시 만들며, 잠긴 파일은 다음에 Windows를 시작할 때 삭제됨).</value>
+  </data>
+  <data name="Set_NoMemory" xml:space="preserve">
+    <value>프로그램은 암호, 컨테이너, 파일을 기억하지 않으며 로그를 남기지 않습니다. 이 설정만 저장됩니다.</value>
+  </data>
+  <data name="Err_SameHotkey" xml:space="preserve">
+    <value>패닉 단축키와 흐리게 단축키는 서로 달라야 합니다.</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>도움말 및 정보</value>
+  </data>
+  <data name="About_Help" xml:space="preserve">
+    <value>컨테이너를 선택하고 “열기”를 누르면 드라이브로 표시됩니다. “닫기”를 누르면 다시 잠깁니다. 빨간색 패닉 단추는 모든 것을 한 번에 닫습니다. 각 설정에는 설명이 담긴 (?)가 있습니다.</value>
+  </data>
+  <data name="About_EngineTitle" xml:space="preserve">
+    <value>엔진 및 라이선스</value>
+  </data>
+  <data name="About_Donate" xml:space="preserve">
+    <value>MaxaVault 후원</value>
+  </data>
+  <data name="About_DonateSoon" xml:space="preserve">
+    <value> (곧 제공)</value>
+  </data>
+  <data name="Warn_HotkeyBusy" xml:space="preserve">
+    <value>단축키 {0}은(는) 다른 프로그램이 사용 중이어서 MaxaVault에서 작동하지 않습니다. 설정 → 패닉에서 다른 조합을 선택하세요.</value>
+  </data>
+  <data name="Set_EmptyBin" xml:space="preserve">
+    <value>패닉 시 휴지통 비우기</value>
+  </data>
+  <data name="Help_EmptyBin" xml:space="preserve">
+    <value>패닉 시 Windows 휴지통을 모든 드라이브에서 비웁니다. 컨테이너에서 삭제한 파일이나 복사본이 들어 있을 수 있기 때문입니다. 주의: 휴지통에 있는 다른 모든 항목도 삭제됩니다.</value>
+  </data>
+  <data name="Traces_Title" xml:space="preserve">
+    <value>Windows에 남은 컨테이너 흔적</value>
+  </data>
+  <data name="Traces_Clean" xml:space="preserve">
+    <value>지우기</value>
+  </data>
+  <data name="Traces_ColKind" xml:space="preserve">
+    <value>종류</value>
+  </data>
+  <data name="Traces_ColWhat" xml:space="preserve">
+    <value>항목</value>
+  </data>
+  <data name="Traces_ColWhere" xml:space="preserve">
+    <value>위치</value>
+  </data>
+  <data name="Traces_Scanning" xml:space="preserve">
+    <value>검색 중…</value>
+  </data>
+  <data name="Traces_Info" xml:space="preserve">
+    <value>다음 컨테이너 문자의 흔적을 검색하는 중: {0}. “지우기”를 누를 때까지 아무것도 삭제되지 않습니다. 다른 파일과 항목은 건드리지 않습니다.</value>
+  </data>
+  <data name="Traces_None" xml:space="preserve">
+    <value>흔적을 찾지 못했습니다.</value>
+  </data>
+  <data name="Traces_Found" xml:space="preserve">
+    <value>지울 항목: {0}개.</value>
+  </data>
+  <data name="Traces_FoundInfo" xml:space="preserve">
+    <value>참고용: {0}개(알 수 없는 프로그램의 점프 목록 – 작업 표시줄에서 프로그램을 마우스 오른쪽 단추로 클릭하여 직접 제거하세요).</value>
+  </data>
+  <data name="Traces_Done" xml:space="preserve">
+    <value>지움: {0}개. 실패: {1}개.</value>
+  </data>
+  <data name="Set_ShowTraces" xml:space="preserve">
+    <value>흔적 표시…</value>
+  </data>
+  <data name="Help_ShowTraces" xml:space="preserve">
+    <value>이전 세션을 포함하여 현재 Windows에 있는 컨테이너 흔적을 보여 줍니다. 처음에는 목록만 표시되며, “지우기”를 누른 후 삭제됩니다.</value>
+  </data>
+  <data name="Tray_Show" xml:space="preserve">
+    <value>표시</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>모든 컨테이너를 닫고 종료</value>
+  </data>
+  <data name="Wiz_Title" xml:space="preserve">
+    <value>새 컨테이너</value>
+  </data>
+  <data name="Wiz_Back" xml:space="preserve">
+    <value>뒤로</value>
+  </data>
+  <data name="Wiz_Next" xml:space="preserve">
+    <value>다음</value>
+  </data>
+  <data name="Wiz_Create" xml:space="preserve">
+    <value>만들기</value>
+  </data>
+  <data name="Wiz_Step" xml:space="preserve">
+    <value>단계 {0}/{1}</value>
+  </data>
+  <data name="Wiz_P1" xml:space="preserve">
+    <value>어떤 종류의 컨테이너인가요?</value>
+  </data>
+  <data name="Kind_Normal_File" xml:space="preserve">
+    <value>일반 파일</value>
+  </data>
+  <data name="Kind_Game" xml:space="preserve">
+    <value>게임 데이터로 위장</value>
+  </data>
+  <data name="Kind_Vhd" xml:space="preserve">
+    <value>가상 디스크 이미지로 위장</value>
+  </data>
+  <data name="Kind_Archive" xml:space="preserve">
+    <value>압축 파일로 위장</value>
+  </data>
+  <data name="Kind_Movie" xml:space="preserve">
+    <value>동영상 컨테이너</value>
+  </data>
+  <data name="Help_KindNormal" xml:space="preserve">
+    <value>눈에 띄지 않는 이름의 일반 암호화 파일입니다(예: backup.dat). 용도: 자신의 컴퓨터에 있는 일상적인 개인 파일. 안의 모든 내용이 암호화되지만 파일이 임의 데이터처럼 보여 전문가는 컨테이너라고 짐작할 수 있습니다. 가장 빠르고 간단한 종류입니다.</value>
+  </data>
+  <data name="Help_KindMovie" xml:space="preserve">
+    <value>어떤 플레이어에서나 실제 동영상으로 재생되지만 MaxaVault와 암호를 사용하면 컨테이너로 열리는 파일입니다. 용도: 파일을 자세히 살펴봐도 문제가 없어야 할 때. 실제로 재생됩니다. 실제 동영상을 선택하면 원본은 그대로 두고 새 .mp4 파일을 만듭니다(이름은 .mp4로 끝나야 함). 다시 인코딩해야 하면 만드는 데 한 시간 이상 걸릴 수 있습니다. 동영상 자체가 미끼이므로 별도의 숨김 컨테이너는 추가되지 않습니다. 주의: 다른 프로그램(편집기, 변환기)이 동영상을 다시 쓰면 컨테이너가 사라집니다. VeraCrypt에서 직접 열 때는 SHA-512와 PIM 1415를 선택하세요. 그렇지 않으면 VeraCrypt가 모든 알고리즘을 시도하여 여는 데 몇 분씩 걸립니다.</value>
+  </data>
+  <data name="Wiz_P4Film" xml:space="preserve">
+    <value>동영상 안 컨테이너의 암호</value>
+  </data>
+  <data name="Film_Source" xml:space="preserve">
+    <value>동영상:</value>
+  </data>
+  <data name="Help_FilmSource" xml:space="preserve">
+    <value>실제 동영상을 선택하세요(MP4, MKV, AVI, MOV, WMV 등. H.265/HEVC, AV1, 10비트도 가능). 원본은 변경되지 않습니다. ffmpeg가 필요합니다(처음 한 번 동의를 받아 다운로드). 다시 인코딩할지 화질을 유지할지 선택할 수 있습니다. 자막, 챕터, 제목 정보는 옮겨지지 않습니다. 새 파일에는 원본 동영상의 날짜가 적용됩니다.</value>
+  </data>
+  <data name="Film_Filter" xml:space="preserve">
+    <value>동영상</value>
+  </data>
+  <data name="Film_Probing" xml:space="preserve">
+    <value>동영상을 읽는 중…</value>
+  </data>
+  <data name="Film_Info" xml:space="preserve">
+    <value>길이 {0}, 프레임 {1}, 크기 {2}</value>
+  </data>
+  <data name="Film_ErrProbe" xml:space="preserve">
+    <value>이 파일은 동영상으로 읽을 수 없습니다.</value>
+  </data>
+  <data name="Film_ErrNoSource" xml:space="preserve">
+    <value>동영상을 선택하세요.</value>
+  </data>
+  <data name="Film_ErrSameFile" xml:space="preserve">
+    <value>새 파일은 원본 동영상과 달라야 합니다.</value>
+  </data>
+  <data name="Film_ContainerSize" xml:space="preserve">
+    <value>컨테이너 크기:</value>
+  </data>
+  <data name="Help_FilmContainerSize" xml:space="preserve">
+    <value>동영상 안에 내 파일을 위해 마련할 공간입니다.</value>
+  </data>
+  <data name="Film_TotalSize" xml:space="preserve">
+    <value>전체 파일 크기:</value>
+  </data>
+  <data name="Help_FilmTotalSize" xml:space="preserve">
+    <value>완성된 파일의 크기입니다(프로그램이 정확히 이 크기로 만듦). 원본과 비슷한 크기가 가장 자연스럽습니다. 컨테이너를 제외한 나머지는 동영상에 사용됩니다. 부족하면 동영상을 더 낮은 비트 전송률로 다시 인코딩합니다.</value>
+  </data>
+  <data name="Film_PlanCopy" xml:space="preserve">
+    <value>동영상에 {0}이(가) 남습니다. 다시 인코딩하지 않아도 들어가며 화질이 바뀌지 않습니다.</value>
+  </data>
+  <data name="Film_PlanTranscode" xml:space="preserve">
+    <value>동영상에 {0}이(가) 남습니다. 동영상을 다시 인코딩합니다: 비디오 약 {1} kbit/s(이 해상도에는 {2} kbit/s 이상 권장).</value>
+  </data>
+  <data name="Film_WarnImpossible" xml:space="preserve">
+    <value>동영상을 위한 공간이 부족합니다. 컨테이너를 줄이거나 전체 크기를 늘리세요.</value>
+  </data>
+  <data name="Film_WarnLowQuality" xml:space="preserve">
+    <value>경고: 비트 전송률이 낮아 화질이 나빠지며 의심스러워 보일 수 있습니다.</value>
+  </data>
+  <data name="Film_WarnRatio" xml:space="preserve">
+    <value>경고: 컨테이너가 파일의 큰 부분(25% 초과)을 차지합니다. MP4 분석 도구를 사용하는 전문가가 불일치를 더 쉽게 알아챌 수 있습니다. 20% 이하를 권장합니다.</value>
+  </data>
+  <data name="Film_ErrImpossible" xml:space="preserve">
+    <value>이 크기로는 만들 수 없습니다. 위 설명을 확인하세요.</value>
+  </data>
+  <data name="Film_AskContinue" xml:space="preserve">
+    <value>그래도 계속할까요?</value>
+  </data>
+  <data name="Film_StageTranscode" xml:space="preserve">
+    <value>동영상을 다시 인코딩하는 중: {0}%, 약 {1} 남음. "취소"를 눌러 중지할 수 있습니다.</value>
+  </data>
+  <data name="Film_StageRemux" xml:space="preserve">
+    <value>동영상을 MP4로 옮기는 중(다시 인코딩 안 함): {0}%, 약 {1} 남음. "취소"를 눌러 중지할 수 있습니다.</value>
+  </data>
+  <data name="Film_ErrNoFfmpeg" xml:space="preserve">
+    <value>ffmpeg가 없거나 손상되었습니다. 동영상을 다시 선택하여 다운로드하세요.</value>
+  </data>
+  <data name="Film_Done" xml:space="preserve">
+    <value>동영상 컨테이너가 준비되었습니다. 플레이어에서는 일반 동영상으로 재생되고 MaxaVault에서는 암호로 열립니다.</value>
+  </data>
+  <data name="Wiz_WithHidden" xml:space="preserve">
+    <value>안에 숨김 컨테이너 포함(미끼 + 실제 파일)</value>
+  </data>
+  <data name="Help_Hidden" xml:space="preserve">
+    <value>컨테이너에는 암호가 두 개 있습니다. 첫 번째는 외부 영역을 엽니다. 압박을 받을 때 보여 줄 수 있는 그럴듯한 개인 파일이 든 미끼입니다. 두 번째는 실제 파일이 든 숨김 컨테이너를 엽니다. 숨김 컨테이너가 있다는 사실은 아무도 증명할 수 없습니다. 용도: 누군가 암호를 밝히도록 강요할 수 있을 때. 위험: 숨김 컨테이너를 보호하지 않고 외부 영역에 쓰면 숨김 파일을 덮어쓸 수 있습니다.</value>
+  </data>
+  <data name="Wiz_HiddenNote" xml:space="preserve">
+    <value>경고: 보호가 켜져 있지 않으면 외부 영역에 쓸 때 숨김 파일을 덮어쓸 수 있습니다. 그래서 프로그램은 만든 직후 외부 영역을 보호 상태로 엽니다. 이때 미끼를 추가하세요. 나중에도 외부 영역에는 보호 상태에서만 쓰세요(“열기” → “고급”).</value>
+  </data>
+  <data name="Wiz_P2" xml:space="preserve">
+    <value>위치와 이름은 무엇으로 할까요?</value>
+  </data>
+  <data name="Wiz_File" xml:space="preserve">
+    <value>컨테이너 파일:</value>
+  </data>
+  <data name="Help_WizFile" xml:space="preserve">
+    <value>“비밀”이나 “암호화” 같은 단어가 없는 평범한 이름을 선택하세요. 기존 파일은 절대 덮어쓰지 않습니다.</value>
+  </data>
+  <data name="Wiz_NameIdeas" xml:space="preserve">
+    <value>이름 예시:</value>
+  </data>
+  <data name="Wiz_FreeSpace" xml:space="preserve">
+    <value>{0}의 여유 공간 – {1}</value>
+  </data>
+  <data name="Wiz_P3" xml:space="preserve">
+    <value>크기는 얼마로 할까요?</value>
+  </data>
+  <data name="Wiz_Size" xml:space="preserve">
+    <value>컨테이너 크기:</value>
+  </data>
+  <data name="Help_Size" xml:space="preserve">
+    <value>전체 크기가 디스크에서 바로 확보됩니다. 컨테이너임이 드러나지 않도록 프로그램이 크기를 딱 떨어지지 않게 조정합니다(최대 ±3%). 큰 컨테이너는 파일을 임의 데이터로 채우므로 만드는 데 시간이 걸립니다.</value>
+  </data>
+  <data name="Wiz_HiddenSize" xml:space="preserve">
+    <value>숨김 컨테이너 크기:</value>
+  </data>
+  <data name="Help_HiddenSize" xml:space="preserve">
+    <value>숨김 컨테이너는 컨테이너의 끝부분에 있습니다. 미끼를 위한 공간이 남도록 크기의 최대 70%까지 가능합니다.</value>
+  </data>
+  <data name="Wiz_NaturalNote" xml:space="preserve">
+    <value>최소 10MB. 정확한 크기는 조금 다릅니다(자연스럽고 딱 떨어지지 않는 값).</value>
+  </data>
+  <data name="Wiz_P4" xml:space="preserve">
+    <value>암호</value>
+  </data>
+  <data name="Wiz_P4Outer" xml:space="preserve">
+    <value>외부 영역(미끼)의 암호</value>
+  </data>
+  <data name="Wiz_Confirm" xml:space="preserve">
+    <value>암호 다시 입력:</value>
+  </data>
+  <data name="Help_NewPassword" xml:space="preserve">
+    <value>권장: 20자 이상, 예를 들어 숫자가 들어간 문장. 잊어버린 암호는 복구할 수 없습니다. 마지막 단계의 복구 키만 예외입니다.</value>
+  </data>
+  <data name="Wiz_P5" xml:space="preserve">
+    <value>숨김 컨테이너의 암호</value>
+  </data>
+  <data name="Help_HiddenPassword" xml:space="preserve">
+    <value>미끼 암호와 다르게 정하세요. 이 암호는 절대 누구에게도 알려 주지 마세요.</value>
+  </data>
+  <data name="Wiz_HiddenPwNote" xml:space="preserve">
+    <value>이전 단계의 키 파일은 숨김 컨테이너에도 적용됩니다.</value>
+  </data>
+  <data name="Wiz_P6" xml:space="preserve">
+    <value>복구 키</value>
+  </data>
+  <data name="Wiz_MakeRecovery" xml:space="preserve">
+    <value>복구 키 만들기(권장)</value>
+  </data>
+  <data name="Help_Recovery" xml:space="preserve">
+    <value>암호를 잊어버리면 이 키로 새 암호를 설정합니다. 키는 컨테이너 자체에 포함되며 암호를 바꾼 후에도 유효합니다. 컴퓨터가 아니라 종이에 적으세요. 위험: 종이와 컨테이너를 모두 찾은 사람은 안으로 들어갈 수 있습니다.</value>
+  </data>
+  <data name="Wiz_RecoveryMain" xml:space="preserve">
+    <value>복구 키 – 종이에 적으세요:</value>
+  </data>
+  <data name="Wiz_RecoveryOuter" xml:space="preserve">
+    <value>외부 영역(미끼)의 키:</value>
+  </data>
+  <data name="Wiz_RecoveryHidden" xml:space="preserve">
+    <value>숨김 컨테이너의 키(따로 보관하세요):</value>
+  </data>
+  <data name="Wiz_Written" xml:space="preserve">
+    <value>키를 종이에 적었습니다</value>
+  </data>
+  <data name="Wiz_OpenDecoy" xml:space="preserve">
+    <value>만든 후 미끼를 추가할 수 있도록 외부 영역을 보호 상태로 열기</value>
+  </data>
+  <data name="Help_Decoy" xml:space="preserve">
+    <value>미끼는 실제로 사용하는 것처럼 보여야 합니다. 그럴듯한 크기의 개인 파일(사진, 문서)을 추가하세요. 지금은 프로그램이 두 암호를 모두 알고 있어 파일을 쓰는 동안 숨김 컨테이너를 보호합니다.</value>
+  </data>
+  <data name="Wiz_Working" xml:space="preserve">
+    <value>만드는 중…</value>
+  </data>
+  <data name="Wiz_DontClose" xml:space="preserve">
+    <value>컴퓨터를 끄지 마세요.</value>
+  </data>
+  <data name="Wiz_ErrFolder" xml:space="preserve">
+    <value>폴더가 없습니다.</value>
+  </data>
+  <data name="Wiz_ErrExists" xml:space="preserve">
+    <value>같은 파일이 이미 있습니다. 다른 이름을 선택하세요. 기존 파일은 절대 덮어쓰지 않습니다.</value>
+  </data>
+  <data name="Wiz_ErrSize" xml:space="preserve">
+    <value>10MB 이상의 크기를 입력하세요.</value>
+  </data>
+  <data name="Wiz_ErrNoSpace" xml:space="preserve">
+    <value>디스크 공간이 부족합니다(여유: {0}).</value>
+  </data>
+  <data name="Wiz_ErrHiddenSize" xml:space="preserve">
+    <value>숨김 크기는 5MB에서 {0} 사이여야 합니다.</value>
+  </data>
+  <data name="Wiz_ErrTooLong" xml:space="preserve">
+    <value>암호가 너무 깁니다(최대 128바이트).</value>
+  </data>
+  <data name="Wiz_ErrMismatch" xml:space="preserve">
+    <value>두 암호가 일치하지 않습니다.</value>
+  </data>
+  <data name="Wiz_ErrSameAsOuter" xml:space="preserve">
+    <value>숨김 암호는 미끼 암호와 달라야 합니다.</value>
+  </data>
+  <data name="Wiz_AskWeak" xml:space="preserve">
+    <value>암호가 약해서 뚫릴 수 있습니다. 그래도 계속할까요?</value>
+  </data>
+  <data name="Wiz_ErrWritten" xml:space="preserve">
+    <value>키를 적어 두었는지 확인하거나 선택을 해제하세요.</value>
+  </data>
+  <data name="Strength_Weak" xml:space="preserve">
+    <value>약함</value>
+  </data>
+  <data name="Strength_Medium" xml:space="preserve">
+    <value>보통</value>
+  </data>
+  <data name="Strength_Strong" xml:space="preserve">
+    <value>강함</value>
+  </data>
+  <data name="Strength_VeryStrong" xml:space="preserve">
+    <value>매우 강함</value>
+  </data>
+  <data name="Wiz_StageFill" xml:space="preserve">
+    <value>파일을 만들고 포맷하는 중…</value>
+  </data>
+  <data name="Wiz_StageRecovery" xml:space="preserve">
+    <value>복구 키를 기록하는 중…</value>
+  </data>
+  <data name="Wiz_StageDecoy" xml:space="preserve">
+    <value>외부 영역을 보호 상태로 여는 중…</value>
+  </data>
+  <data name="Wiz_Failed" xml:space="preserve">
+    <value>컨테이너를 만들지 못했습니다.</value>
+  </data>
+  <data name="Wiz_Done" xml:space="preserve">
+    <value>컨테이너를 만들었습니다. “열기”로 여세요.</value>
+  </data>
+  <data name="Wiz_DoneDecoy" xml:space="preserve">
+    <value>컨테이너를 만들었습니다. 외부 영역이 보호 상태로 열려 있습니다. 미끼를 추가하고 닫으세요.</value>
+  </data>
+  <data name="Help_KindGame" xml:space="preserve">
+    <value>컨테이너가 게임 데이터 파일(예: textures_02.pak)처럼 보이며, 프로그램이 게임 폴더(Steam, Epic, C:\Games)에 넣도록 제안합니다. 용도: 게임이 설치되어 있는 경우. 그곳에서는 크고 알 수 없는 파일이 흔합니다. 위험: 게임 업데이트, 파일 검사 또는 게임 제거 시 알 수 없는 파일이 삭제되거나 바뀔 수 있으므로 백업을 보관하세요. 전문가는 게임에 속하지 않는 파일임을 알아챌 수 있습니다.</value>
+  </data>
+  <data name="Help_KindVhd" xml:space="preserve">
+    <value>컨테이너가 가상 디스크 이미지(예: old_laptop.vhdx)처럼 보입니다. 오래된 백업이나 가상 컴퓨터처럼 보이는 형태입니다. 용도: 큰 컨테이너(몇 GB). 이런 이미지는 보통 크기 때문입니다. 위험: 누군가 .vhdx를 두 번 클릭하면 Windows가 연결을 시도하고 손상되었다고 알립니다. 전문가는 안에 실제 디스크가 없음을 확인할 수 있습니다.</value>
+  </data>
+  <data name="Help_KindArchive" xml:space="preserve">
+    <value>컨테이너가 압축 파일(예: photos_2019.7z)처럼 보입니다. 용도: 중간 크기, 문서나 백업이 있는 폴더. 위험: 압축 프로그램(7-Zip, WinRAR)은 파일이 손상되었다고 표시합니다. 오래된 압축 파일이라면 자연스럽지만 호기심 많은 사람은 의심할 수 있습니다. 압축 프로그램으로 절대 “복구”하지 마세요. 컨테이너가 파괴됩니다.</value>
+  </data>
+  <data name="Film_ErrExtension" xml:space="preserve">
+    <value>동영상 컨테이너의 확장명은 .mp4여야 합니다(내부는 항상 MP4). .mkv 같은 다른 확장명을 쓰면 첫 확인에서 바로 드러납니다.</value>
+  </data>
+  <data name="Tr_Title" xml:space="preserve">
+    <value>동영상 다시 인코딩</value>
+  </data>
+  <data name="Tr_Warning" xml:space="preserve">
+    <value>동영상을 다시 인코딩해야 합니다. 프로세서를 오랫동안 사용합니다. 성능이 낮거나 오래된 컴퓨터(특히 냉각 장치에 먼지가 쌓인 오래된 노트북)에서는 하지 않는 것이 좋습니다. 과열되어 도중에 다시 시작되거나 꺼질 수 있습니다.</value>
+  </data>
+  <data name="Tr_Measuring" xml:space="preserve">
+    <value>동영상의 짧은 부분으로 속도를 측정하는 중…</value>
+  </data>
+  <data name="Tr_Measured" xml:space="preserve">
+    <value>예상 시간(이 컴퓨터에서 이 동영상으로 측정):</value>
+  </data>
+  <data name="Tr_MeasureFailed" xml:space="preserve">
+    <value>속도를 측정할 수 없습니다.</value>
+  </data>
+  <data name="Tr_Fast" xml:space="preserve">
+    <value>빠르게 – {0}(코어 {2}개 모두, ~100%)</value>
+  </data>
+  <data name="Tr_Balanced" xml:space="preserve">
+    <value>균형 – {0}(코어 {2}개 중 {1}개, 컴퓨터를 계속 사용할 수 있음)</value>
+  </data>
+  <data name="Tr_Gentle" xml:space="preserve">
+    <value>가볍게 – {0}(코어 {2}개 중 {1}개, 낮은 우선순위, 오래된 컴퓨터용)</value>
+  </data>
+  <data name="Tr_TimeHM" xml:space="preserve">
+    <value>~{0}시간 {1}분</value>
+  </data>
+  <data name="Tr_TimeM" xml:space="preserve">
+    <value>~{0}분</value>
+  </data>
+  <data name="Tr_Note" xml:space="preserve">
+    <value>작업하는 동안 진행 상황과 남은 시간이 표시되며 언제든지 중지할 수 있습니다. 원본 동영상은 변경되지 않습니다.</value>
+  </data>
+  <data name="Tr_Start" xml:space="preserve">
+    <value>시작</value>
+  </data>
+  <data name="Help_LoadFast" xml:space="preserve">
+    <value>프로세서 전체를 사용합니다. 시간이 가장 짧지만 그동안 컴퓨터가 느려지고 뜨거워집니다. 냉각이 잘되는 컴퓨터에서만 사용하세요.</value>
+  </data>
+  <data name="Help_LoadBalanced" xml:space="preserve">
+    <value>프로세서의 약 절반을 더 낮은 우선순위로 사용합니다. 시간이 더 걸리지만 계속 작업할 수 있습니다. 권장.</value>
+  </data>
+  <data name="Help_LoadGentle" xml:space="preserve">
+    <value>프로세서의 약 4분의 1을 가장 낮은 우선순위로 사용합니다. 가장 오래 걸리지만 컴퓨터가 가장 덜 뜨거워집니다. 오래된 노트북용입니다.</value>
+  </data>
+  <data name="Film_WarnName" xml:space="preserve">
+    <value>이름에 내용과 맞지 않는 단어가 있습니다: {0}. 내부 동영상은 항상 MP4의 H.264 + AAC이므로 MediaInfo 같은 도구로 보면 불일치가 바로 드러납니다.
+
+그래도 이 이름을 유지할까요?</value>
+  </data>
+  <data name="Set_SecureDesktop" xml:space="preserve">
+    <value>보안 화면에서 암호 입력</value>
+  </data>
+  <data name="Help_SecureDesktop" xml:space="preserve">
+    <value>“열기”를 누르면 화면이 별도의 보호된 데스크톱으로 바뀌고(Windows UAC 확인 창처럼) 그곳에서 암호를 입력합니다. 일반적인 키로거와 화면 캡처 프로그램은 일반 데스크톱에서 실행되므로 이 화면을 볼 수 없습니다. 관리자 권한을 가진 바이러스는 막지 못합니다. 화면은 2분 후 자동으로 닫힙니다.</value>
+  </data>
+  <data name="Open_SecureNote" xml:space="preserve">
+    <value>암호는 “열기”를 누른 후 보안 화면에서 입력합니다.</value>
+  </data>
+  <data name="Open_HiddenSecureNote" xml:space="preserve">
+    <value>숨김 컨테이너의 암호도 보안 화면에서 묻습니다.</value>
+  </data>
+  <data name="Err_SecureDesktop" xml:space="preserve">
+    <value>보안 화면을 사용할 수 없습니다. 여기에 암호를 입력하세요.</value>
+  </data>
+  <data name="Sec_Info" xml:space="preserve">
+    <value>보안 화면: 다른 프로그램은 여기에 입력하는 내용을 볼 수 없습니다. Enter – 열기, Esc – 취소.</value>
+  </data>
+  <data name="Set_ClearClipboard" xml:space="preserve">
+    <value>패닉 및 종료 시 클립보드 지우기</value>
+  </data>
+  <data name="Help_ClearClipboard" xml:space="preserve">
+    <value>클립보드에 컨테이너의 파일에서 복사한 텍스트가 남아 있을 수 있습니다. 패닉 시와 프로그램을 종료할 때 지워집니다. 암호 입력란에 붙여 넣은 암호는 항상 클립보드에서 바로 제거됩니다. 암호 입력란의 내용은 복사할 수 없습니다.</value>
+  </data>
+  <data name="Set_CheckAntivirus" xml:space="preserve">
+    <value>시작할 때 바이러스 백신 확인</value>
+  </data>
+  <data name="Help_CheckAntivirus" xml:space="preserve">
+    <value>어떤 바이러스 백신이 등록되어 있는지(Defender, Kaspersky, ESET, Avast 등), 켜져 있고 최신 상태인지 Windows에 묻습니다. 그렇지 않으면 경고만 표시합니다. MaxaVault는 바이러스 백신이 아닙니다. 컴퓨터에 키로거나 바이러스가 있으면 어떤 프로그램을 쓰든 사용자의 작업을 볼 수 있습니다.</value>
+  </data>
+  <data name="Av_Unknown" xml:space="preserve">
+    <value>바이러스 백신: 이 Windows에서는 확인할 수 없습니다.</value>
+  </data>
+  <data name="Av_None" xml:space="preserve">
+    <value>바이러스 백신: Windows에 등록된 것이 없습니다.</value>
+  </data>
+  <data name="Av_Label" xml:space="preserve">
+    <value>바이러스 백신:</value>
+  </data>
+  <data name="Av_Off" xml:space="preserve">
+    <value>꺼짐</value>
+  </data>
+  <data name="Av_Old" xml:space="preserve">
+    <value>최신 상태 아님</value>
+  </data>
+  <data name="Av_Ok" xml:space="preserve">
+    <value>켜져 있고 최신 상태</value>
+  </data>
+  <data name="Av_Warn" xml:space="preserve">
+    <value>켜져 있고 최신 상태인 바이러스 백신이 없습니다. 키로거나 바이러스가 암호와 파일을 볼 수 있습니다. 컨테이너를 사용하기 전에 바이러스 백신을 켜거나 업데이트하세요.</value>
+  </data>
+  <data name="Sig_Valid" xml:space="preserve">
+    <value>MaxaVault의 디지털 서명: 유효함.</value>
+  </data>
+  <data name="Sig_Unsigned" xml:space="preserve">
+    <value>MaxaVault의 디지털 서명: 이 버전은 서명되지 않아 프로그램이 변조되어도 감지할 수 없습니다. 공식 사이트에서만 다운로드하세요.</value>
+  </data>
+  <data name="Sig_Invalid" xml:space="preserve">
+    <value>MaxaVault의 디지털 서명: 유효하지 않음 – 서명 후 프로그램이 변경되었습니다.</value>
+  </data>
+  <data name="Sig_Unknown" xml:space="preserve">
+    <value>MaxaVault의 디지털 서명: 확인할 수 없습니다.</value>
+  </data>
+  <data name="Sig_InvalidWarn" xml:space="preserve">
+    <value>MaxaVault의 디지털 서명이 유효하지 않습니다. 서명 후 프로그램 파일이 변경되었습니다. 암호를 입력하지 마세요. 공식 사이트에서 MaxaVault를 다시 다운로드하세요.</value>
+  </data>
+  <data name="Wiz_KeyfileTip" xml:space="preserve">
+    <value>중요한 컨테이너의 경우: 따로 보관하는 USB 메모리의 키 파일을 추가하세요. 그러면 암호만으로는 열 수 없습니다.</value>
+  </data>
+  <data name="Wiz_KeyfileLocal" xml:space="preserve">
+    <value>키 파일이 이 컴퓨터에 있습니다. 따로 보관하는 USB 메모리에 두는 것이 더 안전합니다.</value>
+  </data>
+  <data name="Film_ModeKeep" xml:space="preserve">
+    <value>다시 인코딩하지 않음 – 동영상 화질 유지</value>
+  </data>
+  <data name="Film_ModeTranscode" xml:space="preserve">
+    <value>다시 인코딩 – 선택한 전체 크기에 맞춤</value>
+  </data>
+  <data name="Help_FilmModeKeep" xml:space="preserve">
+    <value>비디오를 변경하지 않고 MP4로 옮깁니다(H.264, HEVC/H.265 또는 AV1). 빠르고(몇 분) 손실이 없습니다. 완성된 파일은 동영상과 컨테이너를 합한 크기입니다. HEVC는 VLC, PotPlayer, TV, 무료 HEVC 확장이 설치된 Windows에서 재생됩니다. MP4가 지원하지 않는 소리(DTS, TrueHD)는 AAC로 바뀌며 5.1은 5.1로 유지됩니다.</value>
+  </data>
+  <data name="Help_FilmModeTranscode" xml:space="preserve">
+    <value>완성된 파일이 정확히 선택한 크기(예: 원본 크기)가 되도록 동영상을 H.264로 다시 인코딩합니다. 어디서나 재생되지만 오래 걸리고(이 컴퓨터에서 약 한 시간) 화질이 조금 낮아집니다.</value>
+  </data>
+  <data name="Film_ErrProbeEmpty" xml:space="preserve">
+    <value>내장 ffmpeg가 데이터를 반환하지 않았습니다. 바이러스 백신이 차단하고 있을 수 있습니다. 바이러스 백신에서 MaxaVault 폴더(ffmpeg\ffmpeg.exe 및 ffprobe.exe)를 허용하고 다시 시도하세요.</value>
+  </data>
+  <data name="Set_ExitOnPanic" xml:space="preserve">
+    <value>패닉 후 프로그램 종료</value>
+  </data>
+  <data name="Help_ExitOnPanic" xml:space="preserve">
+    <value>패닉 후 MaxaVault 자체도 종료되어 실행 중이었다는 표시가 화면에 남지 않습니다. 꺼짐 – 컨테이너를 닫은 후에도 프로그램이 열려 있습니다.</value>
+  </data>
+  <data name="Film_ErrContained" xml:space="preserve">
+    <value>바이러스 백신이 내장 ffmpeg를 격리했습니다(예: COMODO "Auto-Containment"). 실행은 되지만 파일이 MaxaVault에 필요한 위치가 아니라 바이러스 백신의 샌드박스(C:\VTRoot)에 저장됩니다. MaxaVault 폴더(C:\Program Files\MaxaVault 또는 휴대용 버전 폴더)를 신뢰할 수 있는 프로그램이나 격리 예외에 추가하고 다시 시도하세요.</value>
+  </data>
+  <data name="Pw_Lower" xml:space="preserve">
+    <value>소문자</value>
+  </data>
+  <data name="Pw_Upper" xml:space="preserve">
+    <value>대문자</value>
+  </data>
+  <data name="Pw_Digits" xml:space="preserve">
+    <value>숫자</value>
+  </data>
+  <data name="Pw_Symbols" xml:space="preserve">
+    <value>기호</value>
+  </data>
+  <data name="Pw_Other" xml:space="preserve">
+    <value>키릴 문자/기타</value>
+  </data>
+  <data name="Pw_TimeInstant" xml:space="preserve">
+    <value>즉시</value>
+  </data>
+  <data name="Pw_TimeSec" xml:space="preserve">
+    <value>{0}초</value>
+  </data>
+  <data name="Pw_TimeMin" xml:space="preserve">
+    <value>{0}분</value>
+  </data>
+  <data name="Pw_TimeHour" xml:space="preserve">
+    <value>{0}시간</value>
+  </data>
+  <data name="Pw_TimeDay" xml:space="preserve">
+    <value>{0}일</value>
+  </data>
+  <data name="Pw_TimeYear" xml:space="preserve">
+    <value>{0}년</value>
+  </data>
+  <data name="Pw_TimeHuge" xml:space="preserve">
+    <value>10억 년 이상</value>
+  </data>
+  <data name="Ff_Title" xml:space="preserve">
+    <value>동영상 컨테이너용 ffmpeg</value>
+  </data>
+  <data name="Ff_Intro" xml:space="preserve">
+    <value>동영상 컨테이너에는 무료 동영상 프로그램인 ffmpeg(LGPL 라이선스)가 필요합니다. MaxaVault에는 포함되어 있지 않습니다.</value>
+  </data>
+  <data name="Ff_Note" xml:space="preserve">
+    <value>MaxaVault는 정확히 이 버전만 허용합니다. 파일을 체크섬으로 확인하며 다른 버전이나 변조된 파일은 거부합니다. 컴퓨터에 이미 있는 ffmpeg는 사용하지 않습니다(다른 버전이거나 변조되었을 수 있음).</value>
+  </data>
+  <data name="Ff_Failed" xml:space="preserve">
+    <value>파일을 설정할 수 없습니다.</value>
+  </data>
+  <data name="Ff_Step1" xml:space="preserve">
+    <value>1. 브라우저에서 확인된 버전의 ffmpeg를 다운로드하세요(파일 1개, 약 {0}).</value>
+  </data>
+  <data name="Ff_OpenPage" xml:space="preserve">
+    <value>다운로드 페이지 열기</value>
+  </data>
+  <data name="Ff_Step2" xml:space="preserve">
+    <value>2. 다운로드가 끝나면 파일을 선택하세요. MaxaVault가 확인한 후 프로그램 옆에 저장합니다.</value>
+  </data>
+  <data name="Ff_PickFile" xml:space="preserve">
+    <value>다운로드한 파일 선택…</value>
+  </data>
+  <data name="Ff_AfterOpen" xml:space="preserve">
+    <value>브라우저에서 다운로드가 시작되었습니다. 끝나면 “다운로드한 파일 선택…”을 누르세요.</value>
+  </data>
+  <data name="Ff_Checking" xml:space="preserve">
+    <value>파일을 확인하는 중…</value>
+  </data>
+  <data name="Ff_WrongFile" xml:space="preserve">
+    <value>예상한 ffmpeg 파일이 아닙니다(체크섬이 일치하지 않음). 다른 버전이거나 변조되었을 수 있어 MaxaVault는 이 파일을 사용하지 않습니다. “다운로드 페이지 열기” 단추로 다시 다운로드하세요.</value>
+  </data>
+  <data name="Fl_Title" xml:space="preserve">
+    <value>USB 메모리 암호화</value>
+  </data>
+  <data name="Fl_Head" xml:space="preserve">
+    <value>USB 메모리 전체 암호화</value>
+  </data>
+  <data name="Fl_Disk" xml:space="preserve">
+    <value>USB 메모리:</value>
+  </data>
+  <data name="Fl_Refresh" xml:space="preserve">
+    <value>새로 고침</value>
+  </data>
+  <data name="Fl_NoDisk" xml:space="preserve">
+    <value>USB 메모리나 메모리 카드를 찾을 수 없습니다. 연결한 후 “새로 고침”을 누르세요. 내장 디스크와 시스템 디스크는 절대 표시되지 않습니다.</value>
+  </data>
+  <data name="Fl_Portable" xml:space="preserve">
+    <value>휴대용 MaxaVault가 든 작은 비암호화 파티션 만들기</value>
+  </data>
+  <data name="Help_FlPortable" xml:space="preserve">
+    <value>예 – 이 설치본에서 복사한 MaxaVault(같은 버전, 인터넷 불필요)가 든 작은 비암호화 파티션(약 320MB)과 나머지를 위한 암호화 파티션이 만들어집니다. 어느 컴퓨터에서나 열 수 있어 편리하지만 MaxaVault로 암호화되었다는 사실이 드러납니다. 아니요 – USB 메모리 전체가 암호화되고 MaxaVault의 눈에 보이는 흔적이 남지 않습니다(열려면 컴퓨터에 MaxaVault가 필요함).</value>
+  </data>
+  <data name="Fl_Quick" xml:space="preserve">
+    <value>빠르게(이전 데이터를 지우지 않음)</value>
+  </data>
+  <data name="Help_FlQuick" xml:space="preserve">
+    <value>꺼짐(권장): 먼저 USB 메모리 전체를 임의 데이터로 채웁니다. 이전 파일이 파괴되며 얼마나 사용 중인지 아무도 알 수 없습니다. 느립니다(GB당 약 1~2분). 켜짐: 처음과 끝만 기록합니다. 빠르지만 덮어쓸 때까지 사용하지 않는 공간에서 이전 내용을 읽을 수 있습니다.</value>
+  </data>
+  <data name="Fl_Start" xml:space="preserve">
+    <value>USB 메모리 암호화</value>
+  </data>
+  <data name="Fl_Confirm" xml:space="preserve">
+    <value>{0}의 모든 내용이 삭제됩니다. 되돌릴 수 없습니다. 계속할까요?</value>
+  </data>
+  <data name="Fl_Stage_partition" xml:space="preserve">
+    <value>파티션을 만드는 중…</value>
+  </data>
+  <data name="Fl_Stage_copy" xml:space="preserve">
+    <value>휴대용 MaxaVault를 복사하는 중…</value>
+  </data>
+  <data name="Fl_Stage_fill" xml:space="preserve">
+    <value>암호화하는 중(임의 데이터로 채우는 중)…</value>
+  </data>
+  <data name="Fl_Stage_format" xml:space="preserve">
+    <value>암호화된 부분을 포맷하는 중…</value>
+  </data>
+  <data name="Fl_Done" xml:space="preserve">
+    <value>USB 메모리가 암호화되었습니다. “열기” → “USB 메모리…”로 여세요.</value>
+  </data>
+  <data name="Fl_DonePortable" xml:space="preserve">
+    <value>USB 메모리가 암호화되었습니다. 작은 파티션에 휴대용 MaxaVault가 있습니다. 암호화된 부분은 “열기” → “USB 메모리…”로 여세요.</value>
+  </data>
+  <data name="Fl_Failed" xml:space="preserve">
+    <value>USB 메모리를 암호화할 수 없습니다.</value>
+  </data>
+  <data name="Fl_Whole" xml:space="preserve">
+    <value>USB 메모리 전체</value>
+  </data>
+  <data name="Fl_PartitionN" xml:space="preserve">
+    <value>파티션 {0}({1})</value>
+  </data>
+  <data name="Fl_NoneToOpen" xml:space="preserve">
+    <value>암호화된 부분이 있는 USB 메모리를 찾지 못했습니다.</value>
+  </data>
+  <data name="Fl_UpdatePortable" xml:space="preserve">
+    <value>USB 메모리의 휴대용 MaxaVault({0})가 현재 버전({1})보다 오래되었습니다. USB 메모리의 휴대용 버전을 업데이트할까요?</value>
+  </data>
+  <data name="Fl_Updated" xml:space="preserve">
+    <value>USB 메모리의 휴대용 버전을 업데이트했습니다.</value>
+  </data>
+  <data name="Fl_UpdateFailed" xml:space="preserve">
+    <value>휴대용 버전을 업데이트할 수 없습니다.</value>
+  </data>
+  <data name="Item_Flash" xml:space="preserve">
+    <value>USB 메모리({0})</value>
+  </data>
+  <data name="Btn_Flash" xml:space="preserve">
+    <value>USB 메모리…</value>
+  </data>
+  <data name="Kind_Flash" xml:space="preserve">
+    <value>USB 메모리 전체</value>
+  </data>
+  <data name="Help_KindFlash" xml:space="preserve">
+    <value>USB 메모리나 메모리 카드 전체를 암호화합니다(안의 모든 내용이 삭제됨). 휴대용 MaxaVault가 든 작은 비암호화 파티션을 만들지 선택할 수 있습니다. 다른 컨테이너처럼 “열기” → “USB 메모리…”로 열리며 VeraCrypt로도 열 수 있습니다.</value>
+  </data>
+  <data name="Fl_HiddenPercent" xml:space="preserve">
+    <value>숨김 컨테이너 크기(암호화된 부분에서 차지하는 비율):</value>
+  </data>
+  <data name="Fl_Stage_recovery" xml:space="preserve">
+    <value>복구 키를 기록하는 중…</value>
+  </data>
+  <data name="Fl_Stage_decoy" xml:space="preserve">
+    <value>외부 영역을 보호 상태로 여는 중…</value>
+  </data>
+  <data name="Pw_Stats2" xml:space="preserve">
+    <value>{0}자 · {1}</value>
+  </data>
+  <data name="Pw_CrackHead" xml:space="preserve">
+    <value>뚫는 데 걸리는 시간(평균, 대략):</value>
+  </data>
+  <data name="Pw_CrackOneGpu" xml:space="preserve">
+    <value>그래픽 카드 1개 – {0}</value>
+  </data>
+  <data name="Pw_CrackFarm" xml:space="preserve">
+    <value>그래픽 카드 1000개 – {0}</value>
+  </data>
+  <data name="Pw_CrackState" xml:space="preserve">
+    <value>막대한 자원을 가진 국가 – {0}</value>
+  </data>
+  <data name="Pw_KeyfileNote" xml:space="preserve">
+    <value>키 파일을 사용하면 암호를 뚫는 것이 사실상 불가능합니다. 단, 키 파일을 컨테이너와 따로 보관해야 합니다.</value>
+  </data>
+  <data name="Pw_Approx" xml:space="preserve">
+    <value>추정값은 대략적입니다. 입력하는 내용은 저장되지 않습니다.</value>
+  </data>
+  <data name="Zx_StraightRows" xml:space="preserve">
+    <value>일렬로 이어진 키는 추측하기 쉽습니다.</value>
+  </data>
+  <data name="Zx_ShortKeyboard" xml:space="preserve">
+    <value>짧은 키보드 패턴은 추측하기 쉽습니다.</value>
+  </data>
+  <data name="Zx_LongerKeyboard" xml:space="preserve">
+    <value>방향이 더 많이 바뀌는 더 긴 키보드 패턴을 사용하세요.</value>
+  </data>
+  <data name="Zx_RepeatsPattern" xml:space="preserve">
+    <value>“abcabcabc” 같은 반복은 “abc”보다 조금 더 추측하기 어려울 뿐입니다.</value>
+  </data>
+  <data name="Zx_RepeatsChar" xml:space="preserve">
+    <value>“aaa” 같은 반복은 추측하기 쉽습니다.</value>
+  </data>
+  <data name="Zx_AvoidRepeats" xml:space="preserve">
+    <value>반복되는 단어와 문자를 피하세요.</value>
+  </data>
+  <data name="Zx_Sequences" xml:space="preserve">
+    <value>abc나 6543 같은 연속된 문자는 추측하기 쉽습니다.</value>
+  </data>
+  <data name="Zx_AvoidSequences" xml:space="preserve">
+    <value>연속된 문자를 피하세요.</value>
+  </data>
+  <data name="Zx_RecentYears" xml:space="preserve">
+    <value>최근 연도는 추측하기 쉽습니다.</value>
+  </data>
+  <data name="Zx_AvoidRecentYears" xml:space="preserve">
+    <value>최근 연도를 피하세요.</value>
+  </data>
+  <data name="Zx_AvoidYearsYou" xml:space="preserve">
+    <value>자신과 관련된 연도를 피하세요.</value>
+  </data>
+  <data name="Zx_AvoidDates" xml:space="preserve">
+    <value>자신과 관련된 날짜와 연도를 피하세요.</value>
+  </data>
+  <data name="Zx_Dates" xml:space="preserve">
+    <value>날짜는 추측하기 쉬운 경우가 많습니다.</value>
+  </data>
+  <data name="Zx_Top10" xml:space="preserve">
+    <value>가장 흔한 암호 10개 중 하나입니다.</value>
+  </data>
+  <data name="Zx_Top100" xml:space="preserve">
+    <value>가장 흔한 암호 100개 중 하나입니다.</value>
+  </data>
+  <data name="Zx_VeryCommon" xml:space="preserve">
+    <value>매우 흔한 암호입니다.</value>
+  </data>
+  <data name="Zx_SimilarCommon" xml:space="preserve">
+    <value>자주 사용되는 암호와 비슷합니다.</value>
+  </data>
+  <data name="Zx_SingleWord" xml:space="preserve">
+    <value>단어 하나는 추측하기 쉽습니다.</value>
+  </data>
+  <data name="Zx_NamesAlone" xml:space="preserve">
+    <value>이름이나 성만으로는 추측하기 쉽습니다.</value>
+  </data>
+  <data name="Zx_CommonNames" xml:space="preserve">
+    <value>흔한 이름과 성은 추측하기 쉽습니다.</value>
+  </data>
+  <data name="Zx_FewWords" xml:space="preserve">
+    <value>단어를 몇 개 사용하고 흔한 문구는 피하세요.</value>
+  </data>
+  <data name="Zx_NoNeedSymbols" xml:space="preserve">
+    <value>기호, 숫자, 대문자는 없어도 됩니다. 길이가 더 중요합니다.</value>
+  </data>
+  <data name="Zx_AddWords" xml:space="preserve">
+    <value>단어를 한두 개 더 추가하세요. 흔하지 않은 단어가 더 좋습니다.</value>
+  </data>
+  <data name="Zx_Capitalization" xml:space="preserve">
+    <value>대문자는 큰 도움이 되지 않습니다.</value>
+  </data>
+  <data name="Zx_AllUpper" xml:space="preserve">
+    <value>모두 대문자로 써도 모두 소문자로 쓴 것만큼 추측하기 쉽습니다.</value>
+  </data>
+  <data name="Zx_Reversed" xml:space="preserve">
+    <value>거꾸로 쓴 단어도 추측하기가 훨씬 어렵지는 않습니다.</value>
+  </data>
+  <data name="Zx_Substitutions" xml:space="preserve">
+    <value>“a” 대신 “@”를 쓰는 것처럼 예측 가능한 대체는 큰 도움이 되지 않습니다.</value>
+  </data>
+  <data name="Set_AutoUpdate" xml:space="preserve">
+    <value>자동 업데이트</value>
+  </data>
+  <data name="Help_AutoUpdate" xml:space="preserve">
+    <value>MaxaVault는 하루에 한 번 시작할 때 maxasoft.app에서 새 버전을 확인합니다. 프로그램의 이름과 버전만 전송되며 사용자나 컨테이너에 대한 정보는 전송되지 않습니다. 새 버전은 백그라운드에서 다운로드되고 디지털 서명을 확인한 다음, 모든 컨테이너를 닫고 MaxaVault를 종료할 때 설치됩니다. 컨테이너가 열려 있거나 패닉 후에는 절대 설치되지 않습니다. 이 컴퓨터에서 MaxaVault를 사용한다는 사실이 네트워크에 드러나지 않게 하려면 끄세요.</value>
+  </data>
+  <data name="Btn_CheckUpdate" xml:space="preserve">
+    <value>업데이트 확인</value>
+  </data>
+  <data name="Upd_Checking" xml:space="preserve">
+    <value>확인하는 중…</value>
+  </data>
+  <data name="Upd_UpToDate" xml:space="preserve">
+    <value>최신 버전입니다.</value>
+  </data>
+  <data name="Upd_Ready" xml:space="preserve">
+    <value>버전 {0}이(가) 준비되었습니다. 모든 컨테이너를 닫고 MaxaVault를 종료하면 설치됩니다.</value>
+  </data>
+  <data name="Upd_Available" xml:space="preserve">
+    <value>GitHub에서 버전 {0}을(를) 받을 수 있습니다.</value>
+  </data>
+  <data name="Upd_Failed" xml:space="preserve">
+    <value>확인하지 못했습니다. 나중에 다시 시도하세요.</value>
+  </data>
+</root>

@@ -5,6 +5,16 @@
         xmlns:c="clr-namespace:MaxaVault.App.Controls"
         Title="{l:T Fl_Title}" Width="580" SizeToContent="Height" MaxHeight="760" ResizeMode="NoResize"
         WindowStartupLocation="CenterOwner" ShowInTaskbar="False">
+    <Window.Resources>
+        <!-- Дългите надписи се пренасят, за да остане място за „?“. -->
+        <Style TargetType="CheckBox" BasedOn="{StaticResource {x:Type CheckBox}}">
+            <Setter Property="ContentTemplate">
+                <Setter.Value>
+                    <DataTemplate><TextBlock Text="{Binding}" TextWrapping="Wrap" MaxWidth="440"/></DataTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
     <!-- Б6: криптиране на цяла флашка (с или без малък некриптиран дял с преносимия MaxaVault). -->
     <ScrollViewer VerticalScrollBarVisibility="Auto">
     <StackPanel Margin="16">
@@ -42,8 +52,8 @@
         </StackPanel>
         <StackPanel x:Name="HiddenPanel" Visibility="Collapsed" Margin="16,0,0,8">
             <StackPanel Orientation="Horizontal" Margin="0,0,0,6">
-                <TextBlock Text="{l:T Fl_HiddenPercent}" VerticalAlignment="Center" Margin="0,0,8,0"/>
-                <ComboBox x:Name="HiddenPercentBox" Width="80" SelectedIndex="2">
+                <TextBlock Text="{l:T Fl_HiddenPercent}" VerticalAlignment="Center" Margin="0,0,8,0" TextWrapping="Wrap" MaxWidth="370"/>
+                <ComboBox x:Name="HiddenPercentBox" Width="92" SelectedIndex="2">
                     <ComboBoxItem Content="20 %" Tag="20"/>
                     <ComboBoxItem Content="30 %" Tag="30"/>
                     <ComboBoxItem Content="40 %" Tag="40"/>

@@ -1,0 +1,1063 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Английски текстове (по подразбиране). Всеки ключ трябва да има превод в Strings.bg.resx. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>MaxaVault</value>
+  </data>
+  <data name="Menu_Settings" xml:space="preserve">
+    <value>Beállítások</value>
+  </data>
+  <data name="Menu_Help" xml:space="preserve">
+    <value>Súgó</value>
+  </data>
+  <data name="Menu_RemoveFromList" xml:space="preserve">
+    <value>Eltávolítás a listáról</value>
+  </data>
+  <data name="Btn_Open" xml:space="preserve">
+    <value>Megnyitás</value>
+  </data>
+  <data name="Btn_Close" xml:space="preserve">
+    <value>Bezárás</value>
+  </data>
+  <data name="Btn_NewContainer" xml:space="preserve">
+    <value>Új tároló</value>
+  </data>
+  <data name="Btn_Panic" xml:space="preserve">
+    <value>PÁNIK</value>
+  </data>
+  <data name="Btn_Browse" xml:space="preserve">
+    <value>Tallózás…</value>
+  </data>
+  <data name="Btn_AddKeyfile" xml:space="preserve">
+    <value>Hozzáadás…</value>
+  </data>
+  <data name="Btn_Cancel" xml:space="preserve">
+    <value>Mégse</value>
+  </data>
+  <data name="Btn_Save" xml:space="preserve">
+    <value>Mentés</value>
+  </data>
+  <data name="List_Empty" xml:space="preserve">
+    <value>Nincsenek tárolók. Nyomja meg a „Megnyitás” gombot. A program bezárás után nem emlékszik a tárolókra.</value>
+  </data>
+  <data name="Lang_Label" xml:space="preserve">
+    <value>Nyelv:</value>
+  </data>
+  <data name="Status_Version" xml:space="preserve">
+    <value>Verzió: {0} {1}</value>
+  </data>
+  <data name="Kind_Closed" xml:space="preserve">
+    <value>Zárva</value>
+  </data>
+  <data name="Kind_Normal" xml:space="preserve">
+    <value>Nyitva</value>
+  </data>
+  <data name="Kind_Hidden" xml:space="preserve">
+    <value>Nyitva (rejtett)</value>
+  </data>
+  <data name="Err_NoDriver" xml:space="preserve">
+    <value>A titkosító illesztőprogram nem található. Telepítse újra a MaxaVaultot.</value>
+  </data>
+  <data name="Err_SettingsSave" xml:space="preserve">
+    <value>A beállításokat nem sikerült menteni.</value>
+  </data>
+  <data name="Ask_ForceClose" xml:space="preserve">
+    <value>A(z) {0} meghajtón megnyitott fájlok vagy programok vannak. Bezárja kényszerítve? A nem mentett módosítások elvesznek.</value>
+  </data>
+  <data name="Err_CloseFailed" xml:space="preserve">
+    <value>A tárolót nem sikerült bezárni (kód: {0}).</value>
+  </data>
+  <data name="Info_WizardLater" xml:space="preserve">
+    <value>Az új tároló varázslója a következő verzióban érkezik.</value>
+  </data>
+  <data name="Ask_CloseOnExit" xml:space="preserve">
+    <value>Vannak megnyitott tárolók ({0}).
+
+Igen – bezárás és kilépés.
+Nem – nyitva maradnak; a program ikonként a jobb alsó sarokban marad, hogy a Windows leállításakor bezárja őket.
+Mégse – vissza.</value>
+  </data>
+  <data name="Open_Title" xml:space="preserve">
+    <value>Tároló megnyitása</value>
+  </data>
+  <data name="Open_File" xml:space="preserve">
+    <value>Tároló (fájl):</value>
+  </data>
+  <data name="Open_Password" xml:space="preserve">
+    <value>Jelszó:</value>
+  </data>
+  <data name="Open_Keyfiles" xml:space="preserve">
+    <value>Kulcsfájlok (nem kötelező):</value>
+  </data>
+  <data name="Open_Letter" xml:space="preserve">
+    <value>Meghajtó betűjele:</value>
+  </data>
+  <data name="Open_ReadOnly" xml:space="preserve">
+    <value>Csak olvasható</value>
+  </data>
+  <data name="Open_Advanced" xml:space="preserve">
+    <value>Speciális</value>
+  </data>
+  <data name="Open_ProtectHidden" xml:space="preserve">
+    <value>A rejtett tároló védelme (rejtett jelszó):</value>
+  </data>
+  <data name="Open_Pim" xml:space="preserve">
+    <value>PIM (csak VeraCrypt-tárolókhoz):</value>
+  </data>
+  <data name="Open_Progress" xml:space="preserve">
+    <value>Megnyitás… (körülbelül 5 másodperc, rejtett tárolónál körülbelül 10)</value>
+  </data>
+  <data name="Filter_All" xml:space="preserve">
+    <value>Minden fájl</value>
+  </data>
+  <data name="Err_FileNotFound" xml:space="preserve">
+    <value>A fájl nem található.</value>
+  </data>
+  <data name="Err_NoLetter" xml:space="preserve">
+    <value>Nincs szabad meghajtóbetűjel.</value>
+  </data>
+  <data name="Err_BadPim" xml:space="preserve">
+    <value>A PIM csak egész szám lehet (0 vagy több).</value>
+  </data>
+  <data name="Err_EmptyPassword" xml:space="preserve">
+    <value>Adjon meg egy jelszót.</value>
+  </data>
+  <data name="Err_Keyfile" xml:space="preserve">
+    <value>A kulcsfájl nem olvasható.</value>
+  </data>
+  <data name="Err_WrongPassword" xml:space="preserve">
+    <value>Hibás jelszó vagy kulcsfájl – vagy a fájl nem tároló.</value>
+  </data>
+  <data name="Err_AlreadyMounted" xml:space="preserve">
+    <value>Ez a tároló már nyitva van.</value>
+  </data>
+  <data name="Err_LetterInUse" xml:space="preserve">
+    <value>A betűjel foglalt. Válasszon másikat.</value>
+  </data>
+  <data name="Err_FileInUse" xml:space="preserve">
+    <value>A fájlt egy másik program használja.</value>
+  </data>
+  <data name="Err_DriverLoad" xml:space="preserve">
+    <value>A titkosító illesztőprogramot nem sikerült betölteni ({0}). A tárolók nem nyithatók meg.</value>
+  </data>
+  <data name="Err_DriverVersion" xml:space="preserve">
+    <value>A titkosító illesztőprogram verziója nem támogatott. Telepítse újra a MaxaVaultot.</value>
+  </data>
+  <data name="Err_MountFailed" xml:space="preserve">
+    <value>A tárolót nem sikerült megnyitni.</value>
+  </data>
+  <data name="Help_Panic" xml:space="preserve">
+    <value>1) Menti és bezárja a tároló fájljait az Excelben és a Wordben (legfeljebb 5 mp; más programoknál Ctrl+S kísérlet). 2) Kényszerítve bezárja azokat a programokat, amelyek még a tároló fájljait használják. 3) Bezárja az összes tárolót. 4) Törli az Office ideiglenes másolatait és nyomait, kiüríti a Lomtárat és törli a vágólapot. A mentés kikapcsolható itt: Beállítások → Pánik – ekkor minden azonnal történik.</value>
+  </data>
+  <data name="Help_OpenFile" xml:space="preserve">
+    <value>A tároló fájlja. A program bezárás után nem emlékszik rá, és nem veszi fel a Windows „Legutóbbi” listájára.</value>
+  </data>
+  <data name="Help_Password" xml:space="preserve">
+    <value>A tároló jelszava. Ha a rejtett tároló jelszavát adja meg, a rejtett nyílik meg. A program nem jegyzi meg a jelszót, és a megnyitás után azonnal törli a memóriából.</value>
+  </data>
+  <data name="Help_Keyfiles" xml:space="preserve">
+    <value>Ha a tároló kulcsfájllal készült, válassza ki ugyanazt a fájlt (pl. egy fényképet). Enélkül a tároló nem nyílik meg. Dupla kattintással eltávolíthat egy fájlt a listáról. Kockázat: ha a kulcsfájl megváltozik vagy elvész, a tároló nem nyitható meg.</value>
+  </data>
+  <data name="Help_Letter" xml:space="preserve">
+    <value>A tároló ezzel a betűjellel, meghajtóként jelenik meg az „Ez a gép” alatt.</value>
+  </data>
+  <data name="Help_ReadOnly" xml:space="preserve">
+    <value>A fájlok megtekinthetők, de nem módosíthatók. Hasznos, ha csak ellenőrizni szeretne valamit.</value>
+  </data>
+  <data name="Help_ProtectHidden" xml:space="preserve">
+    <value>Ha a külső részt (a csalit) nyitja meg, és írni fog bele, adja meg a rejtett tároló jelszavát is, hogy az írás ne írja felül a rejtett fájlokat. Ha valaki figyeli, ne adja meg – ilyenkor egyszerűen ne írjon a külső részbe.</value>
+  </data>
+  <data name="Help_Pim" xml:space="preserve">
+    <value>MaxaVault-tárolóknál hagyja üresen. VeraCrypttel PIM nélkül létrehozott tárolónál írjon be 0-t; ha van PIM-je, annak számát.</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Beállítások</value>
+  </data>
+  <data name="Tab_General" xml:space="preserve">
+    <value>Általános</value>
+  </data>
+  <data name="Tab_Panic" xml:space="preserve">
+    <value>Pánik</value>
+  </data>
+  <data name="Tab_Blur" xml:space="preserve">
+    <value>Elhomályosítás</value>
+  </data>
+  <data name="Tab_Autosave" xml:space="preserve">
+    <value>Automatikus mentés</value>
+  </data>
+  <data name="Tab_Security" xml:space="preserve">
+    <value>Biztonság</value>
+  </data>
+  <data name="Set_Language" xml:space="preserve">
+    <value>A program nyelve:</value>
+  </data>
+  <data name="Help_Language" xml:space="preserve">
+    <value>A nyelv azonnal megváltozik, újraindítás nélkül.</value>
+  </data>
+  <data name="Set_CloseOnSleep" xml:space="preserve">
+    <value>Tárolók bezárása alvó állapotnál és hibernáláskor</value>
+  </data>
+  <data name="Help_CloseOnSleep" xml:space="preserve">
+    <value>A tárolók bezáródnak, amikor a számítógép alvó állapotba kerül. Biztonságosabb (ha valaki elviszi a laptopot), de ébresztés után újra meg kell nyitnia őket. A nem mentett módosítások elvesznek.</value>
+  </data>
+  <data name="Set_AlwaysCloseOnShutdown" xml:space="preserve">
+    <value>A tárolók mindig bezáródnak a Windows leállításakor vagy újraindításakor.</value>
+  </data>
+  <data name="Set_SaveOnPanic" xml:space="preserve">
+    <value>A tároló fájljainak mentése pánik előtt</value>
+  </data>
+  <data name="Help_SaveOnPanic" xml:space="preserve">
+    <value>Pánik esetén a program először menti a tároló megnyitott fájljait (Excel és Word – megbízhatóan, más programok – kísérlet) legfeljebb 5 másodpercig, majd bezár. Ha ki van kapcsolva, a pánik mentés nélkül azonnal bezár.</value>
+  </data>
+  <data name="Set_PanicHotkey" xml:space="preserve">
+    <value>Pánik gyorsbillentyűje:</value>
+  </data>
+  <data name="Help_Hotkey" xml:space="preserve">
+    <value>Kattintson a mezőbe, és nyomja le a kombinációt (Ctrl, Alt vagy Win billentyűvel). A Delete törli. Ha a kombinációt más program használja, figyelmeztetést kap.</value>
+  </data>
+  <data name="Set_SecureWipe" xml:space="preserve">
+    <value>Biztonságos törlés a Lomtár ürítésekor</value>
+  </data>
+  <data name="Help_SecureWipe" xml:space="preserve">
+    <value>A Lomtárban lévő fájlokat a program törlés előtt felülírja. Lassabb. SSD-n a biztonságos törlés nem garantált.</value>
+  </data>
+  <data name="Set_BlurHotkey" xml:space="preserve">
+    <value>Elhomályosítás gyorsbillentyűje:</value>
+  </data>
+  <data name="Help_Blur" xml:space="preserve">
+    <value>Csak a tároló fájljait tartalmazó ablakokat homályosítja el – pl. ha valaki Ön mögött áll. Ugyanaz a kombináció újra élessé teszi őket.</value>
+  </data>
+  <data name="Set_BlurInfo" xml:space="preserve">
+    <value>Lebegő gomb: egy kattintás elhomályosít/élesít, dupla kattintás – pánik.</value>
+  </data>
+  <data name="Set_Autosave" xml:space="preserve">
+    <value>A tároló fájljainak automatikus mentése</value>
+  </data>
+  <data name="Help_Autosave" xml:space="preserve">
+    <value>A program a tároló megnyitott fájljait a tárolóban lévő helyükre menti. Minden fájl utolsó 3 verziója megmarad. Ha éppen egy cellába ír, vár. Az új, még soha nem mentett fájlokat nem menti automatikusan.</value>
+  </data>
+  <data name="Set_AutosaveInterval" xml:space="preserve">
+    <value>Időköz:</value>
+  </data>
+  <data name="Set_Minutes" xml:space="preserve">
+    <value>perc</value>
+  </data>
+  <data name="Set_DisableAutoRecover" xml:space="preserve">
+    <value>Az Office automatikus helyreállításának kikapcsolása, amíg egy tároló nyitva van</value>
+  </data>
+  <data name="Help_AutoRecover" xml:space="preserve">
+    <value>Az Excel és a Word automatikus helyreállítása a tárolón kívül, a C: meghajtón őriz másolatokat a fájlokról. Csak addig van kikapcsolva, amíg egy tároló nyitva van, utána visszaáll. Helyette a MaxaVault automatikus mentése működik.</value>
+  </data>
+  <data name="Set_ClearPagefile" xml:space="preserve">
+    <value>A lapozófájl törlése a Windows leállításakor</value>
+  </data>
+  <data name="Help_Pagefile" xml:space="preserve">
+    <value>A Windows néha a memória egyes részeit (a megnyitott fájlokat is) a lemezen lévő lapozófájlba írja. Ezzel a beállítással a rendszer leállításkor törli azt. A leállítás lassabb lesz (akár néhány perc).</value>
+  </data>
+  <data name="Set_CleanTraces" xml:space="preserve">
+    <value>A tároló nyomainak eltávolítása a Windowsból</value>
+  </data>
+  <data name="Help_CleanTraces" xml:space="preserve">
+    <value>Eltávolítja a tároló betűjelére és fájljaira vonatkozó bejegyzéseket: a Windows és az Office legutóbbi elemei, ugrólisták, Megnyitás/Mentés ablakok, címsor, shellbags (megnyitott mappák), Prefetch, Mount Manager-bejegyzések. Tisztít, amíg a tároló nyitva van, bezárás után és kilépéskor. A többi fájlhoz és bejegyzéshez nem nyúl. Miniatűrök: amíg egy tároló nyitva van, a Windows nem tárolja őket a gyorsítótárában (megjelennek, de nem maradnak meg); bezárás után a teljes miniatűr- és ikongyorsítótár törlődik (a Windows újra létrehozza; a zárolt fájlok a Windows következő indításakor törlődnek).</value>
+  </data>
+  <data name="Set_NoMemory" xml:space="preserve">
+    <value>A program nem jegyzi meg a jelszavakat, tárolókat és fájlokat, és nem vezet naplót. Csak ezeket a beállításokat tárolja.</value>
+  </data>
+  <data name="Err_SameHotkey" xml:space="preserve">
+    <value>A pánik és az elhomályosítás gyorsbillentyűjének különböznie kell.</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>Súgó és információ</value>
+  </data>
+  <data name="About_Help" xml:space="preserve">
+    <value>Válasszon ki egy tárolót, és nyomja meg a „Megnyitás” gombot – meghajtóként jelenik meg. A „Bezárás” újra lezárja. A piros PÁNIK gomb egyszerre mindent bezár. Minden beállításnál van egy (?) magyarázattal.</value>
+  </data>
+  <data name="About_EngineTitle" xml:space="preserve">
+    <value>Motor és licenc</value>
+  </data>
+  <data name="About_Donate" xml:space="preserve">
+    <value>A MaxaVault támogatása</value>
+  </data>
+  <data name="About_DonateSoon" xml:space="preserve">
+    <value> (hamarosan)</value>
+  </data>
+  <data name="Warn_HotkeyBusy" xml:space="preserve">
+    <value>A(z) {0} gyorsbillentyűt egy másik program használja, ezért a MaxaVaultban nem működik. Válasszon másik kombinációt itt: Beállítások → Pánik.</value>
+  </data>
+  <data name="Set_EmptyBin" xml:space="preserve">
+    <value>A Lomtár ürítése pánik esetén</value>
+  </data>
+  <data name="Help_EmptyBin" xml:space="preserve">
+    <value>Pánik esetén a Windows Lomtára kiürül (minden meghajtón) – törölt fájlok vagy másolatok lehetnek benne a tárolóból. Figyelem: a Lomtárban lévő minden más is törlődik.</value>
+  </data>
+  <data name="Traces_Title" xml:space="preserve">
+    <value>A tároló nyomai a Windowsban</value>
+  </data>
+  <data name="Traces_Clean" xml:space="preserve">
+    <value>Tisztítás</value>
+  </data>
+  <data name="Traces_ColKind" xml:space="preserve">
+    <value>Típus</value>
+  </data>
+  <data name="Traces_ColWhat" xml:space="preserve">
+    <value>Mi</value>
+  </data>
+  <data name="Traces_ColWhere" xml:space="preserve">
+    <value>Hol</value>
+  </data>
+  <data name="Traces_Scanning" xml:space="preserve">
+    <value>Keresés…</value>
+  </data>
+  <data name="Traces_Info" xml:space="preserve">
+    <value>Nyomok keresése ezekhez a tárolóbetűjelekhez: {0}. Semmi sem törlődik, amíg meg nem nyomja a „Tisztítás” gombot. A többi fájlhoz és bejegyzéshez a program nem nyúl.</value>
+  </data>
+  <data name="Traces_None" xml:space="preserve">
+    <value>Nem találhatók nyomok.</value>
+  </data>
+  <data name="Traces_Found" xml:space="preserve">
+    <value>Tisztítandó találatok: {0}.</value>
+  </data>
+  <data name="Traces_FoundInfo" xml:space="preserve">
+    <value>Csak tájékoztatásul: {0} (ismeretlen program ugrólistája – a bejegyzést kézzel távolítsa el: kattintson jobb gombbal a programra a tálcán).</value>
+  </data>
+  <data name="Traces_Done" xml:space="preserve">
+    <value>Megtisztítva: {0}. Sikertelen: {1}.</value>
+  </data>
+  <data name="Set_ShowTraces" xml:space="preserve">
+    <value>Nyomok megjelenítése…</value>
+  </data>
+  <data name="Help_ShowTraces" xml:space="preserve">
+    <value>Megmutatja, milyen tárolónyomok vannak most a Windowsban – a korábbi munkamenetekből is. Először csak egy lista; a törlés a „Tisztítás” megnyomása után történik.</value>
+  </data>
+  <data name="Tray_Show" xml:space="preserve">
+    <value>Megjelenítés</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Az összes tároló bezárása és kilépés</value>
+  </data>
+  <data name="Wiz_Title" xml:space="preserve">
+    <value>Új tároló</value>
+  </data>
+  <data name="Wiz_Back" xml:space="preserve">
+    <value>Vissza</value>
+  </data>
+  <data name="Wiz_Next" xml:space="preserve">
+    <value>Tovább</value>
+  </data>
+  <data name="Wiz_Create" xml:space="preserve">
+    <value>Létrehozás</value>
+  </data>
+  <data name="Wiz_Step" xml:space="preserve">
+    <value>{0}. lépés, összesen: {1}</value>
+  </data>
+  <data name="Wiz_P1" xml:space="preserve">
+    <value>Milyen tároló legyen?</value>
+  </data>
+  <data name="Kind_Normal_File" xml:space="preserve">
+    <value>Közönséges fájl</value>
+  </data>
+  <data name="Kind_Game" xml:space="preserve">
+    <value>Játékadatnak álcázva</value>
+  </data>
+  <data name="Kind_Vhd" xml:space="preserve">
+    <value>Virtuális lemezképnek álcázva</value>
+  </data>
+  <data name="Kind_Archive" xml:space="preserve">
+    <value>Archívumnak álcázva</value>
+  </data>
+  <data name="Kind_Movie" xml:space="preserve">
+    <value>Filmes tároló</value>
+  </data>
+  <data name="Help_KindNormal" xml:space="preserve">
+    <value>Közönséges titkosított fájl semleges névvel (pl. backup.dat). Mikor érdemes: mindennapi személyes fájlokhoz a saját számítógépén. Minden titkosítva van benne, de a fájl véletlenszerű adatnak látszik – egy szakértő sejtheti, hogy tároló. A leggyorsabb és legegyszerűbb fajta.</value>
+  </data>
+  <data name="Help_KindMovie" xml:space="preserve">
+    <value>Olyan fájl, amely bármely lejátszóban valódi filmként játszható le, de a MaxaVaulttal és a jelszóval tárolóként nyílik meg. Mikor érdemes: ha a fájlnak alaposabb vizsgálatot is ki kell állnia – tényleg lejátszható. Egy valódi filmet választ – az eredeti érintetlen marad, új .mp4 fájl készül (a névnek .mp4-re kell végződnie). Ha a filmet újra kell kódolni, a létrehozás egy óráig vagy tovább is tarthat. Maga a film a csali, ezért nem kerül bele külön rejtett tároló. Figyelem: ha egy másik program (szerkesztő, átalakító) újraírja a filmet, a tároló elvész. Ha valaha magával a VeraCrypttel nyitja meg, válassza az SHA-512-t és az 1415-ös PIM-et – különben a VeraCrypt minden algoritmust kipróbál, és a megnyitás sok percig tart.</value>
+  </data>
+  <data name="Wiz_P4Film" xml:space="preserve">
+    <value>A filmben lévő tároló jelszava</value>
+  </data>
+  <data name="Film_Source" xml:space="preserve">
+    <value>Film:</value>
+  </data>
+  <data name="Help_FilmSource" xml:space="preserve">
+    <value>Válasszon egy valódi filmet (MP4, MKV, AVI, MOV, WMV és más – H.265/HEVC, AV1, 10 bites is). Az eredeti nem változik. ffmpeg szükséges (az első alkalommal, az Ön beleegyezésével töltődik le). Ön választja ki, hogy a film újrakódolva legyen, vagy megőrizze a minőségét. A feliratok, fejezetek és címadatok nem kerülnek át. Az új fájl megkapja az eredeti film dátumait.</value>
+  </data>
+  <data name="Film_Filter" xml:space="preserve">
+    <value>Filmek</value>
+  </data>
+  <data name="Film_Probing" xml:space="preserve">
+    <value>A film beolvasása…</value>
+  </data>
+  <data name="Film_Info" xml:space="preserve">
+    <value>Hossz: {0}, kép: {1}, méret: {2}</value>
+  </data>
+  <data name="Film_ErrProbe" xml:space="preserve">
+    <value>Ez a fájl nem olvasható filmként.</value>
+  </data>
+  <data name="Film_ErrNoSource" xml:space="preserve">
+    <value>Válasszon egy filmet.</value>
+  </data>
+  <data name="Film_ErrSameFile" xml:space="preserve">
+    <value>Az új fájlnak különböznie kell az eredeti filmtől.</value>
+  </data>
+  <data name="Film_ContainerSize" xml:space="preserve">
+    <value>A tároló mérete:</value>
+  </data>
+  <data name="Help_FilmContainerSize" xml:space="preserve">
+    <value>Mennyi hely van a filmben a fájljainak.</value>
+  </data>
+  <data name="Film_TotalSize" xml:space="preserve">
+    <value>A fájl teljes mérete:</value>
+  </data>
+  <data name="Help_FilmTotalSize" xml:space="preserve">
+    <value>Mekkora legyen a kész fájl (a program pontosan ekkorára készíti). A leghihetőbb nagyjából az eredeti mérete. Ami a tároló után marad, az a filmé – ha nem elég, a film alacsonyabb bitrátával lesz újrakódolva.</value>
+  </data>
+  <data name="Film_PlanCopy" xml:space="preserve">
+    <value>A filmre {0} marad. A film újrakódolás nélkül elfér – a minőség nem változik.</value>
+  </data>
+  <data name="Film_PlanTranscode" xml:space="preserve">
+    <value>A filmre {0} marad. A film újra lesz kódolva: a videó körülbelül {1} kbit/s (ennél a felbontásnál legalább {2} kbit/s ajánlott).</value>
+  </data>
+  <data name="Film_WarnImpossible" xml:space="preserve">
+    <value>Nem marad elég hely a filmnek. Legyen kisebb a tároló vagy nagyobb a teljes méret.</value>
+  </data>
+  <data name="Film_WarnLowQuality" xml:space="preserve">
+    <value>Figyelem: a bitráta alacsony – a film rosszul fog kinézni, ami gyanús lehet.</value>
+  </data>
+  <data name="Film_WarnRatio" xml:space="preserve">
+    <value>Figyelem: a tároló a fájl nagy részét teszi ki (több mint 25 %). Egy szakértő MP4-elemzővel könnyebben észreveszi az eltérést. Legfeljebb 20 % ajánlott.</value>
+  </data>
+  <data name="Film_ErrImpossible" xml:space="preserve">
+    <value>Ezek a méretek nem működnek – lásd a fenti megjegyzést.</value>
+  </data>
+  <data name="Film_AskContinue" xml:space="preserve">
+    <value>Folytatja mindenképpen?</value>
+  </data>
+  <data name="Film_StageTranscode" xml:space="preserve">
+    <value>A film újrakódolása: {0} %, még körülbelül {1}. A "Mégse" gombbal leállíthatja.</value>
+  </data>
+  <data name="Film_StageRemux" xml:space="preserve">
+    <value>A film áthelyezése MP4-be (újrakódolás nélkül): {0} %, még körülbelül {1}. A "Mégse" gombbal leállíthatja.</value>
+  </data>
+  <data name="Film_ErrNoFfmpeg" xml:space="preserve">
+    <value>Az ffmpeg hiányzik vagy sérült – válassza ki újra a filmet a letöltéséhez.</value>
+  </data>
+  <data name="Film_Done" xml:space="preserve">
+    <value>A filmes tároló elkészült. Lejátszóban közönséges filmként játszható le, a MaxaVaultban pedig a jelszóval nyílik meg.</value>
+  </data>
+  <data name="Wiz_WithHidden" xml:space="preserve">
+    <value>Rejtett tárolóval a belsejében (csali + valódi fájlok)</value>
+  </data>
+  <data name="Help_Hidden" xml:space="preserve">
+    <value>A tárolónak két jelszava van. Az első a külső részt nyitja meg – egy csalit hihető személyes fájlokkal, amelyet kényszer hatására megmutathat. A második a valódi fájlokat tartalmazó rejtett tárolót nyitja meg. Senki sem tudja bizonyítani, hogy a rejtett létezik. Mikor érdemes: ha valaki jelszó felfedésére kényszerítheti. Kockázat: ha a rejtett tároló védelme nélkül ír a külső részbe, felülírhatja a rejtett fájlokat.</value>
+  </data>
+  <data name="Wiz_HiddenNote" xml:space="preserve">
+    <value>Figyelem: a külső részbe írás felülírhatja a rejtett fájlokat, ha nincs bekapcsolva a védelem. Ezért a létrehozás után a program védelemmel nyitja meg a külső részt – ekkor adja hozzá a csalit. Később csak védelemmel írjon a külső részbe („Megnyitás” → „Speciális”).</value>
+  </data>
+  <data name="Wiz_P2" xml:space="preserve">
+    <value>Hová és milyen néven?</value>
+  </data>
+  <data name="Wiz_File" xml:space="preserve">
+    <value>A tároló fájlja:</value>
+  </data>
+  <data name="Help_WizFile" xml:space="preserve">
+    <value>Válasszon semleges nevet, olyan szavak nélkül, mint a „titkos” vagy a „titkosított”. Meglévő fájlt a program soha nem ír felül.</value>
+  </data>
+  <data name="Wiz_NameIdeas" xml:space="preserve">
+    <value>Névötletek:</value>
+  </data>
+  <data name="Wiz_FreeSpace" xml:space="preserve">
+    <value>Szabad hely itt: {0} – {1}</value>
+  </data>
+  <data name="Wiz_P3" xml:space="preserve">
+    <value>Mekkora legyen?</value>
+  </data>
+  <data name="Wiz_Size" xml:space="preserve">
+    <value>A tároló mérete:</value>
+  </data>
+  <data name="Help_Size" xml:space="preserve">
+    <value>A teljes méret azonnal lefoglalódik a lemezen. A program nem kerek méretet állít be (legfeljebb ±3 %), hogy ne árulja el a tárolót. Nagy tároló létrehozása időbe telik – a fájl véletlenszerű adatokkal töltődik fel.</value>
+  </data>
+  <data name="Wiz_HiddenSize" xml:space="preserve">
+    <value>A rejtett tároló mérete:</value>
+  </data>
+  <data name="Help_HiddenSize" xml:space="preserve">
+    <value>A rejtett a tároló végén van. Legfeljebb a méret 70 %-a, hogy maradjon hely a csalinak.</value>
+  </data>
+  <data name="Wiz_NaturalNote" xml:space="preserve">
+    <value>Legalább 10 MB. A pontos méret kissé eltér majd (természetes, nem kerek).</value>
+  </data>
+  <data name="Wiz_P4" xml:space="preserve">
+    <value>Jelszó</value>
+  </data>
+  <data name="Wiz_P4Outer" xml:space="preserve">
+    <value>A külső rész (csali) jelszava</value>
+  </data>
+  <data name="Wiz_Confirm" xml:space="preserve">
+    <value>Ismételje meg a jelszót:</value>
+  </data>
+  <data name="Help_NewPassword" xml:space="preserve">
+    <value>Ajánlott: legalább 20 karakter, pl. egy mondat számjegyekkel. Az elfelejtett jelszó NEM állítható helyre – kivéve az utolsó lépésben kapott helyreállítási kulccsal.</value>
+  </data>
+  <data name="Wiz_P5" xml:space="preserve">
+    <value>A rejtett tároló jelszava</value>
+  </data>
+  <data name="Help_HiddenPassword" xml:space="preserve">
+    <value>Különbözzön a csali jelszavától. Ezt a jelszót soha senkinek ne árulja el.</value>
+  </data>
+  <data name="Wiz_HiddenPwNote" xml:space="preserve">
+    <value>Az előző lépés kulcsfájljai a rejtett tárolóra is érvényesek.</value>
+  </data>
+  <data name="Wiz_P6" xml:space="preserve">
+    <value>Helyreállítási kulcs</value>
+  </data>
+  <data name="Wiz_MakeRecovery" xml:space="preserve">
+    <value>Helyreállítási kulcs létrehozása (ajánlott)</value>
+  </data>
+  <data name="Help_Recovery" xml:space="preserve">
+    <value>Ha elfelejti a jelszót, ezzel a kulccsal újat állíthat be. A kulcs magában a tárolóban van, és jelszócsere után is érvényes marad. Írja fel papírra – ne a számítógépre. Kockázat: aki megtalálja a papírt és a tárolót, bejut.</value>
+  </data>
+  <data name="Wiz_RecoveryMain" xml:space="preserve">
+    <value>Helyreállítási kulcs – írja fel papírra:</value>
+  </data>
+  <data name="Wiz_RecoveryOuter" xml:space="preserve">
+    <value>Kulcs a külső részhez (csali):</value>
+  </data>
+  <data name="Wiz_RecoveryHidden" xml:space="preserve">
+    <value>Kulcs a rejtett tárolóhoz (őrizze külön):</value>
+  </data>
+  <data name="Wiz_Written" xml:space="preserve">
+    <value>Felírtam papírra a kulcso(ka)t</value>
+  </data>
+  <data name="Wiz_OpenDecoy" xml:space="preserve">
+    <value>Létrehozás után a külső rész megnyitása védelemmel, hogy hozzáadhassam a csalit</value>
+  </data>
+  <data name="Help_Decoy" xml:space="preserve">
+    <value>A csalinak használtnak kell látszania: adjon hozzá hihető méretű személyes fájlokat (fényképek, dokumentumok). A program most mindkét jelszót ismeri, és írás közben védi a rejtett tárolót.</value>
+  </data>
+  <data name="Wiz_Working" xml:space="preserve">
+    <value>Létrehozás…</value>
+  </data>
+  <data name="Wiz_DontClose" xml:space="preserve">
+    <value>Ne kapcsolja ki a számítógépet.</value>
+  </data>
+  <data name="Wiz_ErrFolder" xml:space="preserve">
+    <value>A mappa nem létezik.</value>
+  </data>
+  <data name="Wiz_ErrExists" xml:space="preserve">
+    <value>Ilyen fájl már van. Válasszon másik nevet – meglévő fájlt a program soha nem ír felül.</value>
+  </data>
+  <data name="Wiz_ErrSize" xml:space="preserve">
+    <value>Adjon meg legalább 10 MB méretet.</value>
+  </data>
+  <data name="Wiz_ErrNoSpace" xml:space="preserve">
+    <value>Nincs elég lemezterület (szabad: {0}).</value>
+  </data>
+  <data name="Wiz_ErrHiddenSize" xml:space="preserve">
+    <value>A rejtett tároló méretének 5 MB és {0} között kell lennie.</value>
+  </data>
+  <data name="Wiz_ErrTooLong" xml:space="preserve">
+    <value>A jelszó túl hosszú (legfeljebb 128 bájt).</value>
+  </data>
+  <data name="Wiz_ErrMismatch" xml:space="preserve">
+    <value>A két jelszó nem egyezik.</value>
+  </data>
+  <data name="Wiz_ErrSameAsOuter" xml:space="preserve">
+    <value>A rejtett jelszónak különböznie kell a csali jelszavától.</value>
+  </data>
+  <data name="Wiz_AskWeak" xml:space="preserve">
+    <value>A jelszó gyenge, feltörhető. Folytatja mindenképpen?</value>
+  </data>
+  <data name="Wiz_ErrWritten" xml:space="preserve">
+    <value>Erősítse meg, hogy felírta a kulcsot – vagy vegye ki a pipát.</value>
+  </data>
+  <data name="Strength_Weak" xml:space="preserve">
+    <value>Gyenge</value>
+  </data>
+  <data name="Strength_Medium" xml:space="preserve">
+    <value>Közepes</value>
+  </data>
+  <data name="Strength_Strong" xml:space="preserve">
+    <value>Erős</value>
+  </data>
+  <data name="Strength_VeryStrong" xml:space="preserve">
+    <value>Nagyon erős</value>
+  </data>
+  <data name="Wiz_StageFill" xml:space="preserve">
+    <value>A fájl létrehozása és formázása…</value>
+  </data>
+  <data name="Wiz_StageRecovery" xml:space="preserve">
+    <value>A helyreállítási kulcs írása…</value>
+  </data>
+  <data name="Wiz_StageDecoy" xml:space="preserve">
+    <value>A külső rész megnyitása védelemmel…</value>
+  </data>
+  <data name="Wiz_Failed" xml:space="preserve">
+    <value>A tároló nem jött létre.</value>
+  </data>
+  <data name="Wiz_Done" xml:space="preserve">
+    <value>A tároló elkészült. Nyissa meg a „Megnyitás” gombbal.</value>
+  </data>
+  <data name="Wiz_DoneDecoy" xml:space="preserve">
+    <value>A tároló elkészült. A külső rész védelemmel nyitva van – adja hozzá a csalit, és zárja be.</value>
+  </data>
+  <data name="Help_KindGame" xml:space="preserve">
+    <value>A tároló egy játék adatfájljának látszik (pl. textures_02.pak), és a program azt javasolja, hogy tegye egy játék mappájába (Steam, Epic, C:\Games). Mikor érdemes: ha vannak telepített játékok – ott a nagy, ismeretlen fájlok megszokottak. Kockázatok: a játék frissítése, fájlellenőrzése vagy eltávolítása törölheti vagy lecserélheti az ismeretlen fájlt – legyen biztonsági másolata. Egy szakértő észreveheti, hogy a fájl nem a játékhoz tartozik.</value>
+  </data>
+  <data name="Help_KindVhd" xml:space="preserve">
+    <value>A tároló virtuális lemezképnek látszik (pl. regi_laptop.vhdx) – régi biztonsági mentésnek vagy virtuális gépnek. Mikor érdemes: nagy (több GB-os) tárolókhoz, mert az ilyen képfájlok általában nagyok. Kockázatok: ha valaki duplán kattint a .vhdx fájlra, a Windows megpróbálja csatolni, és azt jelzi, hogy sérült. Egy szakértő ellenőrizheti, hogy nincs benne valódi lemez.</value>
+  </data>
+  <data name="Help_KindArchive" xml:space="preserve">
+    <value>A tároló archívumnak látszik (pl. fotok_2019.7z). Mikor érdemes: közepes méretekhez, dokumentumokat vagy biztonsági mentéseket tartalmazó mappában. Kockázatok: egy tömörítőprogram (7-Zip, WinRAR) sérültnek jelzi az archívumot – régi archívumnál hihető, de egy kíváncsi ember gyanút foghat. Soha ne „javíttassa” tömörítőprogrammal – az tönkreteszi a tárolót.</value>
+  </data>
+  <data name="Film_ErrExtension" xml:space="preserve">
+    <value>A filmes tároló kiterjesztésének .mp4-nek kell lennie (belül mindig MP4). Más kiterjesztés, pl. .mkv, már az első ellenőrzésnél elárulja a fájlt.</value>
+  </data>
+  <data name="Tr_Title" xml:space="preserve">
+    <value>A film újrakódolása</value>
+  </data>
+  <data name="Tr_Warning" xml:space="preserve">
+    <value>A filmet újra kell kódolni. Ez hosszú ideig terheli a processzort. Gyenge vagy régi számítógépen (különösen poros hűtésű régi laptopon) jobb nem elindítani: túlmelegedhet, és munka közben újraindulhat vagy kikapcsolhat.</value>
+  </data>
+  <data name="Tr_Measuring" xml:space="preserve">
+    <value>Sebességmérés a film rövid részletén…</value>
+  </data>
+  <data name="Tr_Measured" xml:space="preserve">
+    <value>Várható idő (ezen a számítógépen, ezzel a filmmel mérve):</value>
+  </data>
+  <data name="Tr_MeasureFailed" xml:space="preserve">
+    <value>A sebességet nem sikerült megmérni.</value>
+  </data>
+  <data name="Tr_Fast" xml:space="preserve">
+    <value>Gyors – {0} (mind a(z) {2} mag, ~100 %)</value>
+  </data>
+  <data name="Tr_Balanced" xml:space="preserve">
+    <value>Kiegyensúlyozott – {0} ({1} mag a(z) {2} közül; a számítógép használható marad)</value>
+  </data>
+  <data name="Tr_Gentle" xml:space="preserve">
+    <value>Kíméletes – {0} ({1} mag a(z) {2} közül, alacsony prioritás; régi számítógépekhez)</value>
+  </data>
+  <data name="Tr_TimeHM" xml:space="preserve">
+    <value>~{0} ó {1} p</value>
+  </data>
+  <data name="Tr_TimeM" xml:space="preserve">
+    <value>~{0} p</value>
+  </data>
+  <data name="Tr_Note" xml:space="preserve">
+    <value>Munka közben látja a haladást és a hátralévő időt, és bármikor leállíthatja. Az eredeti film nem változik.</value>
+  </data>
+  <data name="Tr_Start" xml:space="preserve">
+    <value>Indítás</value>
+  </data>
+  <data name="Help_LoadFast" xml:space="preserve">
+    <value>A teljes processzort használja. A legrövidebb idő, de a számítógép közben lassú és felmelegszik. Csak jó hűtésű számítógéphez.</value>
+  </data>
+  <data name="Help_LoadBalanced" xml:space="preserve">
+    <value>A processzor körülbelül felét használja, alacsonyabb prioritással. Tovább tart, de közben dolgozhat. Ajánlott.</value>
+  </data>
+  <data name="Help_LoadGentle" xml:space="preserve">
+    <value>A processzor körülbelül negyedét használja, a legalacsonyabb prioritással. Ez tart a legtovább, de ez melegíti legkevésbé a számítógépet. Régi laptopokhoz.</value>
+  </data>
+  <data name="Film_WarnName" xml:space="preserve">
+    <value>A név olyan szavakat tartalmaz, amelyek nem illenek a tartalomhoz: {0}. A film belül mindig H.264 + AAC, MP4-ben – egy olyan eszköz, mint a MediaInfo, azonnal megmutatja az eltérést.
+
+Megtartja mégis ezt a nevet?</value>
+  </data>
+  <data name="Set_SecureDesktop" xml:space="preserve">
+    <value>Jelszavak megadása biztonságos képernyőn</value>
+  </data>
+  <data name="Help_SecureDesktop" xml:space="preserve">
+    <value>A „Megnyitás” után a képernyő egy külön, védett asztalra vált (mint a Windows UAC-kérdésénél), és ott kell beírni a jelszót. A közönséges billentyűzetfigyelők és képernyőfelvevő programok a szokásos asztalon futnak, és nem látják. NEM véd a rendszergazdai jogú vírusok ellen. A képernyő 2 perc után magától bezárul.</value>
+  </data>
+  <data name="Open_SecureNote" xml:space="preserve">
+    <value>A jelszót a „Megnyitás” megnyomása után, biztonságos képernyőn kell megadni.</value>
+  </data>
+  <data name="Open_HiddenSecureNote" xml:space="preserve">
+    <value>A program a rejtett tároló jelszavát is a biztonságos képernyőn kéri.</value>
+  </data>
+  <data name="Err_SecureDesktop" xml:space="preserve">
+    <value>A biztonságos képernyő nem érhető el – itt írja be a jelszót.</value>
+  </data>
+  <data name="Sec_Info" xml:space="preserve">
+    <value>Biztonságos képernyő: más programok nem látják, amit ide ír. Enter – megnyitás, Esc – mégse.</value>
+  </data>
+  <data name="Set_ClearClipboard" xml:space="preserve">
+    <value>A vágólap törlése pánik esetén és kilépéskor</value>
+  </data>
+  <data name="Help_ClearClipboard" xml:space="preserve">
+    <value>A vágólapon lehet a tároló egyik fájljából másolt szöveg. Pánik esetén és a programból való kilépéskor törlődik. A jelszómezőbe beillesztett jelszó mindig azonnal törlődik a vágólapról. A jelszómezők tartalma nem másolható.</value>
+  </data>
+  <data name="Set_CheckAntivirus" xml:space="preserve">
+    <value>A víruskereső ellenőrzése indításkor</value>
+  </data>
+  <data name="Help_CheckAntivirus" xml:space="preserve">
+    <value>Megkérdezi a Windowst, melyik víruskereső van regisztrálva (Defender, Kaspersky, ESET, Avast és mások), és hogy be van-e kapcsolva és naprakész-e. Ha nem – csak figyelmeztet. A MaxaVault nem víruskereső: a számítógépen lévő billentyűzetfigyelő vagy vírus látja, mit csinál, bármelyik programot is használja.</value>
+  </data>
+  <data name="Av_Unknown" xml:space="preserve">
+    <value>Víruskereső: ezen a Windowson nem ellenőrizhető.</value>
+  </data>
+  <data name="Av_None" xml:space="preserve">
+    <value>Víruskereső: egy sincs regisztrálva a Windowsban.</value>
+  </data>
+  <data name="Av_Label" xml:space="preserve">
+    <value>Víruskereső:</value>
+  </data>
+  <data name="Av_Off" xml:space="preserve">
+    <value>kikapcsolva</value>
+  </data>
+  <data name="Av_Old" xml:space="preserve">
+    <value>elavult</value>
+  </data>
+  <data name="Av_Ok" xml:space="preserve">
+    <value>bekapcsolva és naprakész</value>
+  </data>
+  <data name="Av_Warn" xml:space="preserve">
+    <value>Nincs bekapcsolt és naprakész víruskereső. Egy billentyűzetfigyelő vagy vírus láthatja a jelszavait és a fájljait. Tárolók használata előtt kapcsolja be vagy frissítse a víruskeresőt.</value>
+  </data>
+  <data name="Sig_Valid" xml:space="preserve">
+    <value>A MaxaVault digitális aláírása: érvényes.</value>
+  </data>
+  <data name="Sig_Unsigned" xml:space="preserve">
+    <value>A MaxaVault digitális aláírása: ez a verzió nincs aláírva – a program módosítása nem mutatható ki. Csak a hivatalos webhelyről töltse le.</value>
+  </data>
+  <data name="Sig_Invalid" xml:space="preserve">
+    <value>A MaxaVault digitális aláírása: ÉRVÉNYTELEN – a programot az aláírás után módosították.</value>
+  </data>
+  <data name="Sig_Unknown" xml:space="preserve">
+    <value>A MaxaVault digitális aláírása: nem ellenőrizhető.</value>
+  </data>
+  <data name="Sig_InvalidWarn" xml:space="preserve">
+    <value>A MaxaVault digitális aláírása ÉRVÉNYTELEN – a program fájljai az aláírás után megváltoztak. Ne adjon meg jelszavakat. Töltse le újra a MaxaVaultot a hivatalos webhelyről.</value>
+  </data>
+  <data name="Wiz_KeyfileTip" xml:space="preserve">
+    <value>Fontos tárolókhoz: adjon hozzá egy kulcsfájlt külön őrzött pendrive-ról – így a jelszó önmagában nem elég.</value>
+  </data>
+  <data name="Wiz_KeyfileLocal" xml:space="preserve">
+    <value>A kulcsfájl ezen a számítógépen van. Biztonságosabb egy külön őrzött pendrive-on.</value>
+  </data>
+  <data name="Film_ModeKeep" xml:space="preserve">
+    <value>Újrakódolás nélkül – a film megőrzi a minőségét</value>
+  </data>
+  <data name="Film_ModeTranscode" xml:space="preserve">
+    <value>Újrakódolással – az általam választott teljes méretre</value>
+  </data>
+  <data name="Help_FilmModeKeep" xml:space="preserve">
+    <value>A videó változatlanul kerül MP4-be (H.264, HEVC/H.265 vagy AV1) – gyorsan (percek alatt) és veszteség nélkül. A kész fájl mérete a film és a tároló együtt. A HEVC lejátszható VLC-ben, PotPlayerben, tévéken és Windowson az ingyenes HEVC-bővítménnyel. Az MP4 által nem támogatott hangból (DTS, TrueHD) AAC lesz; az 5.1 marad 5.1.</value>
+  </data>
+  <data name="Help_FilmModeTranscode" xml:space="preserve">
+    <value>A program H.264-be kódolja újra a filmet, hogy a kész fájl pontosan a választott méretű legyen (például az eredetivel azonos). Mindenhol lejátszható, de sokáig tart (ezen a számítógépen körülbelül egy óra), és a minőség kicsit gyengébb.</value>
+  </data>
+  <data name="Film_ErrProbeEmpty" xml:space="preserve">
+    <value>A beépített ffmpeg nem adott vissza adatot. Lehet, hogy egy víruskereső blokkolja – engedélyezze a víruskeresőben a MaxaVault mappáját (ffmpeg\ffmpeg.exe és ffprobe.exe), majd próbálja újra.</value>
+  </data>
+  <data name="Set_ExitOnPanic" xml:space="preserve">
+    <value>Kilépés a programból pánik után</value>
+  </data>
+  <data name="Help_ExitOnPanic" xml:space="preserve">
+    <value>Pánik után a MaxaVault saját magát is bezárja, így a képernyőn semmi sem mutatja, hogy futott. Kikapcsolva – a program a tárolók bezárása után nyitva marad.</value>
+  </data>
+  <data name="Film_ErrContained" xml:space="preserve">
+    <value>A víruskereső elkülönítette a beépített ffmpeget (például a COMODO "Auto-Containment"): fut, de a fájljai a víruskereső homokozójába (C:\VTRoot) kerülnek, nem oda, ahol a MaxaVaultnak kellenek. Vegye fel a MaxaVault mappáját (C:\Program Files\MaxaVault vagy a hordozható verzió mappája) a megbízható programok vagy az elkülönítés kivételei közé, majd próbálja újra.</value>
+  </data>
+  <data name="Pw_Lower" xml:space="preserve">
+    <value>kisbetűk</value>
+  </data>
+  <data name="Pw_Upper" xml:space="preserve">
+    <value>nagybetűk</value>
+  </data>
+  <data name="Pw_Digits" xml:space="preserve">
+    <value>számjegyek</value>
+  </data>
+  <data name="Pw_Symbols" xml:space="preserve">
+    <value>szimbólumok</value>
+  </data>
+  <data name="Pw_Other" xml:space="preserve">
+    <value>cirill/egyéb</value>
+  </data>
+  <data name="Pw_TimeInstant" xml:space="preserve">
+    <value>azonnal</value>
+  </data>
+  <data name="Pw_TimeSec" xml:space="preserve">
+    <value>{0} mp</value>
+  </data>
+  <data name="Pw_TimeMin" xml:space="preserve">
+    <value>{0} perc</value>
+  </data>
+  <data name="Pw_TimeHour" xml:space="preserve">
+    <value>{0} óra</value>
+  </data>
+  <data name="Pw_TimeDay" xml:space="preserve">
+    <value>{0} nap</value>
+  </data>
+  <data name="Pw_TimeYear" xml:space="preserve">
+    <value>{0} év</value>
+  </data>
+  <data name="Pw_TimeHuge" xml:space="preserve">
+    <value>több mint egymilliárd év</value>
+  </data>
+  <data name="Ff_Title" xml:space="preserve">
+    <value>ffmpeg a filmes tárolóhoz</value>
+  </data>
+  <data name="Ff_Intro" xml:space="preserve">
+    <value>A filmes tárolóhoz ffmpeg kell – ingyenes videóprogram (LGPL licenc). A MaxaVault nem tartalmazza.</value>
+  </data>
+  <data name="Ff_Note" xml:space="preserve">
+    <value>A MaxaVault kizárólag pontosan ezt a verziót fogadja el: a fájlt az ellenőrzőösszege alapján vizsgálja, és más verziót vagy módosított fájlt elutasít. A számítógépen már meglévő ffmpeget nem használja (lehet más verzió vagy módosított).</value>
+  </data>
+  <data name="Ff_Failed" xml:space="preserve">
+    <value>A fájlt nem sikerült beállítani.</value>
+  </data>
+  <data name="Ff_Step1" xml:space="preserve">
+    <value>1. Töltse le az ffmpeg ellenőrzött verzióját a böngészőben (egy fájl, körülbelül {0}).</value>
+  </data>
+  <data name="Ff_OpenPage" xml:space="preserve">
+    <value>A letöltési oldal megnyitása</value>
+  </data>
+  <data name="Ff_Step2" xml:space="preserve">
+    <value>2. Ha a letöltés befejeződött, válassza ki a fájlt. A MaxaVault ellenőrzi, és a program mellé helyezi.</value>
+  </data>
+  <data name="Ff_PickFile" xml:space="preserve">
+    <value>A letöltött fájl kiválasztása…</value>
+  </data>
+  <data name="Ff_AfterOpen" xml:space="preserve">
+    <value>A letöltés elindult a böngészőben. Ha befejeződött, nyomja meg „A letöltött fájl kiválasztása…” gombot.</value>
+  </data>
+  <data name="Ff_Checking" xml:space="preserve">
+    <value>A fájl ellenőrzése…</value>
+  </data>
+  <data name="Ff_WrongFile" xml:space="preserve">
+    <value>Ez nem a várt ffmpeg-fájl (az ellenőrzőösszeg nem egyezik) – lehet más verzió vagy módosított, ezért a MaxaVault nem használja. Töltse le újra „A letöltési oldal megnyitása” gombbal.</value>
+  </data>
+  <data name="Fl_Title" xml:space="preserve">
+    <value>Pendrive titkosítása</value>
+  </data>
+  <data name="Fl_Head" xml:space="preserve">
+    <value>A teljes pendrive titkosítása</value>
+  </data>
+  <data name="Fl_Disk" xml:space="preserve">
+    <value>Pendrive:</value>
+  </data>
+  <data name="Fl_Refresh" xml:space="preserve">
+    <value>Frissítés</value>
+  </data>
+  <data name="Fl_NoDisk" xml:space="preserve">
+    <value>Nem található pendrive vagy memóriakártya. Csatlakoztasson egyet, és nyomja meg a „Frissítés” gombot. A belső és rendszerlemezek soha nem jelennek meg.</value>
+  </data>
+  <data name="Fl_Portable" xml:space="preserve">
+    <value>Kis titkosítatlan partíció létrehozása a hordozható MaxaVaulttal</value>
+  </data>
+  <data name="Help_FlPortable" xml:space="preserve">
+    <value>Igen – a pendrive-on létrejön egy kis titkosítatlan partíció (körülbelül 320 MB) az ebből a telepítésből másolt MaxaVaulttal (ugyanaz a verzió, internet nélkül), és egy titkosított partíció minden másnak. Kényelmes: a pendrive bármely számítógépen megnyitható. Viszont látszik, hogy MaxaVaulttal van titkosítva. Nem – a teljes pendrive titkosítva lesz, és nem marad látható nyoma a MaxaVaultnak (a megnyitásához a számítógépen kell lennie a MaxaVaultnak).</value>
+  </data>
+  <data name="Fl_Quick" xml:space="preserve">
+    <value>Gyors (nem törli a régi adatokat)</value>
+  </data>
+  <data name="Help_FlQuick" xml:space="preserve">
+    <value>Ki (ajánlott): a program először véletlenszerű adatokkal tölti fel a teljes pendrive-ot – a régi fájlok megsemmisülnek, és senki sem tudja megállapítani, mennyi van használatban. Lassú (körülbelül 1–2 perc GB-onként). Be: csak az elejét és a végét írja – gyors, de a régi tartalom a nem használt területen olvasható marad, amíg felül nem íródik.</value>
+  </data>
+  <data name="Fl_Start" xml:space="preserve">
+    <value>A pendrive titkosítása</value>
+  </data>
+  <data name="Fl_Confirm" xml:space="preserve">
+    <value>Itt MINDEN törlődik: {0}. Ez nem vonható vissza. Folytatja?</value>
+  </data>
+  <data name="Fl_Stage_partition" xml:space="preserve">
+    <value>A partíciók létrehozása…</value>
+  </data>
+  <data name="Fl_Stage_copy" xml:space="preserve">
+    <value>A hordozható MaxaVault másolása…</value>
+  </data>
+  <data name="Fl_Stage_fill" xml:space="preserve">
+    <value>Titkosítás (feltöltés véletlenszerű adatokkal)…</value>
+  </data>
+  <data name="Fl_Stage_format" xml:space="preserve">
+    <value>A titkosított rész formázása…</value>
+  </data>
+  <data name="Fl_Done" xml:space="preserve">
+    <value>A pendrive titkosítva van. Megnyitás: „Megnyitás” → „Pendrive…”.</value>
+  </data>
+  <data name="Fl_DonePortable" xml:space="preserve">
+    <value>A pendrive titkosítva van. A kis partíció a hordozható MaxaVaultot tartalmazza; a titkosított rész megnyitása: „Megnyitás” → „Pendrive…”.</value>
+  </data>
+  <data name="Fl_Failed" xml:space="preserve">
+    <value>A pendrive-ot nem sikerült titkosítani.</value>
+  </data>
+  <data name="Fl_Whole" xml:space="preserve">
+    <value>teljes pendrive</value>
+  </data>
+  <data name="Fl_PartitionN" xml:space="preserve">
+    <value>{0}. partíció ({1})</value>
+  </data>
+  <data name="Fl_NoneToOpen" xml:space="preserve">
+    <value>Nem található titkosított részt tartalmazó pendrive.</value>
+  </data>
+  <data name="Fl_UpdatePortable" xml:space="preserve">
+    <value>A pendrive-on régebbi hordozható MaxaVault ({0}) van, mint ez ({1}). Frissíti a pendrive-on lévő hordozható verziót?</value>
+  </data>
+  <data name="Fl_Updated" xml:space="preserve">
+    <value>A pendrive-on lévő hordozható verzió frissült.</value>
+  </data>
+  <data name="Fl_UpdateFailed" xml:space="preserve">
+    <value>A hordozható verziót nem sikerült frissíteni.</value>
+  </data>
+  <data name="Item_Flash" xml:space="preserve">
+    <value>Pendrive ({0})</value>
+  </data>
+  <data name="Btn_Flash" xml:space="preserve">
+    <value>Pendrive…</value>
+  </data>
+  <data name="Kind_Flash" xml:space="preserve">
+    <value>Teljes pendrive</value>
+  </data>
+  <data name="Help_KindFlash" xml:space="preserve">
+    <value>Titkosítja a teljes pendrive-ot vagy memóriakártyát (minden törlődik róla). Ön választja ki, hogy létrejöjjön-e egy kis titkosítatlan partíció a hordozható MaxaVaulttal. Ugyanúgy nyílik meg, mint bármely tároló – „Megnyitás” → „Pendrive…” –, és VeraCrypttel is.</value>
+  </data>
+  <data name="Fl_HiddenPercent" xml:space="preserve">
+    <value>A rejtett tároló mérete (a titkosított rész aránya):</value>
+  </data>
+  <data name="Fl_Stage_recovery" xml:space="preserve">
+    <value>A helyreállítási kulcs(ok) írása…</value>
+  </data>
+  <data name="Fl_Stage_decoy" xml:space="preserve">
+    <value>A külső rész megnyitása védelemmel…</value>
+  </data>
+  <data name="Pw_Stats2" xml:space="preserve">
+    <value>{0} karakter · {1}</value>
+  </data>
+  <data name="Pw_CrackHead" xml:space="preserve">
+    <value>Feltörési idő (átlagos, hozzávetőleges):</value>
+  </data>
+  <data name="Pw_CrackOneGpu" xml:space="preserve">
+    <value>1 videokártya – {0}</value>
+  </data>
+  <data name="Pw_CrackFarm" xml:space="preserve">
+    <value>1000 videokártya – {0}</value>
+  </data>
+  <data name="Pw_CrackState" xml:space="preserve">
+    <value>hatalmas erőforrásokkal rendelkező állam – {0}</value>
+  </data>
+  <data name="Pw_KeyfileNote" xml:space="preserve">
+    <value>Kulcsfájllal a jelszó feltörése gyakorlatilag lehetetlen – amíg a kulcsfájlt a tárolótól külön őrzi.</value>
+  </data>
+  <data name="Pw_Approx" xml:space="preserve">
+    <value>A becslés hozzávetőleges. Semmi sem mentődik abból, amit beír.</value>
+  </data>
+  <data name="Zx_StraightRows" xml:space="preserve">
+    <value>Az egyenes billentyűsorok könnyen kitalálhatók.</value>
+  </data>
+  <data name="Zx_ShortKeyboard" xml:space="preserve">
+    <value>A rövid billentyűzetminták könnyen kitalálhatók.</value>
+  </data>
+  <data name="Zx_LongerKeyboard" xml:space="preserve">
+    <value>Használjon hosszabb billentyűzetmintát, több irányváltással.</value>
+  </data>
+  <data name="Zx_RepeatsPattern" xml:space="preserve">
+    <value>Az „abcabcabc” jellegű ismétlések alig nehezebben találhatók ki, mint az „abc”.</value>
+  </data>
+  <data name="Zx_RepeatsChar" xml:space="preserve">
+    <value>Az „aaa” jellegű ismétlések könnyen kitalálhatók.</value>
+  </data>
+  <data name="Zx_AvoidRepeats" xml:space="preserve">
+    <value>Kerülje az ismétlődő szavakat és karaktereket.</value>
+  </data>
+  <data name="Zx_Sequences" xml:space="preserve">
+    <value>Az olyan sorozatok, mint az abc vagy a 6543, könnyen kitalálhatók.</value>
+  </data>
+  <data name="Zx_AvoidSequences" xml:space="preserve">
+    <value>Kerülje a sorozatokat.</value>
+  </data>
+  <data name="Zx_RecentYears" xml:space="preserve">
+    <value>A közelmúlt évszámai könnyen kitalálhatók.</value>
+  </data>
+  <data name="Zx_AvoidRecentYears" xml:space="preserve">
+    <value>Kerülje a közelmúlt évszámait.</value>
+  </data>
+  <data name="Zx_AvoidYearsYou" xml:space="preserve">
+    <value>Kerülje az Önhöz köthető évszámokat.</value>
+  </data>
+  <data name="Zx_AvoidDates" xml:space="preserve">
+    <value>Kerülje az Önhöz köthető dátumokat és évszámokat.</value>
+  </data>
+  <data name="Zx_Dates" xml:space="preserve">
+    <value>A dátumok gyakran könnyen kitalálhatók.</value>
+  </data>
+  <data name="Zx_Top10" xml:space="preserve">
+    <value>Ez a 10 leggyakoribb jelszó egyike.</value>
+  </data>
+  <data name="Zx_Top100" xml:space="preserve">
+    <value>Ez a 100 leggyakoribb jelszó egyike.</value>
+  </data>
+  <data name="Zx_VeryCommon" xml:space="preserve">
+    <value>Ez egy nagyon gyakori jelszó.</value>
+  </data>
+  <data name="Zx_SimilarCommon" xml:space="preserve">
+    <value>Ez hasonlít egy gyakran használt jelszóra.</value>
+  </data>
+  <data name="Zx_SingleWord" xml:space="preserve">
+    <value>Egyetlen szó könnyen kitalálható.</value>
+  </data>
+  <data name="Zx_NamesAlone" xml:space="preserve">
+    <value>A vezeték- és keresztnevek önmagukban könnyen kitalálhatók.</value>
+  </data>
+  <data name="Zx_CommonNames" xml:space="preserve">
+    <value>A gyakori vezeték- és keresztnevek könnyen kitalálhatók.</value>
+  </data>
+  <data name="Zx_FewWords" xml:space="preserve">
+    <value>Használjon néhány szót, és kerülje a gyakori kifejezéseket.</value>
+  </data>
+  <data name="Zx_NoNeedSymbols" xml:space="preserve">
+    <value>Nem kellenek szimbólumok, számjegyek vagy nagybetűk – a hosszúság fontosabb.</value>
+  </data>
+  <data name="Zx_AddWords" xml:space="preserve">
+    <value>Adjon hozzá még egy-két szót – a ritkább szavak jobbak.</value>
+  </data>
+  <data name="Zx_Capitalization" xml:space="preserve">
+    <value>A nagybetűk nem sokat segítenek.</value>
+  </data>
+  <data name="Zx_AllUpper" xml:space="preserve">
+    <value>A csupa nagybetű majdnem olyan könnyen kitalálható, mint a csupa kisbetű.</value>
+  </data>
+  <data name="Zx_Reversed" xml:space="preserve">
+    <value>A megfordított szavak nem sokkal nehezebben találhatók ki.</value>
+  </data>
+  <data name="Zx_Substitutions" xml:space="preserve">
+    <value>A kiszámítható cserék, mint az „@” az „a” helyett, nem sokat segítenek.</value>
+  </data>
+  <data name="Set_AutoUpdate" xml:space="preserve">
+    <value>Automatikus frissítés</value>
+  </data>
+  <data name="Help_AutoUpdate" xml:space="preserve">
+    <value>A MaxaVault naponta egyszer, indításkor ellenőrzi a maxasoft.app webhelyen, van-e újabb verzió. Csak a program neve és verziója kerül elküldésre – semmi Önről vagy a tárolóiról. Az új verzió a háttérben töltődik le, a program ellenőrzi a digitális aláírását, és akkor telepíti, amikor Ön minden tároló bezárása után kilép a MaxaVaultból. Soha nem települ, amíg egy tároló nyitva van, sem pánik után. Kapcsolja ki, ha nem szeretné, hogy a hálózaton látszódjon, hogy ezen a számítógépen MaxaVaultot használnak.</value>
+  </data>
+  <data name="Btn_CheckUpdate" xml:space="preserve">
+    <value>Frissítések keresése</value>
+  </data>
+  <data name="Upd_Checking" xml:space="preserve">
+    <value>Ellenőrzés…</value>
+  </data>
+  <data name="Upd_UpToDate" xml:space="preserve">
+    <value>A legújabb verziót használja.</value>
+  </data>
+  <data name="Upd_Ready" xml:space="preserve">
+    <value>A(z) {0} verzió készen áll. Akkor települ, amikor minden tároló bezárása után kilép a MaxaVaultból.</value>
+  </data>
+  <data name="Upd_Available" xml:space="preserve">
+    <value>A(z) {0} verzió elérhető a GitHubon.</value>
+  </data>
+  <data name="Upd_Failed" xml:space="preserve">
+    <value>Az ellenőrzés nem sikerült. Próbálja újra később.</value>
+  </data>
+</root>

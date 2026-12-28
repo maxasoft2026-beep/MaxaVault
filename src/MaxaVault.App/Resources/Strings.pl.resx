@@ -204,7 +204,7 @@ Anuluj – wróć.</value>
     <value>Język programu:</value>
   </data>
   <data name="Help_Language" xml:space="preserve">
-    <value>Język zmienia się od razu, bez ponownego uruchamiania. Języki: angielski, bułgarski, niemiecki, francuski, hiszpański, włoski, portugalski, polski.</value>
+    <value>Język zmienia się od razu, bez ponownego uruchamiania.</value>
   </data>
   <data name="Set_CloseOnSleep" xml:space="preserve">
     <value>Zamykaj kontenery przy uśpieniu i hibernacji</value>

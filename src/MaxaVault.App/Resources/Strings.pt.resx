@@ -204,7 +204,7 @@ Cancelar – voltar.</value>
     <value>Idioma do programa:</value>
   </data>
   <data name="Help_Language" xml:space="preserve">
-    <value>O idioma muda de imediato, sem reiniciar. Idiomas: inglês, búlgaro, alemão, francês, espanhol, italiano, português, polaco.</value>
+    <value>O idioma muda de imediato, sem reiniciar.</value>
   </data>
   <data name="Set_CloseOnSleep" xml:space="preserve">
     <value>Fechar os contentores em suspensão e hibernação</value>

@@ -11,7 +11,7 @@
 - **Panic button**: saves open files, closes the containers and the programs using them, clears temp files and Office caches.
 - Office autosave inside the container instead of AutoRecover; secure password screen; clipboard protection; password strength estimate (zxcvbn).
 - Recovery key on paper (optional); password change without re-encrypting the data.
-- 8 languages, light and dark theme, installer and portable version.
+- 21 languages, light and dark theme, installer and portable version.
 - No telemetry, no logs, remembers nothing you type. The only automatic internet connection is the check for a new version (once a day, can be turned off; sends only the program name and version). Updates are installed only with a valid MaxaSoft signature and never while a container is open.
 
 Honest limits: against a forensic examiner traces are *almost* zero (pagefile, SSD, antivirus/OneDrive can keep data). Against malware with administrator rights no program can protect you.
@@ -42,4 +42,4 @@ Published by **MaxaSoft** · author Ognyan Zdravkov.
 ---
 
 ## Български
-**MaxaVault** е безплатна програма за Windows за криптирани контейнери – прост интерфейс върху двигателя на VeraCrypt (криптографията не е променяна). Нулеви следи от контейнера, паник бутон, скрит контейнер, контейнер в цяла флашка и във филм, 8 езика. Без телеметрия, без логове. Сама се свързва с интернет само за да провери за нова версия (веднъж на ден, може да се изключи; изпраща само името и версията си). Готовите файлове (подписани) са в [Releases](../../releases).
+**MaxaVault** е безплатна програма за Windows за криптирани контейнери – прост интерфейс върху двигателя на VeraCrypt (криптографията не е променяна). Нулеви следи от контейнера, паник бутон, скрит контейнер, контейнер в цяла флашка и във филм, 21 езика. Без телеметрия, без логове. Сама се свързва с интернет само за да провери за нова версия (веднъж на ден, може да се изключи; изпраща само името и версията си). Готовите файлове (подписани) са в [Releases](../../releases).

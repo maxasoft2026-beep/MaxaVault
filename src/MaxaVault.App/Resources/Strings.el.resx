@@ -1,0 +1,1063 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Английски текстове (по подразбиране). Всеки ключ трябва да има превод в Strings.bg.resx. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>MaxaVault</value>
+  </data>
+  <data name="Menu_Settings" xml:space="preserve">
+    <value>Ρυθμίσεις</value>
+  </data>
+  <data name="Menu_Help" xml:space="preserve">
+    <value>Βοήθεια</value>
+  </data>
+  <data name="Menu_RemoveFromList" xml:space="preserve">
+    <value>Αφαίρεση από τη λίστα</value>
+  </data>
+  <data name="Btn_Open" xml:space="preserve">
+    <value>Άνοιγμα</value>
+  </data>
+  <data name="Btn_Close" xml:space="preserve">
+    <value>Κλείσιμο</value>
+  </data>
+  <data name="Btn_NewContainer" xml:space="preserve">
+    <value>Νέο κοντέινερ</value>
+  </data>
+  <data name="Btn_Panic" xml:space="preserve">
+    <value>ΠΑΝΙΚΟΣ</value>
+  </data>
+  <data name="Btn_Browse" xml:space="preserve">
+    <value>Αναζήτηση…</value>
+  </data>
+  <data name="Btn_AddKeyfile" xml:space="preserve">
+    <value>Προσθήκη…</value>
+  </data>
+  <data name="Btn_Cancel" xml:space="preserve">
+    <value>Άκυρο</value>
+  </data>
+  <data name="Btn_Save" xml:space="preserve">
+    <value>Αποθήκευση</value>
+  </data>
+  <data name="List_Empty" xml:space="preserve">
+    <value>Δεν υπάρχουν κοντέινερ. Πατήστε «Άνοιγμα». Το πρόγραμμα δεν θυμάται τα κοντέινερ αφού κλείσει.</value>
+  </data>
+  <data name="Lang_Label" xml:space="preserve">
+    <value>Γλώσσα:</value>
+  </data>
+  <data name="Status_Version" xml:space="preserve">
+    <value>Έκδοση {0} {1}</value>
+  </data>
+  <data name="Kind_Closed" xml:space="preserve">
+    <value>Κλειστό</value>
+  </data>
+  <data name="Kind_Normal" xml:space="preserve">
+    <value>Ανοιχτό</value>
+  </data>
+  <data name="Kind_Hidden" xml:space="preserve">
+    <value>Ανοιχτό (κρυφό)</value>
+  </data>
+  <data name="Err_NoDriver" xml:space="preserve">
+    <value>Το πρόγραμμα οδήγησης κρυπτογράφησης δεν βρέθηκε. Εγκαταστήστε ξανά το MaxaVault.</value>
+  </data>
+  <data name="Err_SettingsSave" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αποθήκευση των ρυθμίσεων.</value>
+  </data>
+  <data name="Ask_ForceClose" xml:space="preserve">
+    <value>Η μονάδα {0} έχει ανοιχτά αρχεία ή προγράμματα. Να κλείσει αναγκαστικά; Οι μη αποθηκευμένες αλλαγές θα χαθούν.</value>
+  </data>
+  <data name="Err_CloseFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατό το κλείσιμο του κοντέινερ (κωδικός {0}).</value>
+  </data>
+  <data name="Info_WizardLater" xml:space="preserve">
+    <value>Ο οδηγός νέου κοντέινερ θα έρθει στην επόμενη έκδοση.</value>
+  </data>
+  <data name="Ask_CloseOnExit" xml:space="preserve">
+    <value>Υπάρχουν ανοιχτά κοντέινερ ({0}).
+
+Ναι – κλείσιμό τους και έξοδος.
+Όχι – παραμένουν ανοιχτά· το πρόγραμμα μένει ως εικονίδιο κάτω δεξιά για να τα κλείσει όταν τερματιστούν τα Windows.
+Άκυρο – επιστροφή.</value>
+  </data>
+  <data name="Open_Title" xml:space="preserve">
+    <value>Άνοιγμα κοντέινερ</value>
+  </data>
+  <data name="Open_File" xml:space="preserve">
+    <value>Κοντέινερ (αρχείο):</value>
+  </data>
+  <data name="Open_Password" xml:space="preserve">
+    <value>Κωδικός πρόσβασης:</value>
+  </data>
+  <data name="Open_Keyfiles" xml:space="preserve">
+    <value>Αρχεία-κλειδιά (προαιρετικά):</value>
+  </data>
+  <data name="Open_Letter" xml:space="preserve">
+    <value>Γράμμα μονάδας:</value>
+  </data>
+  <data name="Open_ReadOnly" xml:space="preserve">
+    <value>Μόνο για ανάγνωση</value>
+  </data>
+  <data name="Open_Advanced" xml:space="preserve">
+    <value>Για προχωρημένους</value>
+  </data>
+  <data name="Open_ProtectHidden" xml:space="preserve">
+    <value>Προστασία του κρυφού κοντέινερ (κρυφός κωδικός):</value>
+  </data>
+  <data name="Open_Pim" xml:space="preserve">
+    <value>PIM (μόνο για κοντέινερ VeraCrypt):</value>
+  </data>
+  <data name="Open_Progress" xml:space="preserve">
+    <value>Άνοιγμα… (περίπου 5 δευτερόλεπτα, περίπου 10 για κρυφό κοντέινερ)</value>
+  </data>
+  <data name="Filter_All" xml:space="preserve">
+    <value>Όλα τα αρχεία</value>
+  </data>
+  <data name="Err_FileNotFound" xml:space="preserve">
+    <value>Το αρχείο δεν βρέθηκε.</value>
+  </data>
+  <data name="Err_NoLetter" xml:space="preserve">
+    <value>Δεν υπάρχει ελεύθερο γράμμα μονάδας.</value>
+  </data>
+  <data name="Err_BadPim" xml:space="preserve">
+    <value>Το PIM πρέπει να είναι ακέραιος αριθμός (0 ή μεγαλύτερος).</value>
+  </data>
+  <data name="Err_EmptyPassword" xml:space="preserve">
+    <value>Πληκτρολογήστε έναν κωδικό πρόσβασης.</value>
+  </data>
+  <data name="Err_Keyfile" xml:space="preserve">
+    <value>Δεν είναι δυνατή η ανάγνωση του αρχείου-κλειδιού.</value>
+  </data>
+  <data name="Err_WrongPassword" xml:space="preserve">
+    <value>Λάθος κωδικός πρόσβασης ή αρχείο-κλειδί – ή το αρχείο δεν είναι κοντέινερ.</value>
+  </data>
+  <data name="Err_AlreadyMounted" xml:space="preserve">
+    <value>Αυτό το κοντέινερ είναι ήδη ανοιχτό.</value>
+  </data>
+  <data name="Err_LetterInUse" xml:space="preserve">
+    <value>Το γράμμα χρησιμοποιείται. Επιλέξτε άλλο.</value>
+  </data>
+  <data name="Err_FileInUse" xml:space="preserve">
+    <value>Το αρχείο χρησιμοποιείται από άλλο πρόγραμμα.</value>
+  </data>
+  <data name="Err_DriverLoad" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η φόρτωση του προγράμματος οδήγησης κρυπτογράφησης ({0}). Δεν μπορούν να ανοίξουν κοντέινερ.</value>
+  </data>
+  <data name="Err_DriverVersion" xml:space="preserve">
+    <value>Η έκδοση του προγράμματος οδήγησης κρυπτογράφησης δεν υποστηρίζεται. Εγκαταστήστε ξανά το MaxaVault.</value>
+  </data>
+  <data name="Err_MountFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατό το άνοιγμα του κοντέινερ.</value>
+  </data>
+  <data name="Help_Panic" xml:space="preserve">
+    <value>1) Αποθηκεύει και κλείνει τα αρχεία του κοντέινερ στο Excel και στο Word (το πολύ 5 δ.· στα άλλα προγράμματα γίνεται προσπάθεια με Ctrl+S). 2) Κλείνει αναγκαστικά τα προγράμματα που κρατούν ακόμη αρχεία του κοντέινερ. 3) Κλείνει όλα τα κοντέινερ. 4) Διαγράφει τα προσωρινά αντίγραφα και τα ίχνη του Office, αδειάζει τον Κάδο Ανακύκλωσης και καθαρίζει το πρόχειρο. Η αποθήκευση μπορεί να απενεργοποιηθεί στις Ρυθμίσεις → Πανικός – τότε όλα γίνονται αμέσως.</value>
+  </data>
+  <data name="Help_OpenFile" xml:space="preserve">
+    <value>Το αρχείο του κοντέινερ. Το πρόγραμμα δεν το θυμάται μετά το κλείσιμο και δεν το προσθέτει στα «Πρόσφατα» των Windows.</value>
+  </data>
+  <data name="Help_Password" xml:space="preserve">
+    <value>Ο κωδικός πρόσβασης του κοντέινερ. Αν πληκτρολογήσετε τον κωδικό του κρυφού κοντέινερ, ανοίγει το κρυφό. Ο κωδικός δεν απομνημονεύεται και σβήνεται από τη μνήμη αμέσως μετά το άνοιγμα.</value>
+  </data>
+  <data name="Help_Keyfiles" xml:space="preserve">
+    <value>Αν το κοντέινερ δημιουργήθηκε με αρχείο-κλειδί, επιλέξτε το ίδιο αρχείο (π.χ. μια φωτογραφία). Χωρίς αυτό το κοντέινερ δεν ανοίγει. Με διπλό κλικ αφαιρείτε ένα αρχείο από τη λίστα. Κίνδυνος: αν το αρχείο-κλειδί αλλάξει ή χαθεί, το κοντέινερ δεν μπορεί να ανοίξει.</value>
+  </data>
+  <data name="Help_Letter" xml:space="preserve">
+    <value>Το κοντέινερ θα εμφανιστεί με αυτό το γράμμα ως μονάδα στο «Αυτός ο υπολογιστής».</value>
+  </data>
+  <data name="Help_ReadOnly" xml:space="preserve">
+    <value>Τα αρχεία προβάλλονται, αλλά δεν αλλάζουν. Χρήσιμο όταν θέλετε μόνο να ελέγξετε κάτι.</value>
+  </data>
+  <data name="Help_ProtectHidden" xml:space="preserve">
+    <value>Αν ανοίξετε το εξωτερικό τμήμα (το δόλωμα) και πρόκειται να γράψετε σε αυτό, πληκτρολογήστε και τον κωδικό του κρυφού κοντέινερ, ώστε η εγγραφή να μην αντικαταστήσει τα κρυφά αρχεία. Αν κάποιος σας βλέπει, μην τον πληκτρολογήσετε – τότε απλώς μη γράψετε στο εξωτερικό τμήμα.</value>
+  </data>
+  <data name="Help_Pim" xml:space="preserve">
+    <value>Αφήστε το κενό για κοντέινερ MaxaVault. Για κοντέινερ που δημιουργήθηκε με το VeraCrypt χωρίς PIM πληκτρολογήστε 0· αν έχει PIM, τον αριθμό του.</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Ρυθμίσεις</value>
+  </data>
+  <data name="Tab_General" xml:space="preserve">
+    <value>Γενικά</value>
+  </data>
+  <data name="Tab_Panic" xml:space="preserve">
+    <value>Πανικός</value>
+  </data>
+  <data name="Tab_Blur" xml:space="preserve">
+    <value>Θόλωμα</value>
+  </data>
+  <data name="Tab_Autosave" xml:space="preserve">
+    <value>Αυτόματη αποθήκευση</value>
+  </data>
+  <data name="Tab_Security" xml:space="preserve">
+    <value>Ασφάλεια</value>
+  </data>
+  <data name="Set_Language" xml:space="preserve">
+    <value>Γλώσσα προγράμματος:</value>
+  </data>
+  <data name="Help_Language" xml:space="preserve">
+    <value>Η γλώσσα αλλάζει αμέσως, χωρίς επανεκκίνηση.</value>
+  </data>
+  <data name="Set_CloseOnSleep" xml:space="preserve">
+    <value>Κλείσιμο των κοντέινερ σε αναστολή λειτουργίας και αδρανοποίηση</value>
+  </data>
+  <data name="Help_CloseOnSleep" xml:space="preserve">
+    <value>Τα κοντέινερ κλείνουν όταν ο υπολογιστής μπαίνει σε αναστολή λειτουργίας. Πιο ασφαλές (αν κάποιος πάρει τον φορητό υπολογιστή), αλλά πρέπει να τα ανοίξετε ξανά μετά την επαναφορά. Οι μη αποθηκευμένες αλλαγές χάνονται.</value>
+  </data>
+  <data name="Set_AlwaysCloseOnShutdown" xml:space="preserve">
+    <value>Τα κοντέινερ κλείνουν πάντα όταν τα Windows τερματίζονται ή επανεκκινούνται.</value>
+  </data>
+  <data name="Set_SaveOnPanic" xml:space="preserve">
+    <value>Αποθήκευση των αρχείων του κοντέινερ πριν από τον πανικό</value>
+  </data>
+  <data name="Help_SaveOnPanic" xml:space="preserve">
+    <value>Στον πανικό το πρόγραμμα αποθηκεύει πρώτα τα ανοιχτά αρχεία του κοντέινερ (Excel και Word – αξιόπιστα, άλλα προγράμματα – προσπάθεια) για το πολύ 5 δευτερόλεπτα και μετά κλείνει. Αν είναι απενεργοποιημένο, ο πανικός κλείνει αμέσως χωρίς αποθήκευση.</value>
+  </data>
+  <data name="Set_PanicHotkey" xml:space="preserve">
+    <value>Συντόμευση πανικού:</value>
+  </data>
+  <data name="Help_Hotkey" xml:space="preserve">
+    <value>Κάντε κλικ στο πεδίο και πατήστε τον συνδυασμό (με Ctrl, Alt ή Win). Το Delete τον σβήνει. Αν τον χρησιμοποιεί άλλο πρόγραμμα, θα ειδοποιηθείτε.</value>
+  </data>
+  <data name="Set_SecureWipe" xml:space="preserve">
+    <value>Ασφαλής διαγραφή κατά το άδειασμα του Κάδου Ανακύκλωσης</value>
+  </data>
+  <data name="Help_SecureWipe" xml:space="preserve">
+    <value>Τα αρχεία στον Κάδο Ανακύκλωσης αντικαθίστανται με άλλα δεδομένα πριν διαγραφούν. Πιο αργό. Σε SSD η ασφαλής διαγραφή δεν είναι εγγυημένη.</value>
+  </data>
+  <data name="Set_BlurHotkey" xml:space="preserve">
+    <value>Συντόμευση θολώματος:</value>
+  </data>
+  <data name="Help_Blur" xml:space="preserve">
+    <value>Θολώνει μόνο τα παράθυρα με αρχεία του κοντέινερ – π.χ. όταν κάποιος στέκεται πίσω σας. Ο ίδιος συνδυασμός τα επαναφέρει.</value>
+  </data>
+  <data name="Set_BlurInfo" xml:space="preserve">
+    <value>Αιωρούμενο κουμπί: ένα κλικ θολώνει ή επαναφέρει, διπλό κλικ – πανικός.</value>
+  </data>
+  <data name="Set_Autosave" xml:space="preserve">
+    <value>Αυτόματη αποθήκευση των αρχείων του κοντέινερ</value>
+  </data>
+  <data name="Help_Autosave" xml:space="preserve">
+    <value>Το πρόγραμμα αποθηκεύει τα ανοιχτά αρχεία του κοντέινερ στη θέση τους μέσα στο κοντέινερ. Διατηρούνται οι 3 τελευταίες εκδόσεις κάθε αρχείου. Αν πληκτρολογείτε σε κελί, περιμένει. Τα νέα αρχεία που δεν έχουν αποθηκευτεί ποτέ δεν αποθηκεύονται αυτόματα.</value>
+  </data>
+  <data name="Set_AutosaveInterval" xml:space="preserve">
+    <value>Διάστημα:</value>
+  </data>
+  <data name="Set_Minutes" xml:space="preserve">
+    <value>λεπτά</value>
+  </data>
+  <data name="Set_DisableAutoRecover" xml:space="preserve">
+    <value>Απενεργοποίηση της Αυτόματης Αποκατάστασης του Office όσο είναι ανοιχτό ένα κοντέινερ</value>
+  </data>
+  <data name="Help_AutoRecover" xml:space="preserve">
+    <value>Η Αυτόματη Αποκατάσταση του Excel και του Word κρατά αντίγραφα αρχείων στη μονάδα C:, έξω από το κοντέινερ. Απενεργοποιείται μόνο όσο είναι ανοιχτό ένα κοντέινερ και μετά επαναφέρεται. Στη θέση της λειτουργεί η αυτόματη αποθήκευση του MaxaVault.</value>
+  </data>
+  <data name="Set_ClearPagefile" xml:space="preserve">
+    <value>Εκκαθάριση του αρχείου σελιδοποίησης κατά τον τερματισμό των Windows</value>
+  </data>
+  <data name="Help_Pagefile" xml:space="preserve">
+    <value>Μερικές φορές τα Windows γράφουν τμήματα της μνήμης (και από ανοιχτά αρχεία) στο αρχείο σελιδοποίησης στον δίσκο. Με αυτή την επιλογή καθαρίζεται στον τερματισμό. Ο τερματισμός γίνεται πιο αργός (έως μερικά λεπτά).</value>
+  </data>
+  <data name="Set_CleanTraces" xml:space="preserve">
+    <value>Καθαρισμός των ιχνών του κοντέινερ στα Windows</value>
+  </data>
+  <data name="Help_CleanTraces" xml:space="preserve">
+    <value>Αφαιρεί τις καταχωρίσεις για το γράμμα του κοντέινερ και τα αρχεία του: Πρόσφατα των Windows και του Office, λίστες άμεσης μετάβασης, παράθυρα Άνοιγμα/Αποθήκευση, γραμμή διευθύνσεων, shellbags (φάκελοι που ανοίχτηκαν), Prefetch, καταχωρίσεις του Mount Manager. Καθαρίζει όσο το κοντέινερ είναι ανοιχτό, μετά το κλείσιμο και στην έξοδο. Τα άλλα αρχεία και καταχωρίσεις σας δεν επηρεάζονται. Μικρογραφίες: όσο ένα κοντέινερ είναι ανοιχτό, τα Windows δεν τις αποθηκεύουν στην κρυφή μνήμη (εμφανίζονται, αλλά δεν διατηρούνται)· μετά το κλείσιμο διαγράφεται όλη η κρυφή μνήμη μικρογραφιών και εικονιδίων (τα Windows τη δημιουργούν ξανά· κλειδωμένα αρχεία – στην επόμενη εκκίνηση των Windows).</value>
+  </data>
+  <data name="Set_NoMemory" xml:space="preserve">
+    <value>Το πρόγραμμα δεν θυμάται κωδικούς, κοντέινερ ή αρχεία και δεν κρατά αρχεία καταγραφής. Αποθηκεύονται μόνο αυτές οι ρυθμίσεις.</value>
+  </data>
+  <data name="Err_SameHotkey" xml:space="preserve">
+    <value>Οι συντομεύσεις πανικού και θολώματος πρέπει να είναι διαφορετικές.</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>Βοήθεια και πληροφορίες</value>
+  </data>
+  <data name="About_Help" xml:space="preserve">
+    <value>Επιλέξτε ένα κοντέινερ και πατήστε «Άνοιγμα» – εμφανίζεται ως μονάδα. Το «Κλείσιμο» το κλειδώνει ξανά. Το κόκκινο κουμπί ΠΑΝΙΚΟΣ τα κλείνει όλα μαζί. Κάθε ρύθμιση έχει ένα (?) με εξήγηση.</value>
+  </data>
+  <data name="About_EngineTitle" xml:space="preserve">
+    <value>Μηχανή και άδεια χρήσης</value>
+  </data>
+  <data name="About_Donate" xml:space="preserve">
+    <value>Υποστηρίξτε το MaxaVault</value>
+  </data>
+  <data name="About_DonateSoon" xml:space="preserve">
+    <value> (σύντομα)</value>
+  </data>
+  <data name="Warn_HotkeyBusy" xml:space="preserve">
+    <value>Η συντόμευση {0} χρησιμοποιείται από άλλο πρόγραμμα και δεν λειτουργεί για το MaxaVault. Επιλέξτε άλλον συνδυασμό στις Ρυθμίσεις → Πανικός.</value>
+  </data>
+  <data name="Set_EmptyBin" xml:space="preserve">
+    <value>Άδειασμα του Κάδου Ανακύκλωσης στον πανικό</value>
+  </data>
+  <data name="Help_EmptyBin" xml:space="preserve">
+    <value>Στον πανικό αδειάζει ο Κάδος Ανακύκλωσης των Windows (σε όλες τις μονάδες) – μπορεί να περιέχει διαγραμμένα αρχεία ή αντίγραφα από το κοντέινερ. Προσοχή: διαγράφονται και όλα τα υπόλοιπα στον Κάδο Ανακύκλωσης.</value>
+  </data>
+  <data name="Traces_Title" xml:space="preserve">
+    <value>Ίχνη του κοντέινερ στα Windows</value>
+  </data>
+  <data name="Traces_Clean" xml:space="preserve">
+    <value>Καθαρισμός</value>
+  </data>
+  <data name="Traces_ColKind" xml:space="preserve">
+    <value>Είδος</value>
+  </data>
+  <data name="Traces_ColWhat" xml:space="preserve">
+    <value>Τι</value>
+  </data>
+  <data name="Traces_ColWhere" xml:space="preserve">
+    <value>Πού</value>
+  </data>
+  <data name="Traces_Scanning" xml:space="preserve">
+    <value>Αναζήτηση…</value>
+  </data>
+  <data name="Traces_Info" xml:space="preserve">
+    <value>Αναζήτηση ιχνών των γραμμάτων κοντέινερ: {0}. Τίποτα δεν διαγράφεται μέχρι να πατήσετε «Καθαρισμός». Τα άλλα αρχεία και καταχωρίσεις σας δεν επηρεάζονται.</value>
+  </data>
+  <data name="Traces_None" xml:space="preserve">
+    <value>Δεν βρέθηκαν ίχνη.</value>
+  </data>
+  <data name="Traces_Found" xml:space="preserve">
+    <value>Βρέθηκαν για καθαρισμό: {0}.</value>
+  </data>
+  <data name="Traces_FoundInfo" xml:space="preserve">
+    <value>Μόνο για ενημέρωση: {0} (λίστα άμεσης μετάβασης άγνωστου προγράμματος – αφαιρέστε την καταχώριση μόνοι σας με δεξί κλικ στο πρόγραμμα στη γραμμή εργασιών).</value>
+  </data>
+  <data name="Traces_Done" xml:space="preserve">
+    <value>Καθαρίστηκαν: {0}. Απέτυχαν: {1}.</value>
+  </data>
+  <data name="Set_ShowTraces" xml:space="preserve">
+    <value>Εμφάνιση ιχνών…</value>
+  </data>
+  <data name="Help_ShowTraces" xml:space="preserve">
+    <value>Δείχνει ποια ίχνη κοντέινερ υπάρχουν τώρα στα Windows – και από προηγούμενες περιόδους. Πρώτα μόνο μια λίστα· η διαγραφή γίνεται μετά το «Καθαρισμός».</value>
+  </data>
+  <data name="Tray_Show" xml:space="preserve">
+    <value>Εμφάνιση</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Κλείσιμο όλων των κοντέινερ και έξοδος</value>
+  </data>
+  <data name="Wiz_Title" xml:space="preserve">
+    <value>Νέο κοντέινερ</value>
+  </data>
+  <data name="Wiz_Back" xml:space="preserve">
+    <value>Πίσω</value>
+  </data>
+  <data name="Wiz_Next" xml:space="preserve">
+    <value>Επόμενο</value>
+  </data>
+  <data name="Wiz_Create" xml:space="preserve">
+    <value>Δημιουργία</value>
+  </data>
+  <data name="Wiz_Step" xml:space="preserve">
+    <value>Βήμα {0} από {1}</value>
+  </data>
+  <data name="Wiz_P1" xml:space="preserve">
+    <value>Τι είδους κοντέινερ;</value>
+  </data>
+  <data name="Kind_Normal_File" xml:space="preserve">
+    <value>Συνηθισμένο αρχείο</value>
+  </data>
+  <data name="Kind_Game" xml:space="preserve">
+    <value>Μεταμφιεσμένο σε δεδομένα παιχνιδιού</value>
+  </data>
+  <data name="Kind_Vhd" xml:space="preserve">
+    <value>Μεταμφιεσμένο σε είδωλο εικονικού δίσκου</value>
+  </data>
+  <data name="Kind_Archive" xml:space="preserve">
+    <value>Μεταμφιεσμένο σε συμπιεσμένο αρχείο</value>
+  </data>
+  <data name="Kind_Movie" xml:space="preserve">
+    <value>Κοντέινερ σε ταινία</value>
+  </data>
+  <data name="Help_KindNormal" xml:space="preserve">
+    <value>Ένα συνηθισμένο κρυπτογραφημένο αρχείο με ουδέτερο όνομα (π.χ. backup.dat). Πότε: για καθημερινά προσωπικά αρχεία στον δικό σας υπολογιστή. Όλα μέσα είναι κρυπτογραφημένα, αλλά το αρχείο μοιάζει με τυχαία δεδομένα – ένας ειδικός μπορεί να μαντέψει ότι είναι κοντέινερ. Το πιο γρήγορο και απλό είδος.</value>
+  </data>
+  <data name="Help_KindMovie" xml:space="preserve">
+    <value>Ένα αρχείο που παίζει σε κάθε πρόγραμμα αναπαραγωγής σαν πραγματική ταινία, αλλά ανοίγει ως κοντέινερ με το MaxaVault και τον κωδικό. Πότε: όταν το αρχείο πρέπει να αντέξει σε πιο προσεκτική ματιά – παίζει πραγματικά. Επιλέγετε μια πραγματική ταινία – το πρωτότυπο δεν αλλάζει, δημιουργείται νέο αρχείο .mp4 (το όνομα πρέπει να τελειώνει σε .mp4). Αν χρειαστεί νέα κωδικοποίηση της ταινίας, η δημιουργία μπορεί να διαρκέσει μία ώρα ή περισσότερο. Η ίδια η ταινία είναι το δόλωμα, γι' αυτό δεν προστίθεται ξεχωριστό κρυφό κοντέινερ. Προσοχή: αν άλλο πρόγραμμα (επεξεργασίας, μετατροπής) ξαναγράψει την ταινία, το κοντέινερ χάνεται. Αν κάποτε το ανοίξετε με το ίδιο το VeraCrypt, επιλέξτε SHA-512 και PIM 1415 – αλλιώς το VeraCrypt δοκιμάζει κάθε αλγόριθμο και το άνοιγμα διαρκεί πολλά λεπτά.</value>
+  </data>
+  <data name="Wiz_P4Film" xml:space="preserve">
+    <value>Κωδικός του κοντέινερ στην ταινία</value>
+  </data>
+  <data name="Film_Source" xml:space="preserve">
+    <value>Ταινία:</value>
+  </data>
+  <data name="Help_FilmSource" xml:space="preserve">
+    <value>Επιλέξτε μια πραγματική ταινία (MP4, MKV, AVI, MOV, WMV και άλλα – επίσης H.265/HEVC, AV1, 10 bit). Το πρωτότυπο δεν αλλάζει. Χρειάζεται το ffmpeg (λαμβάνεται την πρώτη φορά, με τη συγκατάθεσή σας). Εσείς επιλέγετε αν η ταινία θα κωδικοποιηθεί ξανά ή θα κρατήσει την ποιότητά της. Υπότιτλοι, κεφάλαια και στοιχεία τίτλου δεν μεταφέρονται. Το νέο αρχείο παίρνει τις ημερομηνίες της αρχικής ταινίας.</value>
+  </data>
+  <data name="Film_Filter" xml:space="preserve">
+    <value>Ταινίες</value>
+  </data>
+  <data name="Film_Probing" xml:space="preserve">
+    <value>Ανάγνωση της ταινίας…</value>
+  </data>
+  <data name="Film_Info" xml:space="preserve">
+    <value>Διάρκεια {0}, καρέ {1}, μέγεθος {2}</value>
+  </data>
+  <data name="Film_ErrProbe" xml:space="preserve">
+    <value>Αυτό το αρχείο δεν μπορεί να διαβαστεί ως ταινία.</value>
+  </data>
+  <data name="Film_ErrNoSource" xml:space="preserve">
+    <value>Επιλέξτε μια ταινία.</value>
+  </data>
+  <data name="Film_ErrSameFile" xml:space="preserve">
+    <value>Το νέο αρχείο πρέπει να διαφέρει από την αρχική ταινία.</value>
+  </data>
+  <data name="Film_ContainerSize" xml:space="preserve">
+    <value>Μέγεθος κοντέινερ:</value>
+  </data>
+  <data name="Help_FilmContainerSize" xml:space="preserve">
+    <value>Πόσος χώρος υπάρχει μέσα στην ταινία για τα αρχεία σας.</value>
+  </data>
+  <data name="Film_TotalSize" xml:space="preserve">
+    <value>Συνολικό μέγεθος αρχείου:</value>
+  </data>
+  <data name="Help_FilmTotalSize" xml:space="preserve">
+    <value>Πόσο μεγάλο θα είναι το έτοιμο αρχείο (το πρόγραμμα το δημιουργεί ακριβώς σε αυτό το μέγεθος). Πιο πειστικό είναι περίπου το μέγεθος του πρωτοτύπου. Ό,τι μένει μετά το κοντέινερ πηγαίνει στην ταινία – αν δεν φτάνει, η ταινία κωδικοποιείται ξανά με χαμηλότερο ρυθμό bit.</value>
+  </data>
+  <data name="Film_PlanCopy" xml:space="preserve">
+    <value>Απομένουν {0} για την ταινία. Η ταινία χωρά χωρίς νέα κωδικοποίηση – η ποιότητα δεν αλλάζει.</value>
+  </data>
+  <data name="Film_PlanTranscode" xml:space="preserve">
+    <value>Απομένουν {0} για την ταινία. Η ταινία θα κωδικοποιηθεί ξανά: βίντεο περίπου {1} kbit/s (για αυτή την ανάλυση συνιστώνται τουλάχιστον {2} kbit/s).</value>
+  </data>
+  <data name="Film_WarnImpossible" xml:space="preserve">
+    <value>Δεν μένει αρκετός χώρος για την ταινία. Μικρύνετε το κοντέινερ ή μεγαλώστε το συνολικό μέγεθος.</value>
+  </data>
+  <data name="Film_WarnLowQuality" xml:space="preserve">
+    <value>Προσοχή: ο ρυθμός bit είναι χαμηλός – η ταινία θα φαίνεται άσχημα, κάτι που μπορεί να κινήσει υποψίες.</value>
+  </data>
+  <data name="Film_WarnRatio" xml:space="preserve">
+    <value>Προσοχή: το κοντέινερ είναι μεγάλο μέρος του αρχείου (πάνω από 25 %). Ένας ειδικός με πρόγραμμα ανάλυσης MP4 θα δει πιο εύκολα την ασυμφωνία. Συνιστάται έως 20 %.</value>
+  </data>
+  <data name="Film_ErrImpossible" xml:space="preserve">
+    <value>Αυτά τα μεγέθη δεν λειτουργούν – δείτε τη σημείωση παραπάνω.</value>
+  </data>
+  <data name="Film_AskContinue" xml:space="preserve">
+    <value>Συνέχεια παρ' όλα αυτά;</value>
+  </data>
+  <data name="Film_StageTranscode" xml:space="preserve">
+    <value>Νέα κωδικοποίηση της ταινίας: {0} %, απομένουν περίπου {1}. Μπορείτε να σταματήσετε με το "Άκυρο".</value>
+  </data>
+  <data name="Film_StageRemux" xml:space="preserve">
+    <value>Μεταφορά της ταινίας σε MP4 (χωρίς νέα κωδικοποίηση): {0} %, απομένουν περίπου {1}. Μπορείτε να σταματήσετε με το "Άκυρο".</value>
+  </data>
+  <data name="Film_ErrNoFfmpeg" xml:space="preserve">
+    <value>Το ffmpeg λείπει ή είναι κατεστραμμένο – επιλέξτε ξανά την ταινία για να το λάβετε.</value>
+  </data>
+  <data name="Film_Done" xml:space="preserve">
+    <value>Το κοντέινερ σε ταινία είναι έτοιμο. Παίζει σαν συνηθισμένη ταινία και ανοίγει στο MaxaVault με τον κωδικό.</value>
+  </data>
+  <data name="Wiz_WithHidden" xml:space="preserve">
+    <value>Με κρυφό κοντέινερ μέσα (δόλωμα + πραγματικά αρχεία)</value>
+  </data>
+  <data name="Help_Hidden" xml:space="preserve">
+    <value>Το κοντέινερ έχει δύο κωδικούς. Ο πρώτος ανοίγει το εξωτερικό τμήμα – ένα δόλωμα με πειστικά προσωπικά αρχεία που μπορείτε να δείξετε υπό πίεση. Ο δεύτερος ανοίγει το κρυφό κοντέινερ με τα πραγματικά αρχεία. Κανείς δεν μπορεί να αποδείξει ότι το κρυφό υπάρχει. Πότε: αν κάποιος μπορεί να σας αναγκάσει να αποκαλύψετε κωδικό. Κίνδυνος: η εγγραφή στο εξωτερικό τμήμα χωρίς προστασία του κρυφού κοντέινερ μπορεί να αντικαταστήσει τα κρυφά αρχεία.</value>
+  </data>
+  <data name="Wiz_HiddenNote" xml:space="preserve">
+    <value>Προσοχή: η εγγραφή στο εξωτερικό τμήμα μπορεί να αντικαταστήσει τα κρυφά αρχεία, αν η προστασία δεν είναι ενεργή. Γι' αυτό μετά τη δημιουργία το πρόγραμμα ανοίγει το εξωτερικό τμήμα με προστασία – προσθέστε τότε το δόλωμα. Αργότερα γράφετε στο εξωτερικό τμήμα μόνο με προστασία («Άνοιγμα» → «Για προχωρημένους»).</value>
+  </data>
+  <data name="Wiz_P2" xml:space="preserve">
+    <value>Πού και με ποιο όνομα;</value>
+  </data>
+  <data name="Wiz_File" xml:space="preserve">
+    <value>Αρχείο κοντέινερ:</value>
+  </data>
+  <data name="Help_WizFile" xml:space="preserve">
+    <value>Επιλέξτε ουδέτερο όνομα χωρίς λέξεις όπως «μυστικό» ή «κρυπτογραφημένο». Ένα υπάρχον αρχείο δεν αντικαθίσταται ποτέ.</value>
+  </data>
+  <data name="Wiz_NameIdeas" xml:space="preserve">
+    <value>Ιδέες για όνομα:</value>
+  </data>
+  <data name="Wiz_FreeSpace" xml:space="preserve">
+    <value>Ελεύθερος χώρος στη μονάδα {0} – {1}</value>
+  </data>
+  <data name="Wiz_P3" xml:space="preserve">
+    <value>Πόσο μεγάλο;</value>
+  </data>
+  <data name="Wiz_Size" xml:space="preserve">
+    <value>Μέγεθος κοντέινερ:</value>
+  </data>
+  <data name="Help_Size" xml:space="preserve">
+    <value>Ολόκληρο το μέγεθος δεσμεύεται αμέσως στον δίσκο. Το πρόγραμμα κάνει το μέγεθος μη στρογγυλό (± έως 3 %), ώστε να μην προδίδει κοντέινερ. Η δημιουργία μεγάλου κοντέινερ θέλει χρόνο – το αρχείο γεμίζει με τυχαία δεδομένα.</value>
+  </data>
+  <data name="Wiz_HiddenSize" xml:space="preserve">
+    <value>Μέγεθος κρυφού κοντέινερ:</value>
+  </data>
+  <data name="Help_HiddenSize" xml:space="preserve">
+    <value>Το κρυφό βρίσκεται στο τέλος του κοντέινερ. Το πολύ 70 % του μεγέθους, για να μένει χώρος για το δόλωμα.</value>
+  </data>
+  <data name="Wiz_NaturalNote" xml:space="preserve">
+    <value>Τουλάχιστον 10 MB. Το ακριβές μέγεθος θα διαφέρει λίγο (φυσικό, μη στρογγυλό).</value>
+  </data>
+  <data name="Wiz_P4" xml:space="preserve">
+    <value>Κωδικός πρόσβασης</value>
+  </data>
+  <data name="Wiz_P4Outer" xml:space="preserve">
+    <value>Κωδικός του εξωτερικού τμήματος (δόλωμα)</value>
+  </data>
+  <data name="Wiz_Confirm" xml:space="preserve">
+    <value>Επαναλάβετε τον κωδικό:</value>
+  </data>
+  <data name="Help_NewPassword" xml:space="preserve">
+    <value>Συνιστάται: τουλάχιστον 20 χαρακτήρες, π.χ. μια πρόταση με ψηφία. Ένας ξεχασμένος κωδικός ΔΕΝ ανακτάται – παρά μόνο με το κλειδί ανάκτησης από το τελευταίο βήμα.</value>
+  </data>
+  <data name="Wiz_P5" xml:space="preserve">
+    <value>Κωδικός του κρυφού κοντέινερ</value>
+  </data>
+  <data name="Help_HiddenPassword" xml:space="preserve">
+    <value>Διαφορετικός από τον κωδικό του δολώματος. Μην πείτε ποτέ αυτόν τον κωδικό σε κανέναν.</value>
+  </data>
+  <data name="Wiz_HiddenPwNote" xml:space="preserve">
+    <value>Τα αρχεία-κλειδιά από το προηγούμενο βήμα ισχύουν και για το κρυφό κοντέινερ.</value>
+  </data>
+  <data name="Wiz_P6" xml:space="preserve">
+    <value>Κλειδί ανάκτησης</value>
+  </data>
+  <data name="Wiz_MakeRecovery" xml:space="preserve">
+    <value>Δημιουργία κλειδιού ανάκτησης (συνιστάται)</value>
+  </data>
+  <data name="Help_Recovery" xml:space="preserve">
+    <value>Αν ξεχάσετε τον κωδικό, ορίζετε νέο με αυτό το κλειδί. Το κλειδί είναι ενσωματωμένο στο ίδιο το κοντέινερ και ισχύει και μετά από αλλαγή κωδικού. Γράψτε το σε χαρτί – όχι στον υπολογιστή. Κίνδυνος: όποιος βρει το χαρτί και το κοντέινερ μπαίνει μέσα.</value>
+  </data>
+  <data name="Wiz_RecoveryMain" xml:space="preserve">
+    <value>Κλειδί ανάκτησης – γράψτε το σε χαρτί:</value>
+  </data>
+  <data name="Wiz_RecoveryOuter" xml:space="preserve">
+    <value>Κλειδί για το εξωτερικό τμήμα (δόλωμα):</value>
+  </data>
+  <data name="Wiz_RecoveryHidden" xml:space="preserve">
+    <value>Κλειδί για το κρυφό κοντέινερ (φυλάξτε το ξεχωριστά):</value>
+  </data>
+  <data name="Wiz_Written" xml:space="preserve">
+    <value>Έγραψα το κλειδί ή τα κλειδιά σε χαρτί</value>
+  </data>
+  <data name="Wiz_OpenDecoy" xml:space="preserve">
+    <value>Μετά τη δημιουργία, άνοιγμα του εξωτερικού τμήματος με προστασία για να προσθέσω το δόλωμα</value>
+  </data>
+  <data name="Help_Decoy" xml:space="preserve">
+    <value>Το δόλωμα πρέπει να δείχνει χρησιμοποιημένο: προσθέστε προσωπικά αρχεία με πειστικό μέγεθος (φωτογραφίες, έγγραφα). Αυτή τη στιγμή το πρόγραμμα γνωρίζει και τους δύο κωδικούς και προστατεύει το κρυφό κοντέινερ όσο γράφετε.</value>
+  </data>
+  <data name="Wiz_Working" xml:space="preserve">
+    <value>Δημιουργία…</value>
+  </data>
+  <data name="Wiz_DontClose" xml:space="preserve">
+    <value>Μη σβήσετε τον υπολογιστή.</value>
+  </data>
+  <data name="Wiz_ErrFolder" xml:space="preserve">
+    <value>Ο φάκελος δεν υπάρχει.</value>
+  </data>
+  <data name="Wiz_ErrExists" xml:space="preserve">
+    <value>Τέτοιο αρχείο υπάρχει ήδη. Επιλέξτε άλλο όνομα – ένα υπάρχον αρχείο δεν αντικαθίσταται ποτέ.</value>
+  </data>
+  <data name="Wiz_ErrSize" xml:space="preserve">
+    <value>Πληκτρολογήστε μέγεθος τουλάχιστον 10 MB.</value>
+  </data>
+  <data name="Wiz_ErrNoSpace" xml:space="preserve">
+    <value>Δεν υπάρχει αρκετός χώρος στον δίσκο (ελεύθερα: {0}).</value>
+  </data>
+  <data name="Wiz_ErrHiddenSize" xml:space="preserve">
+    <value>Το μέγεθος του κρυφού πρέπει να είναι από 5 MB έως {0}.</value>
+  </data>
+  <data name="Wiz_ErrTooLong" xml:space="preserve">
+    <value>Ο κωδικός είναι πολύ μεγάλος (το πολύ 128 byte).</value>
+  </data>
+  <data name="Wiz_ErrMismatch" xml:space="preserve">
+    <value>Οι δύο κωδικοί δεν ταιριάζουν.</value>
+  </data>
+  <data name="Wiz_ErrSameAsOuter" xml:space="preserve">
+    <value>Ο κρυφός κωδικός πρέπει να διαφέρει από τον κωδικό του δολώματος.</value>
+  </data>
+  <data name="Wiz_AskWeak" xml:space="preserve">
+    <value>Ο κωδικός είναι αδύναμος και μπορεί να παραβιαστεί. Συνέχεια παρ' όλα αυτά;</value>
+  </data>
+  <data name="Wiz_ErrWritten" xml:space="preserve">
+    <value>Επιβεβαιώστε ότι γράψατε το κλειδί – ή καταργήστε την επιλογή.</value>
+  </data>
+  <data name="Strength_Weak" xml:space="preserve">
+    <value>Αδύναμος</value>
+  </data>
+  <data name="Strength_Medium" xml:space="preserve">
+    <value>Μέτριος</value>
+  </data>
+  <data name="Strength_Strong" xml:space="preserve">
+    <value>Ισχυρός</value>
+  </data>
+  <data name="Strength_VeryStrong" xml:space="preserve">
+    <value>Πολύ ισχυρός</value>
+  </data>
+  <data name="Wiz_StageFill" xml:space="preserve">
+    <value>Δημιουργία και διαμόρφωση του αρχείου…</value>
+  </data>
+  <data name="Wiz_StageRecovery" xml:space="preserve">
+    <value>Εγγραφή του κλειδιού ανάκτησης…</value>
+  </data>
+  <data name="Wiz_StageDecoy" xml:space="preserve">
+    <value>Άνοιγμα του εξωτερικού τμήματος με προστασία…</value>
+  </data>
+  <data name="Wiz_Failed" xml:space="preserve">
+    <value>Το κοντέινερ δεν δημιουργήθηκε.</value>
+  </data>
+  <data name="Wiz_Done" xml:space="preserve">
+    <value>Το κοντέινερ δημιουργήθηκε. Ανοίξτε το με το «Άνοιγμα».</value>
+  </data>
+  <data name="Wiz_DoneDecoy" xml:space="preserve">
+    <value>Το κοντέινερ δημιουργήθηκε. Το εξωτερικό τμήμα είναι ανοιχτό με προστασία – προσθέστε το δόλωμα και κλείστε το.</value>
+  </data>
+  <data name="Help_KindGame" xml:space="preserve">
+    <value>Το κοντέινερ μοιάζει με αρχείο δεδομένων παιχνιδιού (π.χ. textures_02.pak) και το πρόγραμμα προτείνει να μπει στον φάκελο ενός παιχνιδιού (Steam, Epic, C:\Games). Πότε: αν υπάρχουν εγκατεστημένα παιχνίδια – εκεί τα μεγάλα άγνωστα αρχεία είναι συνηθισμένα. Κίνδυνοι: μια ενημέρωση, ένας έλεγχος αρχείων ή η απεγκατάσταση του παιχνιδιού μπορεί να διαγράψει ή να αντικαταστήσει το άγνωστο αρχείο – κρατήστε αντίγραφο ασφαλείας. Ένας ειδικός μπορεί να δει ότι το αρχείο δεν ανήκει στο παιχνίδι.</value>
+  </data>
+  <data name="Help_KindVhd" xml:space="preserve">
+    <value>Το κοντέινερ μοιάζει με είδωλο εικονικού δίσκου (π.χ. old_laptop.vhdx) – ένα παλιό αντίγραφο ασφαλείας ή μια εικονική μηχανή. Πότε: για μεγάλα κοντέινερ (πολλά GB), επειδή τέτοια είδωλα είναι συνήθως μεγάλα. Κίνδυνοι: αν κάποιος κάνει διπλό κλικ στο .vhdx, τα Windows προσπαθούν να το συνδέσουν και αναφέρουν ότι είναι κατεστραμμένο. Ένας ειδικός μπορεί να διαπιστώσει ότι δεν υπάρχει πραγματικός δίσκος μέσα.</value>
+  </data>
+  <data name="Help_KindArchive" xml:space="preserve">
+    <value>Το κοντέινερ μοιάζει με συμπιεσμένο αρχείο (π.χ. photos_2019.7z). Πότε: για μεσαία μεγέθη, σε φάκελο με έγγραφα ή αντίγραφα ασφαλείας. Κίνδυνοι: ένα πρόγραμμα συμπίεσης (7-Zip, WinRAR) θα πει ότι το αρχείο είναι κατεστραμμένο – πειστικό για παλιό αρχείο, αλλά ένας περίεργος μπορεί να υποψιαστεί κάτι. Μην το «επιδιορθώσετε» ποτέ με πρόγραμμα συμπίεσης – αυτό καταστρέφει το κοντέινερ.</value>
+  </data>
+  <data name="Film_ErrExtension" xml:space="preserve">
+    <value>Ένα κοντέινερ σε ταινία πρέπει να έχει την επέκταση .mp4 (μέσα είναι πάντα MP4). Άλλη επέκταση, π.χ. .mkv, προδίδει το αρχείο στον πρώτο έλεγχο.</value>
+  </data>
+  <data name="Tr_Title" xml:space="preserve">
+    <value>Νέα κωδικοποίηση της ταινίας</value>
+  </data>
+  <data name="Tr_Warning" xml:space="preserve">
+    <value>Η ταινία πρέπει να κωδικοποιηθεί ξανά. Αυτό απασχολεί τον επεξεργαστή για πολλή ώρα. Σε αδύναμο ή παλιό υπολογιστή (ιδίως παλιό φορητό με σκονισμένη ψύξη) είναι καλύτερα να μην το κάνετε: μπορεί να υπερθερμανθεί και να επανεκκινηθεί ή να σβήσει στη μέση.</value>
+  </data>
+  <data name="Tr_Measuring" xml:space="preserve">
+    <value>Μέτρηση της ταχύτητας σε σύντομο δείγμα της ταινίας…</value>
+  </data>
+  <data name="Tr_Measured" xml:space="preserve">
+    <value>Αναμενόμενος χρόνος (μετρημένος σε αυτόν τον υπολογιστή με αυτή την ταινία):</value>
+  </data>
+  <data name="Tr_MeasureFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η μέτρηση της ταχύτητας.</value>
+  </data>
+  <data name="Tr_Fast" xml:space="preserve">
+    <value>Γρήγορα – {0} (και οι {2} πυρήνες, ~100 %)</value>
+  </data>
+  <data name="Tr_Balanced" xml:space="preserve">
+    <value>Ισορροπημένα – {0} ({1} από {2} πυρήνες· ο υπολογιστής παραμένει εύχρηστος)</value>
+  </data>
+  <data name="Tr_Gentle" xml:space="preserve">
+    <value>Ήπια – {0} ({1} από {2} πυρήνες, χαμηλή προτεραιότητα· για παλιούς υπολογιστές)</value>
+  </data>
+  <data name="Tr_TimeHM" xml:space="preserve">
+    <value>~{0} ώ. {1} λ.</value>
+  </data>
+  <data name="Tr_TimeM" xml:space="preserve">
+    <value>~{0} λ.</value>
+  </data>
+  <data name="Tr_Note" xml:space="preserve">
+    <value>Στη διάρκεια της εργασίας θα βλέπετε την πρόοδο και τον χρόνο που απομένει και μπορείτε να σταματήσετε όποτε θέλετε. Η αρχική ταινία δεν αλλάζει.</value>
+  </data>
+  <data name="Tr_Start" xml:space="preserve">
+    <value>Έναρξη</value>
+  </data>
+  <data name="Help_LoadFast" xml:space="preserve">
+    <value>Χρησιμοποιεί όλον τον επεξεργαστή. Ο συντομότερος χρόνος, αλλά στο μεταξύ ο υπολογιστής είναι αργός και ζεσταίνεται. Μόνο για υπολογιστή με καλή ψύξη.</value>
+  </data>
+  <data name="Help_LoadBalanced" xml:space="preserve">
+    <value>Χρησιμοποιεί περίπου τον μισό επεξεργαστή με χαμηλότερη προτεραιότητα. Διαρκεί περισσότερο, αλλά μπορείτε να συνεχίσετε να εργάζεστε. Συνιστάται.</value>
+  </data>
+  <data name="Help_LoadGentle" xml:space="preserve">
+    <value>Χρησιμοποιεί περίπου το ένα τέταρτο του επεξεργαστή με τη χαμηλότερη προτεραιότητα. Διαρκεί περισσότερο απ' όλα, αλλά ζεσταίνει λιγότερο τον υπολογιστή. Για παλιούς φορητούς.</value>
+  </data>
+  <data name="Film_WarnName" xml:space="preserve">
+    <value>Το όνομα περιέχει λέξεις που δεν ταιριάζουν με το περιεχόμενο: {0}. Μέσα η ταινία είναι πάντα H.264 + AAC σε MP4 – ένα εργαλείο όπως το MediaInfo δείχνει αμέσως την ασυμφωνία.
+
+Να μείνει παρ' όλα αυτά αυτό το όνομα;</value>
+  </data>
+  <data name="Set_SecureDesktop" xml:space="preserve">
+    <value>Πληκτρολόγηση των κωδικών σε ασφαλή οθόνη</value>
+  </data>
+  <data name="Help_SecureDesktop" xml:space="preserve">
+    <value>Μετά το «Άνοιγμα» η οθόνη αλλάζει σε ξεχωριστή, προστατευμένη επιφάνεια εργασίας (όπως το μήνυμα UAC των Windows) και ο κωδικός πληκτρολογείται εκεί. Τα συνηθισμένα keylogger και τα προγράμματα καταγραφής οθόνης εκτελούνται στην κανονική επιφάνεια εργασίας και δεν τη βλέπουν. ΔΕΝ προστατεύει από ιό με δικαιώματα διαχειριστή. Η οθόνη κλείνει μόνη της μετά από 2 λεπτά.</value>
+  </data>
+  <data name="Open_SecureNote" xml:space="preserve">
+    <value>Ο κωδικός πληκτρολογείται σε ασφαλή οθόνη αφού πατήσετε «Άνοιγμα».</value>
+  </data>
+  <data name="Open_HiddenSecureNote" xml:space="preserve">
+    <value>Και ο κωδικός του κρυφού κοντέινερ ζητείται στην ασφαλή οθόνη.</value>
+  </data>
+  <data name="Err_SecureDesktop" xml:space="preserve">
+    <value>Η ασφαλής οθόνη δεν είναι διαθέσιμη – πληκτρολογήστε τον κωδικό εδώ.</value>
+  </data>
+  <data name="Sec_Info" xml:space="preserve">
+    <value>Ασφαλής οθόνη: άλλα προγράμματα δεν βλέπουν τι πληκτρολογείτε εδώ. Enter – άνοιγμα, Esc – άκυρο.</value>
+  </data>
+  <data name="Set_ClearClipboard" xml:space="preserve">
+    <value>Εκκαθάριση του προχείρου στον πανικό και στην έξοδο</value>
+  </data>
+  <data name="Help_ClearClipboard" xml:space="preserve">
+    <value>Το πρόχειρο μπορεί να περιέχει κείμενο που αντιγράφηκε από αρχείο του κοντέινερ. Καθαρίζεται στον πανικό και κατά την έξοδο από το πρόγραμμα. Ένας κωδικός που επικολλάται σε πεδίο κωδικού αφαιρείται πάντα αμέσως από το πρόχειρο. Τα πεδία κωδικών δεν αντιγράφονται.</value>
+  </data>
+  <data name="Set_CheckAntivirus" xml:space="preserve">
+    <value>Έλεγχος του προγράμματος προστασίας από ιούς κατά την εκκίνηση</value>
+  </data>
+  <data name="Help_CheckAntivirus" xml:space="preserve">
+    <value>Ρωτά τα Windows ποιο πρόγραμμα προστασίας από ιούς είναι καταχωρισμένο (Defender, Kaspersky, ESET, Avast και άλλα) και αν είναι ενεργό και ενημερωμένο. Αν όχι – μόνο μια προειδοποίηση. Το MaxaVault δεν είναι πρόγραμμα προστασίας από ιούς: ένα keylogger ή ένας ιός στον υπολογιστή βλέπει τι κάνετε, όποιο πρόγραμμα κι αν χρησιμοποιείτε.</value>
+  </data>
+  <data name="Av_Unknown" xml:space="preserve">
+    <value>Προστασία από ιούς: δεν μπορεί να ελεγχθεί σε αυτά τα Windows.</value>
+  </data>
+  <data name="Av_None" xml:space="preserve">
+    <value>Προστασία από ιούς: καμία καταχωρισμένη στα Windows.</value>
+  </data>
+  <data name="Av_Label" xml:space="preserve">
+    <value>Προστασία από ιούς:</value>
+  </data>
+  <data name="Av_Off" xml:space="preserve">
+    <value>ανενεργή</value>
+  </data>
+  <data name="Av_Old" xml:space="preserve">
+    <value>μη ενημερωμένη</value>
+  </data>
+  <data name="Av_Ok" xml:space="preserve">
+    <value>ενεργή και ενημερωμένη</value>
+  </data>
+  <data name="Av_Warn" xml:space="preserve">
+    <value>Δεν υπάρχει ενεργό και ενημερωμένο πρόγραμμα προστασίας από ιούς. Ένα keylogger ή ένας ιός θα μπορούσε να δει τους κωδικούς και τα αρχεία σας. Ενεργοποιήστε το ή ενημερώστε το πριν χρησιμοποιήσετε κοντέινερ.</value>
+  </data>
+  <data name="Sig_Valid" xml:space="preserve">
+    <value>Ψηφιακή υπογραφή του MaxaVault: έγκυρη.</value>
+  </data>
+  <data name="Sig_Unsigned" xml:space="preserve">
+    <value>Ψηφιακή υπογραφή του MaxaVault: αυτή η έκδοση δεν είναι υπογεγραμμένη – μια τροποποίηση του προγράμματος δεν μπορεί να εντοπιστεί. Κάντε λήψη μόνο από τον επίσημο ιστότοπο.</value>
+  </data>
+  <data name="Sig_Invalid" xml:space="preserve">
+    <value>Ψηφιακή υπογραφή του MaxaVault: ΜΗ ΕΓΚΥΡΗ – το πρόγραμμα τροποποιήθηκε μετά την υπογραφή.</value>
+  </data>
+  <data name="Sig_Unknown" xml:space="preserve">
+    <value>Ψηφιακή υπογραφή του MaxaVault: δεν μπορεί να ελεγχθεί.</value>
+  </data>
+  <data name="Sig_InvalidWarn" xml:space="preserve">
+    <value>Η ψηφιακή υπογραφή του MaxaVault ΔΕΝ ΕΙΝΑΙ ΕΓΚΥΡΗ – τα αρχεία του προγράμματος άλλαξαν μετά την υπογραφή. Μην πληκτρολογήσετε κωδικούς. Κατεβάστε ξανά το MaxaVault από τον επίσημο ιστότοπο.</value>
+  </data>
+  <data name="Wiz_KeyfileTip" xml:space="preserve">
+    <value>Για σημαντικά κοντέινερ: προσθέστε ένα αρχείο-κλειδί από USB στικ που φυλάτε ξεχωριστά – τότε ο κωδικός μόνος του δεν αρκεί.</value>
+  </data>
+  <data name="Wiz_KeyfileLocal" xml:space="preserve">
+    <value>Το αρχείο-κλειδί βρίσκεται σε αυτόν τον υπολογιστή. Είναι ασφαλέστερο σε USB στικ που φυλάτε ξεχωριστά.</value>
+  </data>
+  <data name="Film_ModeKeep" xml:space="preserve">
+    <value>Χωρίς νέα κωδικοποίηση – η ταινία κρατά την ποιότητά της</value>
+  </data>
+  <data name="Film_ModeTranscode" xml:space="preserve">
+    <value>Με νέα κωδικοποίηση – στο συνολικό μέγεθος που επιλέγω</value>
+  </data>
+  <data name="Help_FilmModeKeep" xml:space="preserve">
+    <value>Το βίντεο μεταφέρεται σε MP4 αμετάβλητο (H.264, HEVC/H.265 ή AV1) – γρήγορα (λεπτά) και χωρίς απώλειες. Το έτοιμο αρχείο έχει το μέγεθος της ταινίας συν το κοντέινερ. Το HEVC παίζει στο VLC, στο PotPlayer, σε τηλεοράσεις και στα Windows με τη δωρεάν επέκταση HEVC. Ο ήχος που δεν δέχεται το MP4 (DTS, TrueHD) γίνεται AAC· το 5.1 μένει 5.1.</value>
+  </data>
+  <data name="Help_FilmModeTranscode" xml:space="preserve">
+    <value>Η ταινία κωδικοποιείται ξανά σε H.264, ώστε το έτοιμο αρχείο να έχει ακριβώς το μέγεθος που επιλέγετε (για παράδειγμα, το μέγεθος του πρωτοτύπου). Παίζει παντού, αλλά διαρκεί πολύ (περίπου μία ώρα σε αυτόν τον υπολογιστή) και η ποιότητα είναι λίγο χαμηλότερη.</value>
+  </data>
+  <data name="Film_ErrProbeEmpty" xml:space="preserve">
+    <value>Το ενσωματωμένο ffmpeg δεν επέστρεψε δεδομένα. Ίσως το εμποδίζει το πρόγραμμα προστασίας από ιούς – επιτρέψτε σε αυτό τον φάκελο του MaxaVault (ffmpeg\ffmpeg.exe και ffprobe.exe) και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="Set_ExitOnPanic" xml:space="preserve">
+    <value>Έξοδος από το πρόγραμμα μετά τον πανικό</value>
+  </data>
+  <data name="Help_ExitOnPanic" xml:space="preserve">
+    <value>Μετά τον πανικό το MaxaVault κλείνει και το ίδιο, ώστε τίποτα στην οθόνη να μη δείχνει ότι εκτελούνταν. Ανενεργό – το πρόγραμμα μένει ανοιχτό μετά το κλείσιμο των κοντέινερ.</value>
+  </data>
+  <data name="Film_ErrContained" xml:space="preserve">
+    <value>Το πρόγραμμα προστασίας από ιούς απομόνωσε το ενσωματωμένο ffmpeg (για παράδειγμα το "Auto-Containment" του COMODO): εκτελείται, αλλά τα αρχεία του καταλήγουν στο sandbox του (C:\VTRoot) και όχι εκεί που τα χρειάζεται το MaxaVault. Προσθέστε τον φάκελο του MaxaVault (C:\Program Files\MaxaVault ή τον φάκελο της φορητής έκδοσης) στα αξιόπιστα προγράμματα ή στις εξαιρέσεις απομόνωσης και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="Pw_Lower" xml:space="preserve">
+    <value>πεζά</value>
+  </data>
+  <data name="Pw_Upper" xml:space="preserve">
+    <value>κεφαλαία</value>
+  </data>
+  <data name="Pw_Digits" xml:space="preserve">
+    <value>ψηφία</value>
+  </data>
+  <data name="Pw_Symbols" xml:space="preserve">
+    <value>σύμβολα</value>
+  </data>
+  <data name="Pw_Other" xml:space="preserve">
+    <value>κυριλλικά/άλλα</value>
+  </data>
+  <data name="Pw_TimeInstant" xml:space="preserve">
+    <value>αμέσως</value>
+  </data>
+  <data name="Pw_TimeSec" xml:space="preserve">
+    <value>{0} δ.</value>
+  </data>
+  <data name="Pw_TimeMin" xml:space="preserve">
+    <value>{0} λ.</value>
+  </data>
+  <data name="Pw_TimeHour" xml:space="preserve">
+    <value>{0} ώ.</value>
+  </data>
+  <data name="Pw_TimeDay" xml:space="preserve">
+    <value>{0} ημέρες</value>
+  </data>
+  <data name="Pw_TimeYear" xml:space="preserve">
+    <value>{0} χρόνια</value>
+  </data>
+  <data name="Pw_TimeHuge" xml:space="preserve">
+    <value>πάνω από ένα δισεκατομμύριο χρόνια</value>
+  </data>
+  <data name="Ff_Title" xml:space="preserve">
+    <value>ffmpeg για το κοντέινερ σε ταινία</value>
+  </data>
+  <data name="Ff_Intro" xml:space="preserve">
+    <value>Ένα κοντέινερ σε ταινία χρειάζεται το ffmpeg – ένα δωρεάν πρόγραμμα βίντεο (άδεια LGPL). Δεν περιλαμβάνεται στο MaxaVault.</value>
+  </data>
+  <data name="Ff_Note" xml:space="preserve">
+    <value>Το MaxaVault δέχεται μόνο αυτή ακριβώς την έκδοση: το αρχείο ελέγχεται με το άθροισμα ελέγχου του και μια άλλη έκδοση ή ένα τροποποιημένο αρχείο απορρίπτεται. Ένα ffmpeg που υπάρχει ήδη στον υπολογιστή δεν χρησιμοποιείται (μπορεί να είναι άλλη έκδοση ή τροποποιημένο).</value>
+  </data>
+  <data name="Ff_Failed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ρύθμιση του αρχείου.</value>
+  </data>
+  <data name="Ff_Step1" xml:space="preserve">
+    <value>1. Κατεβάστε την ελεγμένη έκδοση του ffmpeg στο πρόγραμμα περιήγησης (ένα αρχείο, περίπου {0}).</value>
+  </data>
+  <data name="Ff_OpenPage" xml:space="preserve">
+    <value>Άνοιγμα της σελίδας λήψης</value>
+  </data>
+  <data name="Ff_Step2" xml:space="preserve">
+    <value>2. Όταν τελειώσει η λήψη, επιλέξτε το αρχείο. Το MaxaVault το ελέγχει και το βάζει δίπλα στο πρόγραμμα.</value>
+  </data>
+  <data name="Ff_PickFile" xml:space="preserve">
+    <value>Επιλογή του ληφθέντος αρχείου…</value>
+  </data>
+  <data name="Ff_AfterOpen" xml:space="preserve">
+    <value>Η λήψη ξεκίνησε στο πρόγραμμα περιήγησης. Όταν τελειώσει, πατήστε «Επιλογή του ληφθέντος αρχείου…».</value>
+  </data>
+  <data name="Ff_Checking" xml:space="preserve">
+    <value>Έλεγχος του αρχείου…</value>
+  </data>
+  <data name="Ff_WrongFile" xml:space="preserve">
+    <value>Αυτό δεν είναι το αναμενόμενο αρχείο ffmpeg (το άθροισμα ελέγχου δεν ταιριάζει) – μπορεί να είναι άλλη έκδοση ή τροποποιημένο, γι' αυτό το MaxaVault δεν θα το χρησιμοποιήσει. Κατεβάστε το ξανά με το κουμπί «Άνοιγμα της σελίδας λήψης».</value>
+  </data>
+  <data name="Fl_Title" xml:space="preserve">
+    <value>Κρυπτογράφηση USB στικ</value>
+  </data>
+  <data name="Fl_Head" xml:space="preserve">
+    <value>Κρυπτογράφηση ολόκληρου του USB στικ</value>
+  </data>
+  <data name="Fl_Disk" xml:space="preserve">
+    <value>USB στικ:</value>
+  </data>
+  <data name="Fl_Refresh" xml:space="preserve">
+    <value>Ανανέωση</value>
+  </data>
+  <data name="Fl_NoDisk" xml:space="preserve">
+    <value>Δεν βρέθηκε USB στικ ή κάρτα μνήμης. Τοποθετήστε ένα και πατήστε «Ανανέωση». Οι εσωτερικοί δίσκοι και οι δίσκοι συστήματος δεν εμφανίζονται ποτέ.</value>
+  </data>
+  <data name="Fl_Portable" xml:space="preserve">
+    <value>Δημιουργία μικρού μη κρυπτογραφημένου διαμερίσματος με φορητό MaxaVault</value>
+  </data>
+  <data name="Help_FlPortable" xml:space="preserve">
+    <value>Ναι – το στικ αποκτά ένα μικρό μη κρυπτογραφημένο διαμέρισμα (περίπου 320 MB) με το MaxaVault αντιγραμμένο από αυτή την εγκατάσταση (ίδια έκδοση, χωρίς διαδίκτυο) και ένα κρυπτογραφημένο διαμέρισμα για όλα τα άλλα. Βολικό: το στικ ανοίγει σε κάθε υπολογιστή. Όμως φαίνεται ότι είναι κρυπτογραφημένο με το MaxaVault. Όχι – κρυπτογραφείται ολόκληρο το στικ και δεν μένει κανένα ορατό ίχνος του MaxaVault (χρειάζεστε το MaxaVault στον υπολογιστή για να το ανοίξετε).</value>
+  </data>
+  <data name="Fl_Quick" xml:space="preserve">
+    <value>Γρήγορα (δεν σβήνει τα παλιά δεδομένα)</value>
+  </data>
+  <data name="Help_FlQuick" xml:space="preserve">
+    <value>Ανενεργό (συνιστάται): ολόκληρο το στικ γεμίζει πρώτα με τυχαία δεδομένα – τα παλιά αρχεία καταστρέφονται και κανείς δεν μπορεί να πει πόσο από το στικ χρησιμοποιείται. Αργό (περίπου 1–2 λεπτά ανά GB). Ενεργό: γράφονται μόνο η αρχή και το τέλος – γρήγορο, αλλά το παλιό περιεχόμενο μένει αναγνώσιμο στον αχρησιμοποίητο χώρο μέχρι να αντικατασταθεί.</value>
+  </data>
+  <data name="Fl_Start" xml:space="preserve">
+    <value>Κρυπτογράφηση του στικ</value>
+  </data>
+  <data name="Fl_Confirm" xml:space="preserve">
+    <value>ΟΛΑ στο {0} θα διαγραφούν. Αυτό δεν αναιρείται. Συνέχεια;</value>
+  </data>
+  <data name="Fl_Stage_partition" xml:space="preserve">
+    <value>Δημιουργία των διαμερισμάτων…</value>
+  </data>
+  <data name="Fl_Stage_copy" xml:space="preserve">
+    <value>Αντιγραφή του φορητού MaxaVault…</value>
+  </data>
+  <data name="Fl_Stage_fill" xml:space="preserve">
+    <value>Κρυπτογράφηση (γέμισμα με τυχαία δεδομένα)…</value>
+  </data>
+  <data name="Fl_Stage_format" xml:space="preserve">
+    <value>Διαμόρφωση του κρυπτογραφημένου τμήματος…</value>
+  </data>
+  <data name="Fl_Done" xml:space="preserve">
+    <value>Το στικ κρυπτογραφήθηκε. Ανοίξτε το με «Άνοιγμα» → «USB στικ…».</value>
+  </data>
+  <data name="Fl_DonePortable" xml:space="preserve">
+    <value>Το στικ κρυπτογραφήθηκε. Το μικρό διαμέρισμα περιέχει το φορητό MaxaVault· ανοίξτε το κρυπτογραφημένο τμήμα με «Άνοιγμα» → «USB στικ…».</value>
+  </data>
+  <data name="Fl_Failed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η κρυπτογράφηση του στικ.</value>
+  </data>
+  <data name="Fl_Whole" xml:space="preserve">
+    <value>ολόκληρο το στικ</value>
+  </data>
+  <data name="Fl_PartitionN" xml:space="preserve">
+    <value>διαμέρισμα {0} ({1})</value>
+  </data>
+  <data name="Fl_NoneToOpen" xml:space="preserve">
+    <value>Δεν βρέθηκε USB στικ με κρυπτογραφημένο τμήμα.</value>
+  </data>
+  <data name="Fl_UpdatePortable" xml:space="preserve">
+    <value>Το USB στικ έχει παλιότερο φορητό MaxaVault ({0}) από αυτό ({1}). Να ενημερωθεί η φορητή έκδοση στο στικ;</value>
+  </data>
+  <data name="Fl_Updated" xml:space="preserve">
+    <value>Η φορητή έκδοση στο στικ ενημερώθηκε.</value>
+  </data>
+  <data name="Fl_UpdateFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ενημέρωση της φορητής έκδοσης.</value>
+  </data>
+  <data name="Item_Flash" xml:space="preserve">
+    <value>USB στικ ({0})</value>
+  </data>
+  <data name="Btn_Flash" xml:space="preserve">
+    <value>USB στικ…</value>
+  </data>
+  <data name="Kind_Flash" xml:space="preserve">
+    <value>Ολόκληρο USB στικ</value>
+  </data>
+  <data name="Help_KindFlash" xml:space="preserve">
+    <value>Κρυπτογραφεί ολόκληρο το USB στικ ή την κάρτα μνήμης (όλα όσα περιέχει διαγράφονται). Εσείς επιλέγετε αν θα δημιουργηθεί μικρό μη κρυπτογραφημένο διαμέρισμα με φορητό MaxaVault. Ανοίγει όπως κάθε κοντέινερ – «Άνοιγμα» → «USB στικ…» – και με το VeraCrypt.</value>
+  </data>
+  <data name="Fl_HiddenPercent" xml:space="preserve">
+    <value>Μέγεθος κρυφού κοντέινερ (μερίδιο του κρυπτογραφημένου τμήματος):</value>
+  </data>
+  <data name="Fl_Stage_recovery" xml:space="preserve">
+    <value>Εγγραφή των κλειδιών ανάκτησης…</value>
+  </data>
+  <data name="Fl_Stage_decoy" xml:space="preserve">
+    <value>Άνοιγμα του εξωτερικού τμήματος με προστασία…</value>
+  </data>
+  <data name="Pw_Stats2" xml:space="preserve">
+    <value>{0} χαρακτήρες · {1}</value>
+  </data>
+  <data name="Pw_CrackHead" xml:space="preserve">
+    <value>Χρόνος παραβίασης (μέσος, κατά προσέγγιση):</value>
+  </data>
+  <data name="Pw_CrackOneGpu" xml:space="preserve">
+    <value>1 κάρτα γραφικών – {0}</value>
+  </data>
+  <data name="Pw_CrackFarm" xml:space="preserve">
+    <value>1000 κάρτες γραφικών – {0}</value>
+  </data>
+  <data name="Pw_CrackState" xml:space="preserve">
+    <value>ένα κράτος με τεράστιους πόρους – {0}</value>
+  </data>
+  <data name="Pw_KeyfileNote" xml:space="preserve">
+    <value>Με αρχείο-κλειδί η παραβίαση του κωδικού είναι πρακτικά αδύνατη – όσο το αρχείο-κλειδί φυλάσσεται χωριστά από το κοντέινερ.</value>
+  </data>
+  <data name="Pw_Approx" xml:space="preserve">
+    <value>Η εκτίμηση είναι κατά προσέγγιση. Τίποτα από όσα πληκτρολογείτε δεν αποθηκεύεται.</value>
+  </data>
+  <data name="Zx_StraightRows" xml:space="preserve">
+    <value>Οι ευθείες σειρές πλήκτρων μαντεύονται εύκολα.</value>
+  </data>
+  <data name="Zx_ShortKeyboard" xml:space="preserve">
+    <value>Τα σύντομα μοτίβα πληκτρολογίου μαντεύονται εύκολα.</value>
+  </data>
+  <data name="Zx_LongerKeyboard" xml:space="preserve">
+    <value>Χρησιμοποιήστε μεγαλύτερο μοτίβο πληκτρολογίου με περισσότερες στροφές.</value>
+  </data>
+  <data name="Zx_RepeatsPattern" xml:space="preserve">
+    <value>Επαναλήψεις όπως «abcabcabc» μαντεύονται μόνο λίγο πιο δύσκολα από το «abc».</value>
+  </data>
+  <data name="Zx_RepeatsChar" xml:space="preserve">
+    <value>Επαναλήψεις όπως «aaa» μαντεύονται εύκολα.</value>
+  </data>
+  <data name="Zx_AvoidRepeats" xml:space="preserve">
+    <value>Αποφύγετε επαναλαμβανόμενες λέξεις και χαρακτήρες.</value>
+  </data>
+  <data name="Zx_Sequences" xml:space="preserve">
+    <value>Ακολουθίες όπως abc ή 6543 μαντεύονται εύκολα.</value>
+  </data>
+  <data name="Zx_AvoidSequences" xml:space="preserve">
+    <value>Αποφύγετε τις ακολουθίες.</value>
+  </data>
+  <data name="Zx_RecentYears" xml:space="preserve">
+    <value>Τα πρόσφατα έτη μαντεύονται εύκολα.</value>
+  </data>
+  <data name="Zx_AvoidRecentYears" xml:space="preserve">
+    <value>Αποφύγετε τα πρόσφατα έτη.</value>
+  </data>
+  <data name="Zx_AvoidYearsYou" xml:space="preserve">
+    <value>Αποφύγετε έτη που συνδέονται με εσάς.</value>
+  </data>
+  <data name="Zx_AvoidDates" xml:space="preserve">
+    <value>Αποφύγετε ημερομηνίες και έτη που συνδέονται με εσάς.</value>
+  </data>
+  <data name="Zx_Dates" xml:space="preserve">
+    <value>Οι ημερομηνίες συχνά μαντεύονται εύκολα.</value>
+  </data>
+  <data name="Zx_Top10" xml:space="preserve">
+    <value>Αυτός είναι ένας από τους 10 πιο συνηθισμένους κωδικούς.</value>
+  </data>
+  <data name="Zx_Top100" xml:space="preserve">
+    <value>Αυτός είναι ένας από τους 100 πιο συνηθισμένους κωδικούς.</value>
+  </data>
+  <data name="Zx_VeryCommon" xml:space="preserve">
+    <value>Αυτός είναι πολύ συνηθισμένος κωδικός.</value>
+  </data>
+  <data name="Zx_SimilarCommon" xml:space="preserve">
+    <value>Αυτός μοιάζει με κωδικό που χρησιμοποιείται συχνά.</value>
+  </data>
+  <data name="Zx_SingleWord" xml:space="preserve">
+    <value>Μία μόνο λέξη μαντεύεται εύκολα.</value>
+  </data>
+  <data name="Zx_NamesAlone" xml:space="preserve">
+    <value>Τα ονόματα και τα επώνυμα μόνα τους μαντεύονται εύκολα.</value>
+  </data>
+  <data name="Zx_CommonNames" xml:space="preserve">
+    <value>Τα συνηθισμένα ονόματα και επώνυμα μαντεύονται εύκολα.</value>
+  </data>
+  <data name="Zx_FewWords" xml:space="preserve">
+    <value>Χρησιμοποιήστε μερικές λέξεις και αποφύγετε τις συνηθισμένες φράσεις.</value>
+  </data>
+  <data name="Zx_NoNeedSymbols" xml:space="preserve">
+    <value>Δεν χρειάζονται σύμβολα, ψηφία ή κεφαλαία – το μήκος μετρά περισσότερο.</value>
+  </data>
+  <data name="Zx_AddWords" xml:space="preserve">
+    <value>Προσθέστε άλλη μία ή δύο λέξεις – οι ασυνήθιστες είναι καλύτερες.</value>
+  </data>
+  <data name="Zx_Capitalization" xml:space="preserve">
+    <value>Τα κεφαλαία γράμματα δεν βοηθούν πολύ.</value>
+  </data>
+  <data name="Zx_AllUpper" xml:space="preserve">
+    <value>Τα κεφαλαία παντού μαντεύονται σχεδόν τόσο εύκολα όσο τα πεζά παντού.</value>
+  </data>
+  <data name="Zx_Reversed" xml:space="preserve">
+    <value>Οι ανάποδες λέξεις δεν μαντεύονται πολύ πιο δύσκολα.</value>
+  </data>
+  <data name="Zx_Substitutions" xml:space="preserve">
+    <value>Προβλέψιμες αντικαταστάσεις όπως «@» αντί για «a» δεν βοηθούν πολύ.</value>
+  </data>
+  <data name="Set_AutoUpdate" xml:space="preserve">
+    <value>Αυτόματη ενημέρωση</value>
+  </data>
+  <data name="Help_AutoUpdate" xml:space="preserve">
+    <value>Μία φορά την ημέρα, κατά την εκκίνηση, το MaxaVault ελέγχει στο maxasoft.app αν υπάρχει νεότερη έκδοση. Στέλνονται μόνο το όνομα και η έκδοση του προγράμματος – τίποτα για εσάς ή τα κοντέινερ σας. Η νέα έκδοση λαμβάνεται στο παρασκήνιο, ελέγχεται η ψηφιακή υπογραφή της και εγκαθίσταται όταν βγείτε από το MaxaVault με όλα τα κοντέινερ κλειστά. Δεν εγκαθίσταται ποτέ όσο ένα κοντέινερ είναι ανοιχτό ή μετά από πανικό. Απενεργοποιήστε το, αν δεν θέλετε να φαίνεται στο δίκτυο ότι το MaxaVault χρησιμοποιείται σε αυτόν τον υπολογιστή.</value>
+  </data>
+  <data name="Btn_CheckUpdate" xml:space="preserve">
+    <value>Έλεγχος για ενημερώσεις</value>
+  </data>
+  <data name="Upd_Checking" xml:space="preserve">
+    <value>Έλεγχος…</value>
+  </data>
+  <data name="Upd_UpToDate" xml:space="preserve">
+    <value>Έχετε την τελευταία έκδοση.</value>
+  </data>
+  <data name="Upd_Ready" xml:space="preserve">
+    <value>Η έκδοση {0} είναι έτοιμη. Θα εγκατασταθεί όταν βγείτε από το MaxaVault με όλα τα κοντέινερ κλειστά.</value>
+  </data>
+  <data name="Upd_Available" xml:space="preserve">
+    <value>Η έκδοση {0} είναι διαθέσιμη στο GitHub.</value>
+  </data>
+  <data name="Upd_Failed" xml:space="preserve">
+    <value>Ο έλεγχος δεν πέτυχε. Δοκιμάστε ξανά αργότερα.</value>
+  </data>
+</root>

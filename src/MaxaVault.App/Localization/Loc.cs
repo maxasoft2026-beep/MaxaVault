@@ -14,18 +14,37 @@ public sealed class Loc : INotifyPropertyChanged
     public static readonly CultureInfo Bulgarian = new("bg");
     public static readonly CultureInfo English = new("en");
 
-    /// <summary>Езиците на интерфейса (код и име на самия език), английски – пръв и по подразбиране.</summary>
+    /// <summary>21-те езика на интерфейса (код и име на самия език); английският е пръв – той е резервният.</summary>
     public static readonly (string Code, string Name)[] Languages =
     [
         ("en", "English"), ("bg", "Български"), ("de", "Deutsch"), ("fr", "Français"),
-        ("es", "Español"), ("it", "Italiano"), ("pt", "Português"), ("pl", "Polski"),
+        ("es", "Español"), ("it", "Italiano"), ("pt", "Português"), ("pt-BR", "Português (Brasil)"),
+        ("nl", "Nederlands"), ("pl", "Polski"), ("cs", "Čeština"), ("hu", "Magyar"), ("ro", "Română"),
+        ("ru", "Русский"), ("el", "Ελληνικά"), ("tr", "Türkçe"), ("sv", "Svenska"), ("ja", "日本語"),
+        ("ko", "한국어"), ("zh-CN", "简体中文"), ("id", "Bahasa Indonesia"),
     ];
 
-    public static bool IsSupported(string? code) => Languages.Any(l => l.Code == code);
+    public static bool IsSupported(string? code) => Canonical(code) != null;
+
+    /// <summary>Кодът, както е в списъка („PT-br“ → „pt-BR“), или null, ако езикът не се поддържа.</summary>
+    public static string? Canonical(string? code) =>
+        Languages.FirstOrDefault(l => string.Equals(l.Code, code, StringComparison.OrdinalIgnoreCase)).Code;
+
+    /// <summary>Езикът на Windows, ако е сред нашите; иначе английски.</summary>
+    public static string WindowsLanguage { get; } = FromWindows(CultureInfo.CurrentUICulture);
+
+    /// <summary>„pt-BR“ → бразилски, друг португалски → европейски; опростен китайски → zh-CN, традиционен → английски.</summary>
+    public static string FromWindows(CultureInfo c)
+    {
+        if (Canonical(c.Name) is { } exact) return exact;
+        if (c.TwoLetterISOLanguageName == "zh")
+            return c.Name.Contains("Hant") || c.Name is "zh-TW" or "zh-HK" or "zh-MO" ? "en" : "zh-CN";
+        return Canonical(c.TwoLetterISOLanguageName) ?? "en";
+    }
 
     /// <summary>Културата за код на език; непознат код → английски.</summary>
     public static CultureInfo FromCode(string? code) =>
-        code == "en" || !IsSupported(code) ? English : code == "bg" ? Bulgarian : new CultureInfo(code!);
+        Canonical(code) switch { null or "en" => English, "bg" => Bulgarian, var c => new CultureInfo(c) };
 
     public static Loc Instance { get; } = new();
 
@@ -36,7 +55,7 @@ public sealed class Loc : INotifyPropertyChanged
 
     private Loc()
     {
-        // По подразбиране – английски (общото правило); избраният език идва от настройките.
+        // Начална стойност; избраният език идва от настройките.
         _culture = English;
     }
 

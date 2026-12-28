@@ -204,7 +204,7 @@ Annuler – revenir.</value>
     <value>Langue du programme :</value>
   </data>
   <data name="Help_Language" xml:space="preserve">
-    <value>La langue change immédiatement, sans redémarrage. Langues : anglais, bulgare, allemand, français, espagnol, italien, portugais, polonais.</value>
+    <value>La langue change immédiatement, sans redémarrage.</value>
   </data>
   <data name="Set_CloseOnSleep" xml:space="preserve">
     <value>Fermer les conteneurs en veille et en veille prolongée</value>

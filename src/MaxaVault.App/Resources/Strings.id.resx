@@ -1,0 +1,1063 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Английски текстове (по подразбиране). Всеки ключ трябва да има превод в Strings.bg.resx. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>MaxaVault</value>
+  </data>
+  <data name="Menu_Settings" xml:space="preserve">
+    <value>Pengaturan</value>
+  </data>
+  <data name="Menu_Help" xml:space="preserve">
+    <value>Bantuan</value>
+  </data>
+  <data name="Menu_RemoveFromList" xml:space="preserve">
+    <value>Hapus dari daftar</value>
+  </data>
+  <data name="Btn_Open" xml:space="preserve">
+    <value>Buka</value>
+  </data>
+  <data name="Btn_Close" xml:space="preserve">
+    <value>Tutup</value>
+  </data>
+  <data name="Btn_NewContainer" xml:space="preserve">
+    <value>Kontainer baru</value>
+  </data>
+  <data name="Btn_Panic" xml:space="preserve">
+    <value>PANIK</value>
+  </data>
+  <data name="Btn_Browse" xml:space="preserve">
+    <value>Telusuri…</value>
+  </data>
+  <data name="Btn_AddKeyfile" xml:space="preserve">
+    <value>Tambah…</value>
+  </data>
+  <data name="Btn_Cancel" xml:space="preserve">
+    <value>Batal</value>
+  </data>
+  <data name="Btn_Save" xml:space="preserve">
+    <value>Simpan</value>
+  </data>
+  <data name="List_Empty" xml:space="preserve">
+    <value>Tidak ada kontainer. Tekan “Buka”. Program tidak mengingat kontainer setelah ditutup.</value>
+  </data>
+  <data name="Lang_Label" xml:space="preserve">
+    <value>Bahasa:</value>
+  </data>
+  <data name="Status_Version" xml:space="preserve">
+    <value>Versi {0} {1}</value>
+  </data>
+  <data name="Kind_Closed" xml:space="preserve">
+    <value>Tertutup</value>
+  </data>
+  <data name="Kind_Normal" xml:space="preserve">
+    <value>Terbuka</value>
+  </data>
+  <data name="Kind_Hidden" xml:space="preserve">
+    <value>Terbuka (tersembunyi)</value>
+  </data>
+  <data name="Err_NoDriver" xml:space="preserve">
+    <value>Driver enkripsi tidak ditemukan. Pasang ulang MaxaVault.</value>
+  </data>
+  <data name="Err_SettingsSave" xml:space="preserve">
+    <value>Pengaturan tidak dapat disimpan.</value>
+  </data>
+  <data name="Ask_ForceClose" xml:space="preserve">
+    <value>Drive {0} memiliki file atau program yang terbuka. Tutup paksa? Perubahan yang belum disimpan akan hilang.</value>
+  </data>
+  <data name="Err_CloseFailed" xml:space="preserve">
+    <value>Kontainer tidak dapat ditutup (kode {0}).</value>
+  </data>
+  <data name="Info_WizardLater" xml:space="preserve">
+    <value>Wizard kontainer baru akan hadir di versi berikutnya.</value>
+  </data>
+  <data name="Ask_CloseOnExit" xml:space="preserve">
+    <value>Ada kontainer yang terbuka ({0}).
+
+Ya – tutup semuanya dan keluar.
+Tidak – biarkan terbuka; program tetap ada sebagai ikon di kanan bawah untuk menutupnya saat Windows dimatikan.
+Batal – kembali.</value>
+  </data>
+  <data name="Open_Title" xml:space="preserve">
+    <value>Buka kontainer</value>
+  </data>
+  <data name="Open_File" xml:space="preserve">
+    <value>Kontainer (file):</value>
+  </data>
+  <data name="Open_Password" xml:space="preserve">
+    <value>Kata sandi:</value>
+  </data>
+  <data name="Open_Keyfiles" xml:space="preserve">
+    <value>File kunci (opsional):</value>
+  </data>
+  <data name="Open_Letter" xml:space="preserve">
+    <value>Huruf drive:</value>
+  </data>
+  <data name="Open_ReadOnly" xml:space="preserve">
+    <value>Hanya baca</value>
+  </data>
+  <data name="Open_Advanced" xml:space="preserve">
+    <value>Lanjutan</value>
+  </data>
+  <data name="Open_ProtectHidden" xml:space="preserve">
+    <value>Lindungi kontainer tersembunyi (kata sandi tersembunyi):</value>
+  </data>
+  <data name="Open_Pim" xml:space="preserve">
+    <value>PIM (hanya kontainer VeraCrypt):</value>
+  </data>
+  <data name="Open_Progress" xml:space="preserve">
+    <value>Membuka… (sekitar 5 detik, sekitar 10 untuk kontainer tersembunyi)</value>
+  </data>
+  <data name="Filter_All" xml:space="preserve">
+    <value>Semua file</value>
+  </data>
+  <data name="Err_FileNotFound" xml:space="preserve">
+    <value>File tidak ditemukan.</value>
+  </data>
+  <data name="Err_NoLetter" xml:space="preserve">
+    <value>Tidak ada huruf drive yang kosong.</value>
+  </data>
+  <data name="Err_BadPim" xml:space="preserve">
+    <value>PIM harus berupa bilangan bulat (0 atau lebih).</value>
+  </data>
+  <data name="Err_EmptyPassword" xml:space="preserve">
+    <value>Masukkan kata sandi.</value>
+  </data>
+  <data name="Err_Keyfile" xml:space="preserve">
+    <value>File kunci tidak dapat dibaca.</value>
+  </data>
+  <data name="Err_WrongPassword" xml:space="preserve">
+    <value>Kata sandi atau file kunci salah – atau file itu bukan kontainer.</value>
+  </data>
+  <data name="Err_AlreadyMounted" xml:space="preserve">
+    <value>Kontainer ini sudah terbuka.</value>
+  </data>
+  <data name="Err_LetterInUse" xml:space="preserve">
+    <value>Huruf itu sedang dipakai. Pilih yang lain.</value>
+  </data>
+  <data name="Err_FileInUse" xml:space="preserve">
+    <value>File sedang dipakai oleh program lain.</value>
+  </data>
+  <data name="Err_DriverLoad" xml:space="preserve">
+    <value>Driver enkripsi tidak dapat dimuat ({0}). Kontainer tidak dapat dibuka.</value>
+  </data>
+  <data name="Err_DriverVersion" xml:space="preserve">
+    <value>Versi driver enkripsi tidak didukung. Pasang ulang MaxaVault.</value>
+  </data>
+  <data name="Err_MountFailed" xml:space="preserve">
+    <value>Kontainer tidak dapat dibuka.</value>
+  </data>
+  <data name="Help_Panic" xml:space="preserve">
+    <value>1) Menyimpan dan menutup file kontainer di Excel dan Word (paling lama 5 dtk; di program lain – percobaan Ctrl+S). 2) Menutup paksa program yang masih memakai file dari kontainer. 3) Menutup semua kontainer. 4) Menghapus salinan sementara dan jejak Office, mengosongkan Recycle Bin, dan membersihkan papan klip. Penyimpanan dapat dimatikan di Pengaturan → Panik – maka semuanya terjadi seketika.</value>
+  </data>
+  <data name="Help_OpenFile" xml:space="preserve">
+    <value>File kontainer. Program tidak mengingatnya setelah ditutup dan tidak menambahkannya ke “Terbaru” di Windows.</value>
+  </data>
+  <data name="Help_Password" xml:space="preserve">
+    <value>Kata sandi kontainer. Jika Anda memasukkan kata sandi kontainer tersembunyi, yang tersembunyi akan terbuka. Kata sandi tidak diingat dan dihapus dari memori segera setelah dibuka.</value>
+  </data>
+  <data name="Help_Keyfiles" xml:space="preserve">
+    <value>Jika kontainer dibuat dengan file kunci, pilih file yang sama (mis. sebuah foto). Tanpanya kontainer tidak akan terbuka. Klik dua kali menghapus file dari daftar. Risiko: jika file kunci berubah atau hilang, kontainer tidak dapat dibuka.</value>
+  </data>
+  <data name="Help_Letter" xml:space="preserve">
+    <value>Kontainer akan muncul dengan huruf ini sebagai drive di “PC ini”.</value>
+  </data>
+  <data name="Help_ReadOnly" xml:space="preserve">
+    <value>File dapat dilihat tetapi tidak dapat diubah. Berguna jika Anda hanya ingin memeriksa sesuatu.</value>
+  </data>
+  <data name="Help_ProtectHidden" xml:space="preserve">
+    <value>Jika Anda membuka bagian luar (umpan) dan akan menulis ke dalamnya, masukkan juga kata sandi kontainer tersembunyi agar penulisan tidak menimpa file tersembunyi. Jika ada yang mengawasi, jangan masukkan – cukup jangan menulis ke bagian luar.</value>
+  </data>
+  <data name="Help_Pim" xml:space="preserve">
+    <value>Biarkan kosong untuk kontainer MaxaVault. Untuk kontainer yang dibuat dengan VeraCrypt tanpa PIM, masukkan 0; jika memiliki PIM – masukkan angkanya.</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Pengaturan</value>
+  </data>
+  <data name="Tab_General" xml:space="preserve">
+    <value>Umum</value>
+  </data>
+  <data name="Tab_Panic" xml:space="preserve">
+    <value>Panik</value>
+  </data>
+  <data name="Tab_Blur" xml:space="preserve">
+    <value>Buram</value>
+  </data>
+  <data name="Tab_Autosave" xml:space="preserve">
+    <value>Simpan otomatis</value>
+  </data>
+  <data name="Tab_Security" xml:space="preserve">
+    <value>Keamanan</value>
+  </data>
+  <data name="Set_Language" xml:space="preserve">
+    <value>Bahasa program:</value>
+  </data>
+  <data name="Help_Language" xml:space="preserve">
+    <value>Bahasa langsung berubah, tanpa memulai ulang.</value>
+  </data>
+  <data name="Set_CloseOnSleep" xml:space="preserve">
+    <value>Tutup kontainer saat tidur dan hibernasi</value>
+  </data>
+  <data name="Help_CloseOnSleep" xml:space="preserve">
+    <value>Kontainer ditutup saat komputer masuk ke mode tidur. Lebih aman (jika seseorang mengambil laptop), tetapi Anda harus membukanya lagi setelah komputer bangun. Perubahan yang belum disimpan akan hilang.</value>
+  </data>
+  <data name="Set_AlwaysCloseOnShutdown" xml:space="preserve">
+    <value>Kontainer selalu ditutup saat Windows dimatikan atau dimulai ulang.</value>
+  </data>
+  <data name="Set_SaveOnPanic" xml:space="preserve">
+    <value>Simpan file dari kontainer sebelum panik</value>
+  </data>
+  <data name="Help_SaveOnPanic" xml:space="preserve">
+    <value>Saat panik, program lebih dulu menyimpan file yang terbuka dari kontainer (Excel dan Word – andal, program lain – percobaan) paling lama 5 detik, lalu menutup. Jika dimatikan, panik langsung menutup tanpa menyimpan.</value>
+  </data>
+  <data name="Set_PanicHotkey" xml:space="preserve">
+    <value>Pintasan panik:</value>
+  </data>
+  <data name="Help_Hotkey" xml:space="preserve">
+    <value>Klik kolom dan tekan kombinasinya (dengan Ctrl, Alt, atau Win). Delete menghapusnya. Jika program lain memakai kombinasi itu, Anda akan diperingatkan.</value>
+  </data>
+  <data name="Set_SecureWipe" xml:space="preserve">
+    <value>Penghapusan aman saat mengosongkan Recycle Bin</value>
+  </data>
+  <data name="Help_SecureWipe" xml:space="preserve">
+    <value>File di Recycle Bin ditimpa sebelum dihapus. Lebih lambat. Di SSD, penghapusan aman tidak dijamin.</value>
+  </data>
+  <data name="Set_BlurHotkey" xml:space="preserve">
+    <value>Pintasan buram:</value>
+  </data>
+  <data name="Help_Blur" xml:space="preserve">
+    <value>Hanya memburamkan jendela dengan file dari kontainer – mis. saat ada orang berdiri di belakang Anda. Kombinasi yang sama menjelaskannya kembali.</value>
+  </data>
+  <data name="Set_BlurInfo" xml:space="preserve">
+    <value>Tombol mengambang: klik sekali memburamkan/menjelaskan, klik dua kali – panik.</value>
+  </data>
+  <data name="Set_Autosave" xml:space="preserve">
+    <value>Simpan otomatis file dari kontainer</value>
+  </data>
+  <data name="Help_Autosave" xml:space="preserve">
+    <value>Program menyimpan file yang terbuka dari kontainer ke tempatnya di dalam kontainer. 3 versi terakhir setiap file disimpan. Jika Anda sedang mengetik di sel, program menunggu. File baru yang belum pernah disimpan tidak disimpan otomatis.</value>
+  </data>
+  <data name="Set_AutosaveInterval" xml:space="preserve">
+    <value>Interval:</value>
+  </data>
+  <data name="Set_Minutes" xml:space="preserve">
+    <value>mnt</value>
+  </data>
+  <data name="Set_DisableAutoRecover" xml:space="preserve">
+    <value>Matikan Pemulihan Otomatis Office selama kontainer terbuka</value>
+  </data>
+  <data name="Help_AutoRecover" xml:space="preserve">
+    <value>Pemulihan Otomatis Excel dan Word menyimpan salinan file di drive C:, di luar kontainer. Fitur ini hanya dimatikan selama kontainer terbuka dan dipulihkan setelahnya. Sebagai gantinya, simpan otomatis MaxaVault yang bekerja.</value>
+  </data>
+  <data name="Set_ClearPagefile" xml:space="preserve">
+    <value>Bersihkan pagefile saat Windows dimatikan</value>
+  </data>
+  <data name="Help_Pagefile" xml:space="preserve">
+    <value>Windows terkadang menulis sebagian memori (termasuk file yang terbuka) ke pagefile di disk. Dengan opsi ini, pagefile dibersihkan saat komputer dimatikan. Proses mematikan menjadi lebih lambat (hingga beberapa menit).</value>
+  </data>
+  <data name="Set_CleanTraces" xml:space="preserve">
+    <value>Bersihkan jejak kontainer di Windows</value>
+  </data>
+  <data name="Help_CleanTraces" xml:space="preserve">
+    <value>Menghapus entri tentang huruf kontainer dan file-filenya: item Terbaru Windows dan Office, Jump List, dialog Buka/Simpan, bilah alamat, shellbags (folder yang dijelajahi), Prefetch, entri Mount Manager. Membersihkan selama kontainer terbuka, setelah ditutup, dan saat keluar. File dan entri Anda yang lain tidak disentuh. Gambar mini: selama kontainer terbuka, Windows tidak menyimpannya di tembolok (ditampilkan tetapi tidak disimpan); setelah ditutup, seluruh tembolok gambar mini dan ikon dihapus (Windows membuatnya kembali; file yang terkunci – saat Windows dimulai berikutnya).</value>
+  </data>
+  <data name="Set_NoMemory" xml:space="preserve">
+    <value>Program tidak mengingat kata sandi, kontainer, atau file dan tidak menyimpan log. Hanya pengaturan ini yang disimpan.</value>
+  </data>
+  <data name="Err_SameHotkey" xml:space="preserve">
+    <value>Pintasan panik dan buram harus berbeda.</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>Bantuan dan informasi</value>
+  </data>
+  <data name="About_Help" xml:space="preserve">
+    <value>Pilih kontainer dan tekan “Buka” – kontainer muncul sebagai drive. “Tutup” menguncinya kembali. Tombol merah PANIK menutup semuanya sekaligus. Setiap pengaturan memiliki (?) dengan penjelasan.</value>
+  </data>
+  <data name="About_EngineTitle" xml:space="preserve">
+    <value>Mesin dan lisensi</value>
+  </data>
+  <data name="About_Donate" xml:space="preserve">
+    <value>Dukung MaxaVault</value>
+  </data>
+  <data name="About_DonateSoon" xml:space="preserve">
+    <value> (segera)</value>
+  </data>
+  <data name="Warn_HotkeyBusy" xml:space="preserve">
+    <value>Pintasan {0} dipakai oleh program lain dan tidak berfungsi untuk MaxaVault. Pilih kombinasi lain di Pengaturan → Panik.</value>
+  </data>
+  <data name="Set_EmptyBin" xml:space="preserve">
+    <value>Kosongkan Recycle Bin saat panik</value>
+  </data>
+  <data name="Help_EmptyBin" xml:space="preserve">
+    <value>Saat panik, Recycle Bin Windows dikosongkan (di semua drive) – mungkin berisi file yang dihapus atau salinan dari kontainer. Perhatian: semua hal lain di Recycle Bin juga dihapus.</value>
+  </data>
+  <data name="Traces_Title" xml:space="preserve">
+    <value>Jejak kontainer di Windows</value>
+  </data>
+  <data name="Traces_Clean" xml:space="preserve">
+    <value>Bersihkan</value>
+  </data>
+  <data name="Traces_ColKind" xml:space="preserve">
+    <value>Jenis</value>
+  </data>
+  <data name="Traces_ColWhat" xml:space="preserve">
+    <value>Apa</value>
+  </data>
+  <data name="Traces_ColWhere" xml:space="preserve">
+    <value>Di mana</value>
+  </data>
+  <data name="Traces_Scanning" xml:space="preserve">
+    <value>Mencari…</value>
+  </data>
+  <data name="Traces_Info" xml:space="preserve">
+    <value>Mencari jejak huruf kontainer: {0}. Tidak ada yang dihapus sampai Anda menekan “Bersihkan”. File dan entri Anda yang lain tidak disentuh.</value>
+  </data>
+  <data name="Traces_None" xml:space="preserve">
+    <value>Tidak ada jejak yang ditemukan.</value>
+  </data>
+  <data name="Traces_Found" xml:space="preserve">
+    <value>Ditemukan untuk dibersihkan: {0}.</value>
+  </data>
+  <data name="Traces_FoundInfo" xml:space="preserve">
+    <value>Hanya untuk informasi: {0} (Jump List dari program yang tidak dikenal – hapus entri secara manual dengan mengklik kanan program di bilah tugas).</value>
+  </data>
+  <data name="Traces_Done" xml:space="preserve">
+    <value>Dibersihkan: {0}. Gagal: {1}.</value>
+  </data>
+  <data name="Set_ShowTraces" xml:space="preserve">
+    <value>Tampilkan jejak…</value>
+  </data>
+  <data name="Help_ShowTraces" xml:space="preserve">
+    <value>Menampilkan jejak kontainer yang ada di Windows sekarang – termasuk dari sesi sebelumnya. Awalnya hanya daftar; penghapusan dilakukan setelah “Bersihkan”.</value>
+  </data>
+  <data name="Tray_Show" xml:space="preserve">
+    <value>Tampilkan</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Tutup semua kontainer dan keluar</value>
+  </data>
+  <data name="Wiz_Title" xml:space="preserve">
+    <value>Kontainer baru</value>
+  </data>
+  <data name="Wiz_Back" xml:space="preserve">
+    <value>Kembali</value>
+  </data>
+  <data name="Wiz_Next" xml:space="preserve">
+    <value>Lanjut</value>
+  </data>
+  <data name="Wiz_Create" xml:space="preserve">
+    <value>Buat</value>
+  </data>
+  <data name="Wiz_Step" xml:space="preserve">
+    <value>Langkah {0} dari {1}</value>
+  </data>
+  <data name="Wiz_P1" xml:space="preserve">
+    <value>Kontainer jenis apa?</value>
+  </data>
+  <data name="Kind_Normal_File" xml:space="preserve">
+    <value>File biasa</value>
+  </data>
+  <data name="Kind_Game" xml:space="preserve">
+    <value>Disamarkan sebagai data gim</value>
+  </data>
+  <data name="Kind_Vhd" xml:space="preserve">
+    <value>Disamarkan sebagai citra disk virtual</value>
+  </data>
+  <data name="Kind_Archive" xml:space="preserve">
+    <value>Disamarkan sebagai arsip</value>
+  </data>
+  <data name="Kind_Movie" xml:space="preserve">
+    <value>Kontainer film</value>
+  </data>
+  <data name="Help_KindNormal" xml:space="preserve">
+    <value>File terenkripsi biasa dengan nama netral (mis. backup.dat). Kapan dipakai: file pribadi sehari-hari di komputer Anda sendiri. Semua isinya terenkripsi, tetapi file terlihat seperti data acak – seorang ahli mungkin menduga itu kontainer. Jenis tercepat dan paling sederhana.</value>
+  </data>
+  <data name="Help_KindMovie" xml:space="preserve">
+    <value>File yang diputar di pemutar mana pun sebagai film sungguhan, tetapi terbuka sebagai kontainer dengan MaxaVault dan kata sandinya. Kapan dipakai: saat file harus lolos dari pemeriksaan lebih teliti – film itu benar-benar dapat diputar. Anda memilih film sungguhan – aslinya tidak disentuh, file .mp4 baru dibuat (namanya harus berakhiran .mp4). Jika film perlu dienkode ulang, pembuatannya bisa memakan waktu satu jam atau lebih. Film itu sendiri adalah umpannya, jadi tidak ada kontainer tersembunyi terpisah yang ditambahkan. Perhatian: jika program lain (editor, konverter) menulis ulang film itu, kontainer akan hilang. Jika suatu saat Anda membukanya langsung dengan VeraCrypt, pilih SHA-512 dan PIM 1415 – jika tidak, VeraCrypt mencoba semua algoritma dan pembukaan memakan waktu bermenit-menit.</value>
+  </data>
+  <data name="Wiz_P4Film" xml:space="preserve">
+    <value>Kata sandi kontainer di dalam film</value>
+  </data>
+  <data name="Film_Source" xml:space="preserve">
+    <value>Film:</value>
+  </data>
+  <data name="Help_FilmSource" xml:space="preserve">
+    <value>Pilih film sungguhan (MP4, MKV, AVI, MOV, WMV, dan lainnya – juga H.265/HEVC, AV1, 10-bit). File asli tidak diubah. ffmpeg diperlukan (diunduh saat pertama kali, dengan persetujuan Anda). Anda memilih apakah film dienkode ulang atau mempertahankan kualitasnya. Subtitel, bab, dan data judul tidak ikut dibawa. File baru mendapat tanggal dari film asli.</value>
+  </data>
+  <data name="Film_Filter" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="Film_Probing" xml:space="preserve">
+    <value>Membaca film…</value>
+  </data>
+  <data name="Film_Info" xml:space="preserve">
+    <value>Durasi {0}, bingkai {1}, ukuran {2}</value>
+  </data>
+  <data name="Film_ErrProbe" xml:space="preserve">
+    <value>File ini tidak dapat dibaca sebagai film.</value>
+  </data>
+  <data name="Film_ErrNoSource" xml:space="preserve">
+    <value>Pilih sebuah film.</value>
+  </data>
+  <data name="Film_ErrSameFile" xml:space="preserve">
+    <value>File baru harus berbeda dari film asli.</value>
+  </data>
+  <data name="Film_ContainerSize" xml:space="preserve">
+    <value>Ukuran kontainer:</value>
+  </data>
+  <data name="Help_FilmContainerSize" xml:space="preserve">
+    <value>Berapa banyak ruang untuk file Anda di dalam film.</value>
+  </data>
+  <data name="Film_TotalSize" xml:space="preserve">
+    <value>Ukuran total file:</value>
+  </data>
+  <data name="Help_FilmTotalSize" xml:space="preserve">
+    <value>Seberapa besar file yang sudah jadi (program membuatnya tepat sebesar ini). Yang paling masuk akal adalah kira-kira seukuran aslinya. Sisa setelah kontainer dipakai untuk film – jika tidak cukup, film dienkode ulang dengan laju bit lebih rendah.</value>
+  </data>
+  <data name="Film_PlanCopy" xml:space="preserve">
+    <value>Tersisa {0} untuk film. Film muat tanpa enkode ulang – kualitas tidak berubah.</value>
+  </data>
+  <data name="Film_PlanTranscode" xml:space="preserve">
+    <value>Tersisa {0} untuk film. Film akan dienkode ulang: video sekitar {1} kbit/dtk (disarankan minimal {2} kbit/dtk untuk resolusi ini).</value>
+  </data>
+  <data name="Film_WarnImpossible" xml:space="preserve">
+    <value>Ruang yang tersisa tidak cukup untuk film. Perkecil kontainer atau perbesar ukuran total.</value>
+  </data>
+  <data name="Film_WarnLowQuality" xml:space="preserve">
+    <value>Peringatan: laju bit rendah – film akan terlihat jelek, yang bisa tampak mencurigakan.</value>
+  </data>
+  <data name="Film_WarnRatio" xml:space="preserve">
+    <value>Peringatan: kontainer merupakan bagian besar dari file (lebih dari 25 %). Seorang ahli dengan penganalisis MP4 akan lebih mudah melihat ketidakcocokannya. Disarankan paling banyak 20 %.</value>
+  </data>
+  <data name="Film_ErrImpossible" xml:space="preserve">
+    <value>Ukuran ini tidak bisa dipakai – lihat catatan di atas.</value>
+  </data>
+  <data name="Film_AskContinue" xml:space="preserve">
+    <value>Tetap lanjutkan?</value>
+  </data>
+  <data name="Film_StageTranscode" xml:space="preserve">
+    <value>Mengenkode ulang film: {0} %, tersisa sekitar {1}. Anda dapat berhenti dengan "Batal".</value>
+  </data>
+  <data name="Film_StageRemux" xml:space="preserve">
+    <value>Memindahkan film ke MP4 (tanpa enkode ulang): {0} %, tersisa sekitar {1}. Anda dapat berhenti dengan "Batal".</value>
+  </data>
+  <data name="Film_ErrNoFfmpeg" xml:space="preserve">
+    <value>ffmpeg tidak ada atau rusak – pilih film lagi untuk mengunduhnya.</value>
+  </data>
+  <data name="Film_Done" xml:space="preserve">
+    <value>Kontainer film sudah siap. Diputar di pemutar sebagai film biasa dan terbuka di MaxaVault dengan kata sandi.</value>
+  </data>
+  <data name="Wiz_WithHidden" xml:space="preserve">
+    <value>Dengan kontainer tersembunyi di dalamnya (umpan + file sebenarnya)</value>
+  </data>
+  <data name="Help_Hidden" xml:space="preserve">
+    <value>Kontainer memiliki dua kata sandi. Yang pertama membuka bagian luar – umpan dengan file pribadi yang masuk akal yang dapat Anda tunjukkan di bawah tekanan. Yang kedua membuka kontainer tersembunyi dengan file sebenarnya. Tidak seorang pun dapat membuktikan bahwa yang tersembunyi itu ada. Kapan dipakai: jika seseorang bisa memaksa Anda mengungkapkan kata sandi. Risiko: menulis ke bagian luar tanpa perlindungan kontainer tersembunyi dapat menimpa file tersembunyi.</value>
+  </data>
+  <data name="Wiz_HiddenNote" xml:space="preserve">
+    <value>Peringatan: menulis ke bagian luar dapat menimpa file tersembunyi jika perlindungan tidak aktif. Karena itu, setelah pembuatan, program membuka bagian luar dengan perlindungan – tambahkan umpan saat itu. Selanjutnya, tulislah ke bagian luar hanya dengan perlindungan (“Buka” → “Lanjutan”).</value>
+  </data>
+  <data name="Wiz_P2" xml:space="preserve">
+    <value>Di mana dan dengan nama apa?</value>
+  </data>
+  <data name="Wiz_File" xml:space="preserve">
+    <value>File kontainer:</value>
+  </data>
+  <data name="Help_WizFile" xml:space="preserve">
+    <value>Pilih nama netral tanpa kata seperti “rahasia” atau “terenkripsi”. File yang sudah ada tidak pernah ditimpa.</value>
+  </data>
+  <data name="Wiz_NameIdeas" xml:space="preserve">
+    <value>Ide nama:</value>
+  </data>
+  <data name="Wiz_FreeSpace" xml:space="preserve">
+    <value>Ruang kosong di {0} – {1}</value>
+  </data>
+  <data name="Wiz_P3" xml:space="preserve">
+    <value>Seberapa besar?</value>
+  </data>
+  <data name="Wiz_Size" xml:space="preserve">
+    <value>Ukuran kontainer:</value>
+  </data>
+  <data name="Help_Size" xml:space="preserve">
+    <value>Seluruh ukuran langsung dipakai di disk. Program membuat ukurannya tidak bulat (± hingga 3 %) agar tidak menunjukkan bahwa itu kontainer. Membuat kontainer besar perlu waktu – file diisi dengan data acak.</value>
+  </data>
+  <data name="Wiz_HiddenSize" xml:space="preserve">
+    <value>Ukuran kontainer tersembunyi:</value>
+  </data>
+  <data name="Help_HiddenSize" xml:space="preserve">
+    <value>Yang tersembunyi berada di akhir kontainer. Paling banyak 70 % dari ukuran, agar tersisa ruang untuk umpan.</value>
+  </data>
+  <data name="Wiz_NaturalNote" xml:space="preserve">
+    <value>Minimal 10 MB. Ukuran pastinya akan sedikit berbeda (alami, tidak bulat).</value>
+  </data>
+  <data name="Wiz_P4" xml:space="preserve">
+    <value>Kata sandi</value>
+  </data>
+  <data name="Wiz_P4Outer" xml:space="preserve">
+    <value>Kata sandi bagian luar (umpan)</value>
+  </data>
+  <data name="Wiz_Confirm" xml:space="preserve">
+    <value>Ulangi kata sandi:</value>
+  </data>
+  <data name="Help_NewPassword" xml:space="preserve">
+    <value>Disarankan: minimal 20 karakter, mis. kalimat dengan angka. Kata sandi yang terlupa TIDAK dapat dipulihkan – kecuali dengan kunci pemulihan dari langkah terakhir.</value>
+  </data>
+  <data name="Wiz_P5" xml:space="preserve">
+    <value>Kata sandi kontainer tersembunyi</value>
+  </data>
+  <data name="Help_HiddenPassword" xml:space="preserve">
+    <value>Berbeda dari kata sandi umpan. Jangan pernah memberitahukan kata sandi ini kepada siapa pun.</value>
+  </data>
+  <data name="Wiz_HiddenPwNote" xml:space="preserve">
+    <value>File kunci dari langkah sebelumnya juga berlaku untuk kontainer tersembunyi.</value>
+  </data>
+  <data name="Wiz_P6" xml:space="preserve">
+    <value>Kunci pemulihan</value>
+  </data>
+  <data name="Wiz_MakeRecovery" xml:space="preserve">
+    <value>Buat kunci pemulihan (disarankan)</value>
+  </data>
+  <data name="Help_Recovery" xml:space="preserve">
+    <value>Jika Anda lupa kata sandi, Anda menetapkan yang baru dengan kunci ini. Kunci ini tertanam di dalam kontainer itu sendiri dan tetap berlaku setelah kata sandi diganti. Tuliskan di kertas – bukan di komputer. Risiko: siapa pun yang menemukan kertas dan kontainernya dapat masuk.</value>
+  </data>
+  <data name="Wiz_RecoveryMain" xml:space="preserve">
+    <value>Kunci pemulihan – tuliskan di kertas:</value>
+  </data>
+  <data name="Wiz_RecoveryOuter" xml:space="preserve">
+    <value>Kunci untuk bagian luar (umpan):</value>
+  </data>
+  <data name="Wiz_RecoveryHidden" xml:space="preserve">
+    <value>Kunci untuk kontainer tersembunyi (simpan terpisah):</value>
+  </data>
+  <data name="Wiz_Written" xml:space="preserve">
+    <value>Saya sudah menuliskan kunci di kertas</value>
+  </data>
+  <data name="Wiz_OpenDecoy" xml:space="preserve">
+    <value>Setelah pembuatan, buka bagian luar dengan perlindungan agar saya dapat menambahkan umpan</value>
+  </data>
+  <data name="Help_Decoy" xml:space="preserve">
+    <value>Umpan harus terlihat terpakai: tambahkan file pribadi dengan ukuran yang masuk akal (foto, dokumen). Saat ini program mengetahui kedua kata sandi dan melindungi kontainer tersembunyi selama Anda menulis.</value>
+  </data>
+  <data name="Wiz_Working" xml:space="preserve">
+    <value>Membuat…</value>
+  </data>
+  <data name="Wiz_DontClose" xml:space="preserve">
+    <value>Jangan matikan komputer.</value>
+  </data>
+  <data name="Wiz_ErrFolder" xml:space="preserve">
+    <value>Folder tidak ada.</value>
+  </data>
+  <data name="Wiz_ErrExists" xml:space="preserve">
+    <value>File seperti itu sudah ada. Pilih nama lain – file yang sudah ada tidak pernah ditimpa.</value>
+  </data>
+  <data name="Wiz_ErrSize" xml:space="preserve">
+    <value>Masukkan ukuran minimal 10 MB.</value>
+  </data>
+  <data name="Wiz_ErrNoSpace" xml:space="preserve">
+    <value>Ruang disk tidak cukup (kosong: {0}).</value>
+  </data>
+  <data name="Wiz_ErrHiddenSize" xml:space="preserve">
+    <value>Ukuran tersembunyi harus antara 5 MB dan {0}.</value>
+  </data>
+  <data name="Wiz_ErrTooLong" xml:space="preserve">
+    <value>Kata sandi terlalu panjang (paling banyak 128 byte).</value>
+  </data>
+  <data name="Wiz_ErrMismatch" xml:space="preserve">
+    <value>Kedua kata sandi tidak cocok.</value>
+  </data>
+  <data name="Wiz_ErrSameAsOuter" xml:space="preserve">
+    <value>Kata sandi tersembunyi harus berbeda dari kata sandi umpan.</value>
+  </data>
+  <data name="Wiz_AskWeak" xml:space="preserve">
+    <value>Kata sandi lemah dan bisa dibobol. Tetap lanjutkan?</value>
+  </data>
+  <data name="Wiz_ErrWritten" xml:space="preserve">
+    <value>Konfirmasikan bahwa Anda sudah mencatat kunci – atau hapus centangnya.</value>
+  </data>
+  <data name="Strength_Weak" xml:space="preserve">
+    <value>Lemah</value>
+  </data>
+  <data name="Strength_Medium" xml:space="preserve">
+    <value>Sedang</value>
+  </data>
+  <data name="Strength_Strong" xml:space="preserve">
+    <value>Kuat</value>
+  </data>
+  <data name="Strength_VeryStrong" xml:space="preserve">
+    <value>Sangat kuat</value>
+  </data>
+  <data name="Wiz_StageFill" xml:space="preserve">
+    <value>Membuat file dan memformat…</value>
+  </data>
+  <data name="Wiz_StageRecovery" xml:space="preserve">
+    <value>Menulis kunci pemulihan…</value>
+  </data>
+  <data name="Wiz_StageDecoy" xml:space="preserve">
+    <value>Membuka bagian luar dengan perlindungan…</value>
+  </data>
+  <data name="Wiz_Failed" xml:space="preserve">
+    <value>Kontainer tidak dibuat.</value>
+  </data>
+  <data name="Wiz_Done" xml:space="preserve">
+    <value>Kontainer telah dibuat. Buka dengan “Buka”.</value>
+  </data>
+  <data name="Wiz_DoneDecoy" xml:space="preserve">
+    <value>Kontainer telah dibuat. Bagian luar terbuka dengan perlindungan – tambahkan umpan lalu tutup.</value>
+  </data>
+  <data name="Help_KindGame" xml:space="preserve">
+    <value>Kontainer terlihat seperti file data gim (mis. textures_02.pak), dan program menyarankan meletakkannya di folder sebuah gim (Steam, Epic, C:\Games). Kapan dipakai: jika ada gim yang terpasang – file besar yang tidak dikenal wajar di sana. Risiko: pembaruan gim, pemeriksaan file, atau penghapusan gim dapat menghapus atau mengganti file yang tidak dikenal – simpan cadangan. Seorang ahli mungkin melihat bahwa file itu bukan milik gim tersebut.</value>
+  </data>
+  <data name="Help_KindVhd" xml:space="preserve">
+    <value>Kontainer terlihat seperti citra disk virtual (mis. laptop_lama.vhdx) – cadangan lama atau mesin virtual. Kapan dipakai: untuk kontainer besar (beberapa GB), karena citra seperti itu biasanya besar. Risiko: jika seseorang mengklik dua kali .vhdx, Windows mencoba memasangnya dan melaporkan bahwa file rusak. Seorang ahli dapat memeriksa bahwa tidak ada disk sungguhan di dalamnya.</value>
+  </data>
+  <data name="Help_KindArchive" xml:space="preserve">
+    <value>Kontainer terlihat seperti arsip (mis. foto_2019.7z). Kapan dipakai: ukuran sedang, di folder dengan dokumen atau cadangan. Risiko: program arsip (7-Zip, WinRAR) akan mengatakan arsip rusak – masuk akal untuk arsip lama, tetapi orang yang penasaran bisa curiga. Jangan pernah “memperbaikinya” dengan program arsip – itu menghancurkan kontainer.</value>
+  </data>
+  <data name="Film_ErrExtension" xml:space="preserve">
+    <value>Kontainer film harus berekstensi .mp4 (di dalamnya selalu MP4). Ekstensi lain, mis. .mkv, membongkar file pada pemeriksaan pertama.</value>
+  </data>
+  <data name="Tr_Title" xml:space="preserve">
+    <value>Mengenkode ulang film</value>
+  </data>
+  <data name="Tr_Warning" xml:space="preserve">
+    <value>Film harus dienkode ulang. Ini membuat prosesor sibuk dalam waktu lama. Di komputer yang lemah atau lama (terutama laptop lama dengan pendingin berdebu) sebaiknya tidak dilakukan: komputer bisa terlalu panas lalu memulai ulang atau mati di tengah jalan.</value>
+  </data>
+  <data name="Tr_Measuring" xml:space="preserve">
+    <value>Mengukur kecepatan pada potongan pendek film…</value>
+  </data>
+  <data name="Tr_Measured" xml:space="preserve">
+    <value>Perkiraan waktu (diukur di komputer ini dengan film ini):</value>
+  </data>
+  <data name="Tr_MeasureFailed" xml:space="preserve">
+    <value>Kecepatan tidak dapat diukur.</value>
+  </data>
+  <data name="Tr_Fast" xml:space="preserve">
+    <value>Cepat – {0} (semua {2} inti, ~100 %)</value>
+  </data>
+  <data name="Tr_Balanced" xml:space="preserve">
+    <value>Seimbang – {0} ({1} dari {2} inti; komputer tetap dapat dipakai)</value>
+  </data>
+  <data name="Tr_Gentle" xml:space="preserve">
+    <value>Ringan – {0} ({1} dari {2} inti, prioritas rendah; untuk komputer lama)</value>
+  </data>
+  <data name="Tr_TimeHM" xml:space="preserve">
+    <value>~{0} jam {1} mnt</value>
+  </data>
+  <data name="Tr_TimeM" xml:space="preserve">
+    <value>~{0} mnt</value>
+  </data>
+  <data name="Tr_Note" xml:space="preserve">
+    <value>Selama proses Anda akan melihat kemajuan dan sisa waktu, dan Anda dapat berhenti kapan saja. Film asli tidak diubah.</value>
+  </data>
+  <data name="Tr_Start" xml:space="preserve">
+    <value>Mulai</value>
+  </data>
+  <data name="Help_LoadFast" xml:space="preserve">
+    <value>Memakai seluruh prosesor. Waktu tersingkat, tetapi komputer menjadi lambat dan panas selama proses. Hanya untuk komputer dengan pendinginan yang baik.</value>
+  </data>
+  <data name="Help_LoadBalanced" xml:space="preserve">
+    <value>Memakai sekitar setengah prosesor dengan prioritas lebih rendah. Lebih lama, tetapi Anda dapat terus bekerja. Disarankan.</value>
+  </data>
+  <data name="Help_LoadGentle" xml:space="preserve">
+    <value>Memakai sekitar seperempat prosesor dengan prioritas terendah. Paling lama, tetapi paling sedikit memanaskan komputer. Untuk laptop lama.</value>
+  </data>
+  <data name="Film_WarnName" xml:space="preserve">
+    <value>Nama ini mengandung kata yang tidak cocok dengan isinya: {0}. Di dalamnya, film selalu H.264 + AAC dalam MP4 – alat seperti MediaInfo langsung menunjukkan ketidakcocokannya.
+
+Tetap pakai nama ini?</value>
+  </data>
+  <data name="Set_SecureDesktop" xml:space="preserve">
+    <value>Masukkan kata sandi di layar aman</value>
+  </data>
+  <data name="Help_SecureDesktop" xml:space="preserve">
+    <value>Setelah “Buka”, layar beralih ke desktop terpisah yang terlindungi (seperti permintaan UAC Windows) dan kata sandi diketik di sana. Keylogger biasa dan program penangkap layar berjalan di desktop normal Anda dan tidak dapat melihatnya. Ini TIDAK melindungi dari virus dengan hak administrator. Layar tertutup sendiri setelah 2 menit.</value>
+  </data>
+  <data name="Open_SecureNote" xml:space="preserve">
+    <value>Kata sandi dimasukkan di layar aman setelah Anda menekan “Buka”.</value>
+  </data>
+  <data name="Open_HiddenSecureNote" xml:space="preserve">
+    <value>Kata sandi kontainer tersembunyi juga diminta di layar aman.</value>
+  </data>
+  <data name="Err_SecureDesktop" xml:space="preserve">
+    <value>Layar aman tidak tersedia – ketik kata sandi di sini.</value>
+  </data>
+  <data name="Sec_Info" xml:space="preserve">
+    <value>Layar aman: program lain tidak dapat melihat apa yang Anda ketik di sini. Enter – buka, Esc – batal.</value>
+  </data>
+  <data name="Set_ClearClipboard" xml:space="preserve">
+    <value>Bersihkan papan klip saat panik dan saat keluar</value>
+  </data>
+  <data name="Help_ClearClipboard" xml:space="preserve">
+    <value>Papan klip mungkin berisi teks yang disalin dari file di dalam kontainer. Papan klip dibersihkan saat panik dan saat program ditutup. Kata sandi yang ditempelkan ke kolom kata sandi selalu langsung dihapus dari papan klip. Kolom kata sandi tidak dapat disalin.</value>
+  </data>
+  <data name="Set_CheckAntivirus" xml:space="preserve">
+    <value>Periksa antivirus saat program dimulai</value>
+  </data>
+  <data name="Help_CheckAntivirus" xml:space="preserve">
+    <value>Menanyakan kepada Windows antivirus mana yang terdaftar (Defender, Kaspersky, ESET, Avast, dan lainnya) serta apakah aktif dan mutakhir. Jika tidak – hanya peringatan. MaxaVault bukan antivirus: keylogger atau virus di komputer melihat apa yang Anda lakukan, apa pun programnya.</value>
+  </data>
+  <data name="Av_Unknown" xml:space="preserve">
+    <value>Antivirus: tidak dapat diperiksa di Windows ini.</value>
+  </data>
+  <data name="Av_None" xml:space="preserve">
+    <value>Antivirus: tidak ada yang terdaftar di Windows.</value>
+  </data>
+  <data name="Av_Label" xml:space="preserve">
+    <value>Antivirus:</value>
+  </data>
+  <data name="Av_Off" xml:space="preserve">
+    <value>mati</value>
+  </data>
+  <data name="Av_Old" xml:space="preserve">
+    <value>tidak mutakhir</value>
+  </data>
+  <data name="Av_Ok" xml:space="preserve">
+    <value>aktif dan mutakhir</value>
+  </data>
+  <data name="Av_Warn" xml:space="preserve">
+    <value>Tidak ada antivirus yang aktif dan mutakhir. Keylogger atau virus dapat melihat kata sandi dan file Anda. Aktifkan atau perbarui antivirus sebelum memakai kontainer.</value>
+  </data>
+  <data name="Sig_Valid" xml:space="preserve">
+    <value>Tanda tangan digital MaxaVault: valid.</value>
+  </data>
+  <data name="Sig_Unsigned" xml:space="preserve">
+    <value>Tanda tangan digital MaxaVault: versi ini tidak ditandatangani – perubahan pada program tidak dapat dideteksi. Unduh hanya dari situs resmi.</value>
+  </data>
+  <data name="Sig_Invalid" xml:space="preserve">
+    <value>Tanda tangan digital MaxaVault: TIDAK VALID – program telah diubah setelah ditandatangani.</value>
+  </data>
+  <data name="Sig_Unknown" xml:space="preserve">
+    <value>Tanda tangan digital MaxaVault: tidak dapat diperiksa.</value>
+  </data>
+  <data name="Sig_InvalidWarn" xml:space="preserve">
+    <value>Tanda tangan digital MaxaVault TIDAK VALID – file program telah diubah setelah ditandatangani. Jangan masukkan kata sandi. Unduh ulang MaxaVault dari situs resmi.</value>
+  </data>
+  <data name="Wiz_KeyfileTip" xml:space="preserve">
+    <value>Untuk kontainer penting: tambahkan file kunci dari flashdisk USB yang Anda simpan terpisah – maka kata sandi saja tidak cukup.</value>
+  </data>
+  <data name="Wiz_KeyfileLocal" xml:space="preserve">
+    <value>File kunci ada di komputer ini. Lebih aman di flashdisk USB yang Anda simpan terpisah.</value>
+  </data>
+  <data name="Film_ModeKeep" xml:space="preserve">
+    <value>Tanpa enkode ulang – film mempertahankan kualitasnya</value>
+  </data>
+  <data name="Film_ModeTranscode" xml:space="preserve">
+    <value>Dengan enkode ulang – ke ukuran total yang saya pilih</value>
+  </data>
+  <data name="Help_FilmModeKeep" xml:space="preserve">
+    <value>Video dipindahkan ke MP4 tanpa perubahan (H.264, HEVC/H.265, atau AV1) – cepat (beberapa menit) dan tanpa kehilangan kualitas. Ukuran file jadi adalah ukuran film ditambah kontainer. HEVC dapat diputar di VLC, PotPlayer, TV, dan di Windows dengan ekstensi HEVC gratis. Suara yang tidak diterima MP4 (DTS, TrueHD) menjadi AAC; 5.1 tetap 5.1.</value>
+  </data>
+  <data name="Help_FilmModeTranscode" xml:space="preserve">
+    <value>Film dienkode ulang ke H.264 agar file jadi tepat seukuran yang Anda pilih (misalnya ukuran aslinya). Dapat diputar di mana saja, tetapi lama (sekitar satu jam di komputer ini) dan kualitasnya sedikit lebih rendah.</value>
+  </data>
+  <data name="Film_ErrProbeEmpty" xml:space="preserve">
+    <value>ffmpeg bawaan tidak mengembalikan data. Antivirus mungkin memblokirnya – izinkan folder MaxaVault (ffmpeg\ffmpeg.exe dan ffprobe.exe) di antivirus lalu coba lagi.</value>
+  </data>
+  <data name="Set_ExitOnPanic" xml:space="preserve">
+    <value>Keluar dari program setelah panik</value>
+  </data>
+  <data name="Help_ExitOnPanic" xml:space="preserve">
+    <value>Setelah panik, MaxaVault juga menutup dirinya sendiri, sehingga tidak ada apa pun di layar yang menunjukkan bahwa program tadi berjalan. Mati – program tetap terbuka setelah kontainer ditutup.</value>
+  </data>
+  <data name="Film_ErrContained" xml:space="preserve">
+    <value>Antivirus Anda telah mengisolasi ffmpeg bawaan (misalnya COMODO "Auto-Containment"): ffmpeg berjalan, tetapi file-filenya masuk ke sandbox antivirus (C:\VTRoot), bukan ke tempat yang dibutuhkan MaxaVault. Tambahkan folder MaxaVault (C:\Program Files\MaxaVault, atau folder versi portabel) ke program tepercaya atau pengecualian isolasi antivirus lalu coba lagi.</value>
+  </data>
+  <data name="Pw_Lower" xml:space="preserve">
+    <value>huruf kecil</value>
+  </data>
+  <data name="Pw_Upper" xml:space="preserve">
+    <value>huruf besar</value>
+  </data>
+  <data name="Pw_Digits" xml:space="preserve">
+    <value>angka</value>
+  </data>
+  <data name="Pw_Symbols" xml:space="preserve">
+    <value>simbol</value>
+  </data>
+  <data name="Pw_Other" xml:space="preserve">
+    <value>Kiril/lainnya</value>
+  </data>
+  <data name="Pw_TimeInstant" xml:space="preserve">
+    <value>seketika</value>
+  </data>
+  <data name="Pw_TimeSec" xml:space="preserve">
+    <value>{0} dtk</value>
+  </data>
+  <data name="Pw_TimeMin" xml:space="preserve">
+    <value>{0} mnt</value>
+  </data>
+  <data name="Pw_TimeHour" xml:space="preserve">
+    <value>{0} jam</value>
+  </data>
+  <data name="Pw_TimeDay" xml:space="preserve">
+    <value>{0} hari</value>
+  </data>
+  <data name="Pw_TimeYear" xml:space="preserve">
+    <value>{0} tahun</value>
+  </data>
+  <data name="Pw_TimeHuge" xml:space="preserve">
+    <value>lebih dari satu miliar tahun</value>
+  </data>
+  <data name="Ff_Title" xml:space="preserve">
+    <value>ffmpeg untuk kontainer film</value>
+  </data>
+  <data name="Ff_Intro" xml:space="preserve">
+    <value>Kontainer film memerlukan ffmpeg – program video gratis (lisensi LGPL). ffmpeg tidak disertakan dalam MaxaVault.</value>
+  </data>
+  <data name="Ff_Note" xml:space="preserve">
+    <value>MaxaVault hanya menerima versi yang persis ini: file diperiksa dengan checksum-nya, dan versi lain atau file yang diubah akan ditolak. ffmpeg yang sudah ada di komputer tidak dipakai (mungkin versi lain atau sudah diubah).</value>
+  </data>
+  <data name="Ff_Failed" xml:space="preserve">
+    <value>File tidak dapat disiapkan.</value>
+  </data>
+  <data name="Ff_Step1" xml:space="preserve">
+    <value>1. Unduh versi ffmpeg yang sudah diperiksa di browser Anda (satu file, sekitar {0}).</value>
+  </data>
+  <data name="Ff_OpenPage" xml:space="preserve">
+    <value>Buka halaman unduhan</value>
+  </data>
+  <data name="Ff_Step2" xml:space="preserve">
+    <value>2. Setelah unduhan selesai, pilih file itu. MaxaVault memeriksanya dan meletakkannya di samping program.</value>
+  </data>
+  <data name="Ff_PickFile" xml:space="preserve">
+    <value>Pilih file yang diunduh…</value>
+  </data>
+  <data name="Ff_AfterOpen" xml:space="preserve">
+    <value>Unduhan telah dimulai di browser Anda. Setelah selesai, tekan “Pilih file yang diunduh…”.</value>
+  </data>
+  <data name="Ff_Checking" xml:space="preserve">
+    <value>Memeriksa file…</value>
+  </data>
+  <data name="Ff_WrongFile" xml:space="preserve">
+    <value>Ini bukan file ffmpeg yang diharapkan (checksum tidak cocok) – mungkin versi lain atau sudah diubah, jadi MaxaVault tidak akan memakainya. Unduh lagi dengan tombol “Buka halaman unduhan”.</value>
+  </data>
+  <data name="Fl_Title" xml:space="preserve">
+    <value>Enkripsi flashdisk USB</value>
+  </data>
+  <data name="Fl_Head" xml:space="preserve">
+    <value>Enkripsi seluruh flashdisk USB</value>
+  </data>
+  <data name="Fl_Disk" xml:space="preserve">
+    <value>Flashdisk USB:</value>
+  </data>
+  <data name="Fl_Refresh" xml:space="preserve">
+    <value>Segarkan</value>
+  </data>
+  <data name="Fl_NoDisk" xml:space="preserve">
+    <value>Tidak ditemukan flashdisk USB atau kartu memori. Pasang satu lalu tekan “Segarkan”. Disk internal dan disk sistem tidak pernah ditampilkan.</value>
+  </data>
+  <data name="Fl_Portable" xml:space="preserve">
+    <value>Buat partisi kecil tanpa enkripsi dengan MaxaVault portabel</value>
+  </data>
+  <data name="Help_FlPortable" xml:space="preserve">
+    <value>Ya – flashdisk mendapat partisi kecil tanpa enkripsi (sekitar 320 MB) dengan MaxaVault yang disalin dari instalasi ini (versi yang sama, tanpa internet) dan partisi terenkripsi untuk yang lainnya. Praktis: flashdisk dapat dibuka di komputer mana pun. Namun, ini menunjukkan bahwa flashdisk dienkripsi dengan MaxaVault. Tidak – seluruh flashdisk dienkripsi dan tidak ada jejak MaxaVault yang terlihat (Anda memerlukan MaxaVault di komputer untuk membukanya).</value>
+  </data>
+  <data name="Fl_Quick" xml:space="preserve">
+    <value>Cepat (tidak menghapus data lama)</value>
+  </data>
+  <data name="Help_FlQuick" xml:space="preserve">
+    <value>Mati (disarankan): seluruh flashdisk lebih dulu diisi dengan data acak – file lama dihancurkan dan tidak seorang pun tahu berapa banyak flashdisk yang terpakai. Lambat (sekitar 1–2 menit per GB). Aktif: hanya awal dan akhir yang ditulis – cepat, tetapi isi lama tetap dapat dibaca di ruang yang tidak terpakai sampai ditimpa.</value>
+  </data>
+  <data name="Fl_Start" xml:space="preserve">
+    <value>Enkripsi flashdisk</value>
+  </data>
+  <data name="Fl_Confirm" xml:space="preserve">
+    <value>SEMUA isi {0} akan dihapus. Ini tidak dapat dibatalkan. Lanjutkan?</value>
+  </data>
+  <data name="Fl_Stage_partition" xml:space="preserve">
+    <value>Membuat partisi…</value>
+  </data>
+  <data name="Fl_Stage_copy" xml:space="preserve">
+    <value>Menyalin MaxaVault portabel…</value>
+  </data>
+  <data name="Fl_Stage_fill" xml:space="preserve">
+    <value>Mengenkripsi (mengisi dengan data acak)…</value>
+  </data>
+  <data name="Fl_Stage_format" xml:space="preserve">
+    <value>Memformat bagian terenkripsi…</value>
+  </data>
+  <data name="Fl_Done" xml:space="preserve">
+    <value>Flashdisk telah dienkripsi. Buka dengan “Buka” → “Flashdisk USB…”.</value>
+  </data>
+  <data name="Fl_DonePortable" xml:space="preserve">
+    <value>Flashdisk telah dienkripsi. Partisi kecilnya berisi MaxaVault portabel; buka bagian terenkripsi dengan “Buka” → “Flashdisk USB…”.</value>
+  </data>
+  <data name="Fl_Failed" xml:space="preserve">
+    <value>Flashdisk tidak dapat dienkripsi.</value>
+  </data>
+  <data name="Fl_Whole" xml:space="preserve">
+    <value>seluruh flashdisk</value>
+  </data>
+  <data name="Fl_PartitionN" xml:space="preserve">
+    <value>partisi {0} ({1})</value>
+  </data>
+  <data name="Fl_NoneToOpen" xml:space="preserve">
+    <value>Tidak ditemukan flashdisk USB dengan bagian terenkripsi.</value>
+  </data>
+  <data name="Fl_UpdatePortable" xml:space="preserve">
+    <value>Flashdisk USB berisi MaxaVault portabel yang lebih lama ({0}) daripada yang ini ({1}). Perbarui versi portabel di flashdisk?</value>
+  </data>
+  <data name="Fl_Updated" xml:space="preserve">
+    <value>Versi portabel di flashdisk telah diperbarui.</value>
+  </data>
+  <data name="Fl_UpdateFailed" xml:space="preserve">
+    <value>Versi portabel tidak dapat diperbarui.</value>
+  </data>
+  <data name="Item_Flash" xml:space="preserve">
+    <value>Flashdisk USB ({0})</value>
+  </data>
+  <data name="Btn_Flash" xml:space="preserve">
+    <value>Flashdisk USB…</value>
+  </data>
+  <data name="Kind_Flash" xml:space="preserve">
+    <value>Seluruh flashdisk USB</value>
+  </data>
+  <data name="Help_KindFlash" xml:space="preserve">
+    <value>Mengenkripsi seluruh flashdisk USB atau kartu memori (semua isinya dihapus). Anda memilih apakah partisi kecil tanpa enkripsi dengan MaxaVault portabel dibuat. Dibuka seperti kontainer lain – “Buka” → “Flashdisk USB…” – dan juga dengan VeraCrypt.</value>
+  </data>
+  <data name="Fl_HiddenPercent" xml:space="preserve">
+    <value>Ukuran kontainer tersembunyi (porsi dari bagian terenkripsi):</value>
+  </data>
+  <data name="Fl_Stage_recovery" xml:space="preserve">
+    <value>Menulis kunci pemulihan…</value>
+  </data>
+  <data name="Fl_Stage_decoy" xml:space="preserve">
+    <value>Membuka bagian luar dengan perlindungan…</value>
+  </data>
+  <data name="Pw_Stats2" xml:space="preserve">
+    <value>{0} karakter · {1}</value>
+  </data>
+  <data name="Pw_CrackHead" xml:space="preserve">
+    <value>Waktu untuk membobol (rata-rata, perkiraan):</value>
+  </data>
+  <data name="Pw_CrackOneGpu" xml:space="preserve">
+    <value>1 kartu grafis – {0}</value>
+  </data>
+  <data name="Pw_CrackFarm" xml:space="preserve">
+    <value>1000 kartu grafis – {0}</value>
+  </data>
+  <data name="Pw_CrackState" xml:space="preserve">
+    <value>negara dengan sumber daya sangat besar – {0}</value>
+  </data>
+  <data name="Pw_KeyfileNote" xml:space="preserve">
+    <value>Dengan file kunci, membobol kata sandi praktis mustahil – selama file kunci disimpan terpisah dari kontainer.</value>
+  </data>
+  <data name="Pw_Approx" xml:space="preserve">
+    <value>Perkiraan ini tidak pasti. Tidak ada yang Anda ketik yang disimpan.</value>
+  </data>
+  <data name="Zx_StraightRows" xml:space="preserve">
+    <value>Deretan tombol lurus mudah ditebak.</value>
+  </data>
+  <data name="Zx_ShortKeyboard" xml:space="preserve">
+    <value>Pola keyboard pendek mudah ditebak.</value>
+  </data>
+  <data name="Zx_LongerKeyboard" xml:space="preserve">
+    <value>Pakai pola keyboard yang lebih panjang dengan lebih banyak belokan.</value>
+  </data>
+  <data name="Zx_RepeatsPattern" xml:space="preserve">
+    <value>Pengulangan seperti “abcabcabc” hanya sedikit lebih sulit ditebak daripada “abc”.</value>
+  </data>
+  <data name="Zx_RepeatsChar" xml:space="preserve">
+    <value>Pengulangan seperti “aaa” mudah ditebak.</value>
+  </data>
+  <data name="Zx_AvoidRepeats" xml:space="preserve">
+    <value>Hindari kata dan karakter yang berulang.</value>
+  </data>
+  <data name="Zx_Sequences" xml:space="preserve">
+    <value>Urutan seperti abc atau 6543 mudah ditebak.</value>
+  </data>
+  <data name="Zx_AvoidSequences" xml:space="preserve">
+    <value>Hindari urutan.</value>
+  </data>
+  <data name="Zx_RecentYears" xml:space="preserve">
+    <value>Tahun-tahun terakhir mudah ditebak.</value>
+  </data>
+  <data name="Zx_AvoidRecentYears" xml:space="preserve">
+    <value>Hindari tahun-tahun terakhir.</value>
+  </data>
+  <data name="Zx_AvoidYearsYou" xml:space="preserve">
+    <value>Hindari tahun yang berkaitan dengan Anda.</value>
+  </data>
+  <data name="Zx_AvoidDates" xml:space="preserve">
+    <value>Hindari tanggal dan tahun yang berkaitan dengan Anda.</value>
+  </data>
+  <data name="Zx_Dates" xml:space="preserve">
+    <value>Tanggal sering mudah ditebak.</value>
+  </data>
+  <data name="Zx_Top10" xml:space="preserve">
+    <value>Ini salah satu dari 10 kata sandi paling umum.</value>
+  </data>
+  <data name="Zx_Top100" xml:space="preserve">
+    <value>Ini salah satu dari 100 kata sandi paling umum.</value>
+  </data>
+  <data name="Zx_VeryCommon" xml:space="preserve">
+    <value>Ini kata sandi yang sangat umum.</value>
+  </data>
+  <data name="Zx_SimilarCommon" xml:space="preserve">
+    <value>Ini mirip dengan kata sandi yang sering dipakai.</value>
+  </data>
+  <data name="Zx_SingleWord" xml:space="preserve">
+    <value>Satu kata saja mudah ditebak.</value>
+  </data>
+  <data name="Zx_NamesAlone" xml:space="preserve">
+    <value>Nama depan dan nama keluarga saja mudah ditebak.</value>
+  </data>
+  <data name="Zx_CommonNames" xml:space="preserve">
+    <value>Nama depan dan nama keluarga yang umum mudah ditebak.</value>
+  </data>
+  <data name="Zx_FewWords" xml:space="preserve">
+    <value>Pakai beberapa kata, hindari frasa umum.</value>
+  </data>
+  <data name="Zx_NoNeedSymbols" xml:space="preserve">
+    <value>Simbol, angka, atau huruf besar tidak wajib – panjang lebih penting.</value>
+  </data>
+  <data name="Zx_AddWords" xml:space="preserve">
+    <value>Tambahkan satu atau dua kata lagi – kata yang tidak umum lebih baik.</value>
+  </data>
+  <data name="Zx_Capitalization" xml:space="preserve">
+    <value>Huruf besar tidak banyak membantu.</value>
+  </data>
+  <data name="Zx_AllUpper" xml:space="preserve">
+    <value>Huruf besar semua hampir semudah huruf kecil semua untuk ditebak.</value>
+  </data>
+  <data name="Zx_Reversed" xml:space="preserve">
+    <value>Kata yang dibalik tidak jauh lebih sulit ditebak.</value>
+  </data>
+  <data name="Zx_Substitutions" xml:space="preserve">
+    <value>Penggantian yang mudah diduga seperti “@” untuk “a” tidak banyak membantu.</value>
+  </data>
+  <data name="Set_AutoUpdate" xml:space="preserve">
+    <value>Perbarui otomatis</value>
+  </data>
+  <data name="Help_AutoUpdate" xml:space="preserve">
+    <value>Sekali sehari, saat dimulai, MaxaVault memeriksa di maxasoft.app apakah ada versi yang lebih baru. Hanya nama dan versi program yang dikirim – tidak ada apa pun tentang Anda atau kontainer Anda. Versi baru diunduh di latar belakang, tanda tangan digitalnya diperiksa, lalu dipasang saat Anda keluar dari MaxaVault dengan semua kontainer tertutup. Versi baru tidak pernah dipasang selama ada kontainer yang terbuka atau setelah panik. Matikan ini jika Anda tidak ingin jaringan melihat bahwa MaxaVault dipakai di komputer ini.</value>
+  </data>
+  <data name="Btn_CheckUpdate" xml:space="preserve">
+    <value>Periksa pembaruan</value>
+  </data>
+  <data name="Upd_Checking" xml:space="preserve">
+    <value>Memeriksa…</value>
+  </data>
+  <data name="Upd_UpToDate" xml:space="preserve">
+    <value>Anda memakai versi terbaru.</value>
+  </data>
+  <data name="Upd_Ready" xml:space="preserve">
+    <value>Versi {0} sudah siap. Versi ini akan dipasang saat Anda keluar dari MaxaVault dengan semua kontainer tertutup.</value>
+  </data>
+  <data name="Upd_Available" xml:space="preserve">
+    <value>Versi {0} tersedia di GitHub.</value>
+  </data>
+  <data name="Upd_Failed" xml:space="preserve">
+    <value>Pemeriksaan tidak berhasil. Coba lagi nanti.</value>
+  </data>
+</root>

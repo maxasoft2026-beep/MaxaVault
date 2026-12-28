@@ -3,7 +3,7 @@ using MaxaVault.App.Localization;
 
 namespace MaxaVault.App.Views;
 
-/// <summary>Избор на език при първото пускане (английски е избран предварително).</summary>
+/// <summary>Избор на език при първото пускане на преносимата версия (езикът на Windows е избран предварително).</summary>
 public partial class LanguageWindow : Window
 {
     // ToString – за екранните четци (иначе четат „Item { Code = … }“).
@@ -15,7 +15,7 @@ public partial class LanguageWindow : Window
     {
         InitializeComponent();
         LangList.ItemsSource = Loc.Languages.Select(l => new Item(l.Code, l.Name)).ToList();
-        LangList.SelectedIndex = 0;
+        LangList.SelectedIndex = Array.FindIndex(Loc.Languages, l => l.Code == Loc.WindowsLanguage);
         Loaded += (_, _) => LangList.Focus();
     }
 

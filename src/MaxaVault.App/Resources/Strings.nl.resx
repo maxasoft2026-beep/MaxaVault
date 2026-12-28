@@ -1,0 +1,1063 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Английски текстове (по подразбиране). Всеки ключ трябва да има превод в Strings.bg.resx. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>MaxaVault</value>
+  </data>
+  <data name="Menu_Settings" xml:space="preserve">
+    <value>Instellingen</value>
+  </data>
+  <data name="Menu_Help" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="Menu_RemoveFromList" xml:space="preserve">
+    <value>Uit de lijst verwijderen</value>
+  </data>
+  <data name="Btn_Open" xml:space="preserve">
+    <value>Openen</value>
+  </data>
+  <data name="Btn_Close" xml:space="preserve">
+    <value>Sluiten</value>
+  </data>
+  <data name="Btn_NewContainer" xml:space="preserve">
+    <value>Nieuwe container</value>
+  </data>
+  <data name="Btn_Panic" xml:space="preserve">
+    <value>PANIEK</value>
+  </data>
+  <data name="Btn_Browse" xml:space="preserve">
+    <value>Bladeren…</value>
+  </data>
+  <data name="Btn_AddKeyfile" xml:space="preserve">
+    <value>Toevoegen…</value>
+  </data>
+  <data name="Btn_Cancel" xml:space="preserve">
+    <value>Annuleren</value>
+  </data>
+  <data name="Btn_Save" xml:space="preserve">
+    <value>Opslaan</value>
+  </data>
+  <data name="List_Empty" xml:space="preserve">
+    <value>Geen containers. Druk op “Openen”. Het programma onthoudt containers niet nadat het is afgesloten.</value>
+  </data>
+  <data name="Lang_Label" xml:space="preserve">
+    <value>Taal:</value>
+  </data>
+  <data name="Status_Version" xml:space="preserve">
+    <value>Versie {0} {1}</value>
+  </data>
+  <data name="Kind_Closed" xml:space="preserve">
+    <value>Gesloten</value>
+  </data>
+  <data name="Kind_Normal" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="Kind_Hidden" xml:space="preserve">
+    <value>Open (verborgen)</value>
+  </data>
+  <data name="Err_NoDriver" xml:space="preserve">
+    <value>Het versleutelingsstuurprogramma is niet gevonden. Installeer MaxaVault opnieuw.</value>
+  </data>
+  <data name="Err_SettingsSave" xml:space="preserve">
+    <value>De instellingen konden niet worden opgeslagen.</value>
+  </data>
+  <data name="Ask_ForceClose" xml:space="preserve">
+    <value>Station {0} heeft geopende bestanden of programma's. Geforceerd sluiten? Niet-opgeslagen wijzigingen gaan verloren.</value>
+  </data>
+  <data name="Err_CloseFailed" xml:space="preserve">
+    <value>De container kon niet worden gesloten (code {0}).</value>
+  </data>
+  <data name="Info_WizardLater" xml:space="preserve">
+    <value>De wizard voor een nieuwe container komt in de volgende versie.</value>
+  </data>
+  <data name="Ask_CloseOnExit" xml:space="preserve">
+    <value>Er zijn open containers ({0}).
+
+Ja – sluit ze en sluit het programma af.
+Nee – laat ze open; het programma blijft als pictogram rechtsonder staan om ze te sluiten wanneer Windows wordt afgesloten.
+Annuleren – ga terug.</value>
+  </data>
+  <data name="Open_Title" xml:space="preserve">
+    <value>Container openen</value>
+  </data>
+  <data name="Open_File" xml:space="preserve">
+    <value>Container (bestand):</value>
+  </data>
+  <data name="Open_Password" xml:space="preserve">
+    <value>Wachtwoord:</value>
+  </data>
+  <data name="Open_Keyfiles" xml:space="preserve">
+    <value>Sleutelbestanden (optioneel):</value>
+  </data>
+  <data name="Open_Letter" xml:space="preserve">
+    <value>Stationsletter:</value>
+  </data>
+  <data name="Open_ReadOnly" xml:space="preserve">
+    <value>Alleen-lezen</value>
+  </data>
+  <data name="Open_Advanced" xml:space="preserve">
+    <value>Geavanceerd</value>
+  </data>
+  <data name="Open_ProtectHidden" xml:space="preserve">
+    <value>De verborgen container beschermen (verborgen wachtwoord):</value>
+  </data>
+  <data name="Open_Pim" xml:space="preserve">
+    <value>PIM (alleen VeraCrypt-containers):</value>
+  </data>
+  <data name="Open_Progress" xml:space="preserve">
+    <value>Openen… (ongeveer 5 seconden, ongeveer 10 voor een verborgen container)</value>
+  </data>
+  <data name="Filter_All" xml:space="preserve">
+    <value>Alle bestanden</value>
+  </data>
+  <data name="Err_FileNotFound" xml:space="preserve">
+    <value>Bestand niet gevonden.</value>
+  </data>
+  <data name="Err_NoLetter" xml:space="preserve">
+    <value>Geen vrije stationsletter.</value>
+  </data>
+  <data name="Err_BadPim" xml:space="preserve">
+    <value>PIM moet een geheel getal zijn (0 of hoger).</value>
+  </data>
+  <data name="Err_EmptyPassword" xml:space="preserve">
+    <value>Voer een wachtwoord in.</value>
+  </data>
+  <data name="Err_Keyfile" xml:space="preserve">
+    <value>Het sleutelbestand kan niet worden gelezen.</value>
+  </data>
+  <data name="Err_WrongPassword" xml:space="preserve">
+    <value>Verkeerd wachtwoord of sleutelbestand – of het bestand is geen container.</value>
+  </data>
+  <data name="Err_AlreadyMounted" xml:space="preserve">
+    <value>Deze container is al geopend.</value>
+  </data>
+  <data name="Err_LetterInUse" xml:space="preserve">
+    <value>De letter is in gebruik. Kies een andere.</value>
+  </data>
+  <data name="Err_FileInUse" xml:space="preserve">
+    <value>Het bestand is in gebruik door een ander programma.</value>
+  </data>
+  <data name="Err_DriverLoad" xml:space="preserve">
+    <value>Het versleutelingsstuurprogramma kon niet worden geladen ({0}). Containers kunnen niet worden geopend.</value>
+  </data>
+  <data name="Err_DriverVersion" xml:space="preserve">
+    <value>Het versleutelingsstuurprogramma heeft een niet-ondersteunde versie. Installeer MaxaVault opnieuw.</value>
+  </data>
+  <data name="Err_MountFailed" xml:space="preserve">
+    <value>De container kon niet worden geopend.</value>
+  </data>
+  <data name="Help_Panic" xml:space="preserve">
+    <value>1) Slaat de bestanden uit de container in Excel en Word op en sluit ze (maximaal 5 s; bij andere programma's een poging met Ctrl+S). 2) Sluit programma's die nog bestanden uit de container vasthouden geforceerd af. 3) Sluit alle containers. 4) Verwijdert tijdelijke kopieën en sporen van Office, leegt de Prullenbak en wist het klembord. Het opslaan kan worden uitgeschakeld in Instellingen → Paniek – dan gebeurt alles meteen.</value>
+  </data>
+  <data name="Help_OpenFile" xml:space="preserve">
+    <value>Het containerbestand. Het programma onthoudt het niet na het sluiten en voegt het niet toe aan “Recent” van Windows.</value>
+  </data>
+  <data name="Help_Password" xml:space="preserve">
+    <value>Het wachtwoord van de container. Als u het wachtwoord van de verborgen container invoert, wordt de verborgen container geopend. Het wachtwoord wordt niet onthouden en wordt direct na het openen uit het geheugen gewist.</value>
+  </data>
+  <data name="Help_Keyfiles" xml:space="preserve">
+    <value>Als de container met een sleutelbestand is gemaakt, selecteer dan hetzelfde bestand (bijv. een foto). Zonder dat bestand gaat de container niet open. Dubbelklik verwijdert een bestand uit de lijst. Risico: als het sleutelbestand verandert of verloren gaat, kan de container niet meer worden geopend.</value>
+  </data>
+  <data name="Help_Letter" xml:space="preserve">
+    <value>De container verschijnt onder deze letter als station in “Deze pc”.</value>
+  </data>
+  <data name="Help_ReadOnly" xml:space="preserve">
+    <value>Bestanden kunnen worden bekeken maar niet gewijzigd. Handig als u alleen iets wilt nakijken.</value>
+  </data>
+  <data name="Help_ProtectHidden" xml:space="preserve">
+    <value>Als u het buitenste deel (het lokaas) opent en er iets in wilt schrijven, voer dan ook het wachtwoord van de verborgen container in, zodat het schrijven de verborgen bestanden niet overschrijft. Als iemand meekijkt, voer het dan niet in – schrijf in dat geval gewoon niets in het buitenste deel.</value>
+  </data>
+  <data name="Help_Pim" xml:space="preserve">
+    <value>Laat leeg voor MaxaVault-containers. Voer 0 in voor een container die met VeraCrypt zonder PIM is gemaakt; heeft hij wel een PIM, voer dan dat getal in.</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Instellingen</value>
+  </data>
+  <data name="Tab_General" xml:space="preserve">
+    <value>Algemeen</value>
+  </data>
+  <data name="Tab_Panic" xml:space="preserve">
+    <value>Paniek</value>
+  </data>
+  <data name="Tab_Blur" xml:space="preserve">
+    <value>Vervagen</value>
+  </data>
+  <data name="Tab_Autosave" xml:space="preserve">
+    <value>Automatisch opslaan</value>
+  </data>
+  <data name="Tab_Security" xml:space="preserve">
+    <value>Beveiliging</value>
+  </data>
+  <data name="Set_Language" xml:space="preserve">
+    <value>Taal van het programma:</value>
+  </data>
+  <data name="Help_Language" xml:space="preserve">
+    <value>De taal verandert onmiddellijk, zonder herstart.</value>
+  </data>
+  <data name="Set_CloseOnSleep" xml:space="preserve">
+    <value>Containers sluiten bij slaapstand en sluimerstand</value>
+  </data>
+  <data name="Help_CloseOnSleep" xml:space="preserve">
+    <value>Containers worden gesloten wanneer de computer in slaapstand gaat. Veiliger (als iemand de laptop meeneemt), maar u moet ze daarna opnieuw openen. Niet-opgeslagen wijzigingen gaan verloren.</value>
+  </data>
+  <data name="Set_AlwaysCloseOnShutdown" xml:space="preserve">
+    <value>Containers worden altijd gesloten wanneer Windows wordt afgesloten of opnieuw wordt opgestart.</value>
+  </data>
+  <data name="Set_SaveOnPanic" xml:space="preserve">
+    <value>De bestanden uit de container opslaan vóór paniek</value>
+  </data>
+  <data name="Help_SaveOnPanic" xml:space="preserve">
+    <value>Bij paniek slaat het programma eerst de geopende bestanden uit de container op (Excel en Word – betrouwbaar, andere programma's – een poging), maximaal 5 seconden, en sluit daarna. Indien uitgeschakeld, sluit paniek meteen zonder op te slaan.</value>
+  </data>
+  <data name="Set_PanicHotkey" xml:space="preserve">
+    <value>Sneltoets voor paniek:</value>
+  </data>
+  <data name="Help_Hotkey" xml:space="preserve">
+    <value>Klik in het veld en druk op de combinatie (met Ctrl, Alt of Win). Delete wist die. Als een ander programma de combinatie gebruikt, krijgt u een waarschuwing.</value>
+  </data>
+  <data name="Set_SecureWipe" xml:space="preserve">
+    <value>Veilig verwijderen bij het legen van de Prullenbak</value>
+  </data>
+  <data name="Help_SecureWipe" xml:space="preserve">
+    <value>Bestanden in de Prullenbak worden overschreven voordat ze worden verwijderd. Langzamer. Op een SSD is veilig verwijderen niet gegarandeerd.</value>
+  </data>
+  <data name="Set_BlurHotkey" xml:space="preserve">
+    <value>Sneltoets voor vervagen:</value>
+  </data>
+  <data name="Help_Blur" xml:space="preserve">
+    <value>Vervaagt alleen de vensters met bestanden uit de container – bijv. als er iemand achter u staat. Dezelfde combinatie maakt ze weer scherp.</value>
+  </data>
+  <data name="Set_BlurInfo" xml:space="preserve">
+    <value>Zwevende knop: één klik vervaagt/maakt scherp, dubbelklik – paniek.</value>
+  </data>
+  <data name="Set_Autosave" xml:space="preserve">
+    <value>Bestanden uit de container automatisch opslaan</value>
+  </data>
+  <data name="Help_Autosave" xml:space="preserve">
+    <value>Het programma slaat de geopende bestanden uit de container op hun plaats in de container op. De laatste 3 versies van elk bestand worden bewaard. Als u in een cel typt, wacht het. Nieuwe, nog nooit opgeslagen bestanden worden niet automatisch opgeslagen.</value>
+  </data>
+  <data name="Set_AutosaveInterval" xml:space="preserve">
+    <value>Interval:</value>
+  </data>
+  <data name="Set_Minutes" xml:space="preserve">
+    <value>min</value>
+  </data>
+  <data name="Set_DisableAutoRecover" xml:space="preserve">
+    <value>AutoHerstel van Office uitschakelen zolang een container open is</value>
+  </data>
+  <data name="Help_AutoRecover" xml:space="preserve">
+    <value>AutoHerstel van Excel en Word bewaart kopieën van bestanden op station C:, buiten de container. Het wordt alleen uitgeschakeld zolang een container open is en daarna hersteld. In plaats daarvan werkt het automatisch opslaan van MaxaVault.</value>
+  </data>
+  <data name="Set_ClearPagefile" xml:space="preserve">
+    <value>Het wisselbestand wissen wanneer Windows wordt afgesloten</value>
+  </data>
+  <data name="Help_Pagefile" xml:space="preserve">
+    <value>Windows schrijft soms delen van het geheugen (ook van geopende bestanden) naar het wisselbestand op de schijf. Met deze optie wordt het bij het afsluiten gewist. Het afsluiten duurt dan langer (tot enkele minuten).</value>
+  </data>
+  <data name="Set_CleanTraces" xml:space="preserve">
+    <value>De sporen van de container in Windows opruimen</value>
+  </data>
+  <data name="Help_CleanTraces" xml:space="preserve">
+    <value>Verwijdert vermeldingen van de containerletter en de bestanden: Recent van Windows en Office, Jump Lists, vensters Openen/Opslaan, adresbalk, shellbags (bekeken mappen), Prefetch, vermeldingen van Mount Manager. Ruimt op terwijl de container open is, na het sluiten en bij het afsluiten. Uw andere bestanden en vermeldingen blijven ongemoeid. Miniaturen: zolang een container open is, slaat Windows ze niet op in de cache (ze worden getoond maar niet bewaard); na het sluiten wordt de hele cache van miniaturen en pictogrammen verwijderd (Windows bouwt die opnieuw op; vergrendelde bestanden – bij de volgende start van Windows).</value>
+  </data>
+  <data name="Set_NoMemory" xml:space="preserve">
+    <value>Het programma onthoudt geen wachtwoorden, containers of bestanden en houdt geen logboeken bij. Alleen deze instellingen worden opgeslagen.</value>
+  </data>
+  <data name="Err_SameHotkey" xml:space="preserve">
+    <value>De sneltoetsen voor paniek en vervagen moeten verschillend zijn.</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>Help en informatie</value>
+  </data>
+  <data name="About_Help" xml:space="preserve">
+    <value>Selecteer een container en druk op “Openen” – hij verschijnt als station. “Sluiten” vergrendelt hem weer. De rode knop PANIEK sluit alles in één keer. Elke instelling heeft een (?) met uitleg.</value>
+  </data>
+  <data name="About_EngineTitle" xml:space="preserve">
+    <value>Engine en licentie</value>
+  </data>
+  <data name="About_Donate" xml:space="preserve">
+    <value>MaxaVault steunen</value>
+  </data>
+  <data name="About_DonateSoon" xml:space="preserve">
+    <value> (binnenkort)</value>
+  </data>
+  <data name="Warn_HotkeyBusy" xml:space="preserve">
+    <value>De sneltoets {0} wordt door een ander programma gebruikt en werkt niet voor MaxaVault. Kies een andere combinatie in Instellingen → Paniek.</value>
+  </data>
+  <data name="Set_EmptyBin" xml:space="preserve">
+    <value>De Prullenbak legen bij paniek</value>
+  </data>
+  <data name="Help_EmptyBin" xml:space="preserve">
+    <value>Bij paniek wordt de Prullenbak van Windows geleegd (op alle stations) – daarin kunnen verwijderde bestanden of kopieën uit de container staan. Let op: ook al het andere in de Prullenbak wordt verwijderd.</value>
+  </data>
+  <data name="Traces_Title" xml:space="preserve">
+    <value>Sporen van de container in Windows</value>
+  </data>
+  <data name="Traces_Clean" xml:space="preserve">
+    <value>Opruimen</value>
+  </data>
+  <data name="Traces_ColKind" xml:space="preserve">
+    <value>Soort</value>
+  </data>
+  <data name="Traces_ColWhat" xml:space="preserve">
+    <value>Wat</value>
+  </data>
+  <data name="Traces_ColWhere" xml:space="preserve">
+    <value>Waar</value>
+  </data>
+  <data name="Traces_Scanning" xml:space="preserve">
+    <value>Zoeken…</value>
+  </data>
+  <data name="Traces_Info" xml:space="preserve">
+    <value>Zoeken naar sporen van de containerletters: {0}. Er wordt niets verwijderd totdat u op “Opruimen” drukt. Uw andere bestanden en vermeldingen blijven ongemoeid.</value>
+  </data>
+  <data name="Traces_None" xml:space="preserve">
+    <value>Geen sporen gevonden.</value>
+  </data>
+  <data name="Traces_Found" xml:space="preserve">
+    <value>Gevonden om op te ruimen: {0}.</value>
+  </data>
+  <data name="Traces_FoundInfo" xml:space="preserve">
+    <value>Alleen ter informatie: {0} (Jump List van een onbekend programma – verwijder de vermelding handmatig door met de rechtermuisknop op het programma in de taakbalk te klikken).</value>
+  </data>
+  <data name="Traces_Done" xml:space="preserve">
+    <value>Opgeruimd: {0}. Mislukt: {1}.</value>
+  </data>
+  <data name="Set_ShowTraces" xml:space="preserve">
+    <value>Sporen tonen…</value>
+  </data>
+  <data name="Help_ShowTraces" xml:space="preserve">
+    <value>Toont welke sporen van containers nu in Windows bestaan – ook van eerdere sessies. Eerst alleen een lijst; er wordt pas verwijderd na “Opruimen”.</value>
+  </data>
+  <data name="Tray_Show" xml:space="preserve">
+    <value>Tonen</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Alle containers sluiten en afsluiten</value>
+  </data>
+  <data name="Wiz_Title" xml:space="preserve">
+    <value>Nieuwe container</value>
+  </data>
+  <data name="Wiz_Back" xml:space="preserve">
+    <value>Terug</value>
+  </data>
+  <data name="Wiz_Next" xml:space="preserve">
+    <value>Volgende</value>
+  </data>
+  <data name="Wiz_Create" xml:space="preserve">
+    <value>Maken</value>
+  </data>
+  <data name="Wiz_Step" xml:space="preserve">
+    <value>Stap {0} van {1}</value>
+  </data>
+  <data name="Wiz_P1" xml:space="preserve">
+    <value>Wat voor container?</value>
+  </data>
+  <data name="Kind_Normal_File" xml:space="preserve">
+    <value>Gewoon bestand</value>
+  </data>
+  <data name="Kind_Game" xml:space="preserve">
+    <value>Vermomd als spelgegevens</value>
+  </data>
+  <data name="Kind_Vhd" xml:space="preserve">
+    <value>Vermomd als image van een virtuele schijf</value>
+  </data>
+  <data name="Kind_Archive" xml:space="preserve">
+    <value>Vermomd als archief</value>
+  </data>
+  <data name="Kind_Movie" xml:space="preserve">
+    <value>Filmcontainer</value>
+  </data>
+  <data name="Help_KindNormal" xml:space="preserve">
+    <value>Een gewoon versleuteld bestand met een neutrale naam (bijv. backup.dat). Wanneer: dagelijkse privébestanden op uw eigen computer. Alles erin is versleuteld, maar het bestand ziet eruit als willekeurige gegevens – een expert kan vermoeden dat het een container is. De snelste en eenvoudigste soort.</value>
+  </data>
+  <data name="Help_KindMovie" xml:space="preserve">
+    <value>Een bestand dat in elke speler als een echte film wordt afgespeeld, maar met MaxaVault en het wachtwoord als container opengaat. Wanneer: als het bestand een nadere blik moet doorstaan – het speelt echt af. U kiest een echte film – het origineel blijft ongemoeid, er wordt een nieuw .mp4-bestand gemaakt (de naam moet eindigen op .mp4). Als de film opnieuw moet worden gecodeerd, kan het maken een uur of langer duren. De film zelf is het lokaas, dus er wordt geen aparte verborgen container toegevoegd. Let op: als een ander programma (bewerker, converter) de film herschrijft, gaat de container verloren. Als u hem ooit met VeraCrypt zelf opent, kies dan SHA-512 en PIM 1415 – anders probeert VeraCrypt elk algoritme en duurt het openen vele minuten.</value>
+  </data>
+  <data name="Wiz_P4Film" xml:space="preserve">
+    <value>Wachtwoord van de container in de film</value>
+  </data>
+  <data name="Film_Source" xml:space="preserve">
+    <value>Film:</value>
+  </data>
+  <data name="Help_FilmSource" xml:space="preserve">
+    <value>Kies een echte film (MP4, MKV, AVI, MOV, WMV en meer – ook H.265/HEVC, AV1, 10-bits). Het origineel wordt niet gewijzigd. ffmpeg is nodig (het wordt de eerste keer met uw toestemming gedownload). U kiest of de film opnieuw wordt gecodeerd of zijn kwaliteit behoudt. Ondertitels, hoofdstukken en titelgegevens worden niet overgenomen. Het nieuwe bestand krijgt de datums van de oorspronkelijke film.</value>
+  </data>
+  <data name="Film_Filter" xml:space="preserve">
+    <value>Films</value>
+  </data>
+  <data name="Film_Probing" xml:space="preserve">
+    <value>De film wordt gelezen…</value>
+  </data>
+  <data name="Film_Info" xml:space="preserve">
+    <value>Duur {0}, beeld {1}, grootte {2}</value>
+  </data>
+  <data name="Film_ErrProbe" xml:space="preserve">
+    <value>Dit bestand kan niet als film worden gelezen.</value>
+  </data>
+  <data name="Film_ErrNoSource" xml:space="preserve">
+    <value>Kies een film.</value>
+  </data>
+  <data name="Film_ErrSameFile" xml:space="preserve">
+    <value>Het nieuwe bestand moet verschillen van de oorspronkelijke film.</value>
+  </data>
+  <data name="Film_ContainerSize" xml:space="preserve">
+    <value>Grootte van de container:</value>
+  </data>
+  <data name="Help_FilmContainerSize" xml:space="preserve">
+    <value>Hoeveel ruimte er in de film is voor uw bestanden.</value>
+  </data>
+  <data name="Film_TotalSize" xml:space="preserve">
+    <value>Totale bestandsgrootte:</value>
+  </data>
+  <data name="Help_FilmTotalSize" xml:space="preserve">
+    <value>Hoe groot het voltooide bestand is (het programma maakt het precies zo groot). Het geloofwaardigst is ongeveer de grootte van het origineel. Wat er na de container overblijft, gaat naar de film – als dat niet genoeg is, wordt de film met een lagere bitsnelheid opnieuw gecodeerd.</value>
+  </data>
+  <data name="Film_PlanCopy" xml:space="preserve">
+    <value>Er blijft {0} over voor de film. De film past zonder opnieuw coderen – de kwaliteit verandert niet.</value>
+  </data>
+  <data name="Film_PlanTranscode" xml:space="preserve">
+    <value>Er blijft {0} over voor de film. De film wordt opnieuw gecodeerd: video ongeveer {1} kbit/s (minstens {2} kbit/s aanbevolen voor deze resolutie).</value>
+  </data>
+  <data name="Film_WarnImpossible" xml:space="preserve">
+    <value>Er blijft te weinig ruimte over voor de film. Maak de container kleiner of de totale grootte groter.</value>
+  </data>
+  <data name="Film_WarnLowQuality" xml:space="preserve">
+    <value>Waarschuwing: de bitsnelheid is laag – de film zal er slecht uitzien, wat verdacht kan lijken.</value>
+  </data>
+  <data name="Film_WarnRatio" xml:space="preserve">
+    <value>Waarschuwing: de container is een groot deel van het bestand (meer dan 25 %). Een expert met een MP4-analyseprogramma merkt het verschil dan gemakkelijker op. Maximaal 20 % wordt aanbevolen.</value>
+  </data>
+  <data name="Film_ErrImpossible" xml:space="preserve">
+    <value>Deze groottes werken niet – zie de opmerking hierboven.</value>
+  </data>
+  <data name="Film_AskContinue" xml:space="preserve">
+    <value>Toch doorgaan?</value>
+  </data>
+  <data name="Film_StageTranscode" xml:space="preserve">
+    <value>De film wordt opnieuw gecodeerd: {0} %, nog ongeveer {1}. U kunt stoppen met "Annuleren".</value>
+  </data>
+  <data name="Film_StageRemux" xml:space="preserve">
+    <value>De film wordt naar MP4 omgezet (zonder opnieuw coderen): {0} %, nog ongeveer {1}. U kunt stoppen met "Annuleren".</value>
+  </data>
+  <data name="Film_ErrNoFfmpeg" xml:space="preserve">
+    <value>ffmpeg ontbreekt of is beschadigd – kies de film opnieuw om het te downloaden.</value>
+  </data>
+  <data name="Film_Done" xml:space="preserve">
+    <value>De filmcontainer is klaar. Hij speelt in een speler als een gewone film af en gaat in MaxaVault met het wachtwoord open.</value>
+  </data>
+  <data name="Wiz_WithHidden" xml:space="preserve">
+    <value>Met een verborgen container erin (lokaas + echte bestanden)</value>
+  </data>
+  <data name="Help_Hidden" xml:space="preserve">
+    <value>De container heeft twee wachtwoorden. Het eerste opent het buitenste deel – een lokaas met geloofwaardige persoonlijke bestanden die u onder druk kunt tonen. Het tweede opent de verborgen container met de echte bestanden. Niemand kan bewijzen dat de verborgen container bestaat. Wanneer: als iemand u kan dwingen een wachtwoord te geven. Risico: schrijven in het buitenste deel zonder bescherming van de verborgen container kan de verborgen bestanden overschrijven.</value>
+  </data>
+  <data name="Wiz_HiddenNote" xml:space="preserve">
+    <value>Waarschuwing: schrijven in het buitenste deel kan de verborgen bestanden overschrijven, tenzij de bescherming aan staat. Daarom opent het programma na het maken het buitenste deel met bescherming – voeg dan het lokaas toe. Schrijf later alleen met bescherming in het buitenste deel (“Openen” → “Geavanceerd”).</value>
+  </data>
+  <data name="Wiz_P2" xml:space="preserve">
+    <value>Waar en onder welke naam?</value>
+  </data>
+  <data name="Wiz_File" xml:space="preserve">
+    <value>Containerbestand:</value>
+  </data>
+  <data name="Help_WizFile" xml:space="preserve">
+    <value>Kies een neutrale naam zonder woorden als “geheim” of “versleuteld”. Een bestaand bestand wordt nooit overschreven.</value>
+  </data>
+  <data name="Wiz_NameIdeas" xml:space="preserve">
+    <value>Ideeën voor een naam:</value>
+  </data>
+  <data name="Wiz_FreeSpace" xml:space="preserve">
+    <value>Vrije ruimte op {0} – {1}</value>
+  </data>
+  <data name="Wiz_P3" xml:space="preserve">
+    <value>Hoe groot?</value>
+  </data>
+  <data name="Wiz_Size" xml:space="preserve">
+    <value>Grootte van de container:</value>
+  </data>
+  <data name="Help_Size" xml:space="preserve">
+    <value>De volledige grootte wordt meteen op de schijf ingenomen. Het programma maakt de grootte niet-rond (± tot 3 %), zodat die geen container verraadt. Een grote container maken kost tijd – het bestand wordt met willekeurige gegevens gevuld.</value>
+  </data>
+  <data name="Wiz_HiddenSize" xml:space="preserve">
+    <value>Grootte van de verborgen container:</value>
+  </data>
+  <data name="Help_HiddenSize" xml:space="preserve">
+    <value>De verborgen container staat aan het einde van de container. Maximaal 70 % van de grootte, zodat er ruimte blijft voor het lokaas.</value>
+  </data>
+  <data name="Wiz_NaturalNote" xml:space="preserve">
+    <value>Minimaal 10 MB. De exacte grootte wijkt iets af (natuurlijk, niet-rond).</value>
+  </data>
+  <data name="Wiz_P4" xml:space="preserve">
+    <value>Wachtwoord</value>
+  </data>
+  <data name="Wiz_P4Outer" xml:space="preserve">
+    <value>Wachtwoord van het buitenste deel (lokaas)</value>
+  </data>
+  <data name="Wiz_Confirm" xml:space="preserve">
+    <value>Herhaal het wachtwoord:</value>
+  </data>
+  <data name="Help_NewPassword" xml:space="preserve">
+    <value>Aanbevolen: minstens 20 tekens, bijv. een zin met cijfers. Een vergeten wachtwoord kan NIET worden hersteld – behalve met de herstelsleutel uit de laatste stap.</value>
+  </data>
+  <data name="Wiz_P5" xml:space="preserve">
+    <value>Wachtwoord van de verborgen container</value>
+  </data>
+  <data name="Help_HiddenPassword" xml:space="preserve">
+    <value>Anders dan het wachtwoord van het lokaas. Vertel dit wachtwoord nooit aan iemand.</value>
+  </data>
+  <data name="Wiz_HiddenPwNote" xml:space="preserve">
+    <value>De sleutelbestanden uit de vorige stap gelden ook voor de verborgen container.</value>
+  </data>
+  <data name="Wiz_P6" xml:space="preserve">
+    <value>Herstelsleutel</value>
+  </data>
+  <data name="Wiz_MakeRecovery" xml:space="preserve">
+    <value>Een herstelsleutel maken (aanbevolen)</value>
+  </data>
+  <data name="Help_Recovery" xml:space="preserve">
+    <value>Als u het wachtwoord vergeet, stelt u met deze sleutel een nieuw in. De sleutel is in de container zelf ingebouwd en blijft geldig na een wachtwoordwijziging. Schrijf hem op papier – niet in de computer. Risico: wie het papier en de container vindt, komt erin.</value>
+  </data>
+  <data name="Wiz_RecoveryMain" xml:space="preserve">
+    <value>Herstelsleutel – schrijf hem op papier:</value>
+  </data>
+  <data name="Wiz_RecoveryOuter" xml:space="preserve">
+    <value>Sleutel voor het buitenste deel (lokaas):</value>
+  </data>
+  <data name="Wiz_RecoveryHidden" xml:space="preserve">
+    <value>Sleutel voor de verborgen container (bewaar hem apart):</value>
+  </data>
+  <data name="Wiz_Written" xml:space="preserve">
+    <value>Ik heb de sleutel(s) op papier geschreven</value>
+  </data>
+  <data name="Wiz_OpenDecoy" xml:space="preserve">
+    <value>Na het maken het buitenste deel met bescherming openen, zodat ik het lokaas kan toevoegen</value>
+  </data>
+  <data name="Help_Decoy" xml:space="preserve">
+    <value>Het lokaas moet er gebruikt uitzien: voeg persoonlijke bestanden van geloofwaardige grootte toe (foto's, documenten). Op dit moment kent het programma beide wachtwoorden en beschermt het de verborgen container terwijl u schrijft.</value>
+  </data>
+  <data name="Wiz_Working" xml:space="preserve">
+    <value>Bezig met maken…</value>
+  </data>
+  <data name="Wiz_DontClose" xml:space="preserve">
+    <value>Zet de computer niet uit.</value>
+  </data>
+  <data name="Wiz_ErrFolder" xml:space="preserve">
+    <value>De map bestaat niet.</value>
+  </data>
+  <data name="Wiz_ErrExists" xml:space="preserve">
+    <value>Zo'n bestand bestaat al. Kies een andere naam – een bestaand bestand wordt nooit overschreven.</value>
+  </data>
+  <data name="Wiz_ErrSize" xml:space="preserve">
+    <value>Voer een grootte van minstens 10 MB in.</value>
+  </data>
+  <data name="Wiz_ErrNoSpace" xml:space="preserve">
+    <value>Onvoldoende schijfruimte (vrij: {0}).</value>
+  </data>
+  <data name="Wiz_ErrHiddenSize" xml:space="preserve">
+    <value>De verborgen grootte moet tussen 5 MB en {0} liggen.</value>
+  </data>
+  <data name="Wiz_ErrTooLong" xml:space="preserve">
+    <value>Het wachtwoord is te lang (maximaal 128 bytes).</value>
+  </data>
+  <data name="Wiz_ErrMismatch" xml:space="preserve">
+    <value>De twee wachtwoorden komen niet overeen.</value>
+  </data>
+  <data name="Wiz_ErrSameAsOuter" xml:space="preserve">
+    <value>Het verborgen wachtwoord moet verschillen van het wachtwoord van het lokaas.</value>
+  </data>
+  <data name="Wiz_AskWeak" xml:space="preserve">
+    <value>Het wachtwoord is zwak en kan worden gekraakt. Toch doorgaan?</value>
+  </data>
+  <data name="Wiz_ErrWritten" xml:space="preserve">
+    <value>Bevestig dat u de sleutel hebt opgeschreven – of haal het vinkje weg.</value>
+  </data>
+  <data name="Strength_Weak" xml:space="preserve">
+    <value>Zwak</value>
+  </data>
+  <data name="Strength_Medium" xml:space="preserve">
+    <value>Gemiddeld</value>
+  </data>
+  <data name="Strength_Strong" xml:space="preserve">
+    <value>Sterk</value>
+  </data>
+  <data name="Strength_VeryStrong" xml:space="preserve">
+    <value>Zeer sterk</value>
+  </data>
+  <data name="Wiz_StageFill" xml:space="preserve">
+    <value>Het bestand wordt gemaakt en geformatteerd…</value>
+  </data>
+  <data name="Wiz_StageRecovery" xml:space="preserve">
+    <value>De herstelsleutel wordt geschreven…</value>
+  </data>
+  <data name="Wiz_StageDecoy" xml:space="preserve">
+    <value>Het buitenste deel wordt met bescherming geopend…</value>
+  </data>
+  <data name="Wiz_Failed" xml:space="preserve">
+    <value>De container is niet gemaakt.</value>
+  </data>
+  <data name="Wiz_Done" xml:space="preserve">
+    <value>De container is gemaakt. Open hem met “Openen”.</value>
+  </data>
+  <data name="Wiz_DoneDecoy" xml:space="preserve">
+    <value>De container is gemaakt. Het buitenste deel is met bescherming geopend – voeg het lokaas toe en sluit het.</value>
+  </data>
+  <data name="Help_KindGame" xml:space="preserve">
+    <value>De container ziet eruit als een gegevensbestand van een spel (bijv. textures_02.pak) en het programma stelt voor hem in de map van een spel te zetten (Steam, Epic, C:\Games). Wanneer: als er spellen zijn geïnstalleerd – grote onbekende bestanden zijn daar normaal. Risico's: een update, een bestandscontrole of het verwijderen van het spel kan het onbekende bestand wissen of vervangen – bewaar een reservekopie. Een expert kan merken dat het bestand niet bij het spel hoort.</value>
+  </data>
+  <data name="Help_KindVhd" xml:space="preserve">
+    <value>De container ziet eruit als een image van een virtuele schijf (bijv. oude_laptop.vhdx) – een oude back-up of een virtuele machine. Wanneer: voor grote containers (meerdere GB), omdat zulke images meestal groot zijn. Risico's: als iemand op het .vhdx-bestand dubbelklikt, probeert Windows het te koppelen en meldt dat het beschadigd is. Een expert kan nagaan dat er geen echte schijf in zit.</value>
+  </data>
+  <data name="Help_KindArchive" xml:space="preserve">
+    <value>De container ziet eruit als een archief (bijv. foto's_2019.7z). Wanneer: gemiddelde groottes, in een map met documenten of reservekopieën. Risico's: een archiefprogramma (7-Zip, WinRAR) meldt dat het archief beschadigd is – geloofwaardig voor een oud archief, maar een nieuwsgierig iemand kan argwaan krijgen. “Repareer” het nooit met een archiefprogramma – dat vernietigt de container.</value>
+  </data>
+  <data name="Film_ErrExtension" xml:space="preserve">
+    <value>Een filmcontainer moet de extensie .mp4 hebben (vanbinnen is het altijd MP4). Een andere extensie, bijv. .mkv, verraadt het bestand bij de eerste controle.</value>
+  </data>
+  <data name="Tr_Title" xml:space="preserve">
+    <value>Film opnieuw coderen</value>
+  </data>
+  <data name="Tr_Warning" xml:space="preserve">
+    <value>De film moet opnieuw worden gecodeerd. Dat houdt de processor lang bezig. Op een zwakke of oude computer (vooral een oude laptop met stoffige koeling) kunt u dit beter niet doen: hij kan oververhit raken en halverwege opnieuw opstarten of uitvallen.</value>
+  </data>
+  <data name="Tr_Measuring" xml:space="preserve">
+    <value>De snelheid wordt gemeten met een kort fragment van de film…</value>
+  </data>
+  <data name="Tr_Measured" xml:space="preserve">
+    <value>Verwachte tijd (gemeten op deze computer met deze film):</value>
+  </data>
+  <data name="Tr_MeasureFailed" xml:space="preserve">
+    <value>De snelheid kon niet worden gemeten.</value>
+  </data>
+  <data name="Tr_Fast" xml:space="preserve">
+    <value>Snel – {0} (alle {2} kernen, ~100 %)</value>
+  </data>
+  <data name="Tr_Balanced" xml:space="preserve">
+    <value>Gebalanceerd – {0} ({1} van {2} kernen; de computer blijft bruikbaar)</value>
+  </data>
+  <data name="Tr_Gentle" xml:space="preserve">
+    <value>Zacht – {0} ({1} van {2} kernen, lage prioriteit; voor oude computers)</value>
+  </data>
+  <data name="Tr_TimeHM" xml:space="preserve">
+    <value>~{0} u {1} min</value>
+  </data>
+  <data name="Tr_TimeM" xml:space="preserve">
+    <value>~{0} min</value>
+  </data>
+  <data name="Tr_Note" xml:space="preserve">
+    <value>Tijdens het werk ziet u de voortgang en de resterende tijd, en u kunt op elk moment stoppen. De oorspronkelijke film wordt niet gewijzigd.</value>
+  </data>
+  <data name="Tr_Start" xml:space="preserve">
+    <value>Starten</value>
+  </data>
+  <data name="Help_LoadFast" xml:space="preserve">
+    <value>Gebruikt de hele processor. De kortste tijd, maar de computer is ondertussen traag en wordt warm. Alleen voor een computer met goede koeling.</value>
+  </data>
+  <data name="Help_LoadBalanced" xml:space="preserve">
+    <value>Gebruikt ongeveer de helft van de processor met een lagere prioriteit. Duurt langer, maar u kunt doorwerken. Aanbevolen.</value>
+  </data>
+  <data name="Help_LoadGentle" xml:space="preserve">
+    <value>Gebruikt ongeveer een kwart van de processor met de laagste prioriteit. Duurt het langst, maar verwarmt de computer het minst. Voor oude laptops.</value>
+  </data>
+  <data name="Film_WarnName" xml:space="preserve">
+    <value>De naam bevat woorden die niet bij de inhoud passen: {0}. Vanbinnen is de film altijd H.264 + AAC in MP4 – een hulpmiddel als MediaInfo toont het verschil meteen.
+
+Deze naam toch behouden?</value>
+  </data>
+  <data name="Set_SecureDesktop" xml:space="preserve">
+    <value>Wachtwoorden op een beveiligd scherm invoeren</value>
+  </data>
+  <data name="Help_SecureDesktop" xml:space="preserve">
+    <value>Na “Openen” schakelt het scherm over naar een apart, beschermd bureaublad (zoals de UAC-vraag van Windows) en daar typt u het wachtwoord. Gewone keyloggers en programma's voor schermopname draaien op uw normale bureaublad en kunnen het niet zien. Het beschermt NIET tegen een virus met beheerdersrechten. Het scherm sluit vanzelf na 2 minuten.</value>
+  </data>
+  <data name="Open_SecureNote" xml:space="preserve">
+    <value>Het wachtwoord wordt op een beveiligd scherm ingevoerd nadat u op “Openen” drukt.</value>
+  </data>
+  <data name="Open_HiddenSecureNote" xml:space="preserve">
+    <value>Ook het wachtwoord van de verborgen container wordt op het beveiligde scherm gevraagd.</value>
+  </data>
+  <data name="Err_SecureDesktop" xml:space="preserve">
+    <value>Het beveiligde scherm is niet beschikbaar – typ het wachtwoord hier.</value>
+  </data>
+  <data name="Sec_Info" xml:space="preserve">
+    <value>Beveiligd scherm: andere programma's kunnen niet zien wat u hier typt. Enter – openen, Esc – annuleren.</value>
+  </data>
+  <data name="Set_ClearClipboard" xml:space="preserve">
+    <value>Het klembord wissen bij paniek en bij afsluiten</value>
+  </data>
+  <data name="Help_ClearClipboard" xml:space="preserve">
+    <value>Het klembord kan tekst bevatten die uit een bestand in de container is gekopieerd. Het wordt gewist bij paniek en wanneer het programma wordt afgesloten. Een wachtwoord dat in een wachtwoordveld wordt geplakt, wordt altijd meteen van het klembord verwijderd. Wachtwoordvelden kunnen niet worden gekopieerd.</value>
+  </data>
+  <data name="Set_CheckAntivirus" xml:space="preserve">
+    <value>Het antivirusprogramma bij het starten controleren</value>
+  </data>
+  <data name="Help_CheckAntivirus" xml:space="preserve">
+    <value>Vraagt Windows welk antivirusprogramma is geregistreerd (Defender, Kaspersky, ESET, Avast en andere) en of het aan staat en bijgewerkt is. Zo niet – alleen een waarschuwing. MaxaVault is geen antivirusprogramma: een keylogger of virus op de computer ziet wat u doet, welk programma u ook gebruikt.</value>
+  </data>
+  <data name="Av_Unknown" xml:space="preserve">
+    <value>Antivirus: kan op deze Windows niet worden gecontroleerd.</value>
+  </data>
+  <data name="Av_None" xml:space="preserve">
+    <value>Antivirus: geen geregistreerd in Windows.</value>
+  </data>
+  <data name="Av_Label" xml:space="preserve">
+    <value>Antivirus:</value>
+  </data>
+  <data name="Av_Off" xml:space="preserve">
+    <value>uit</value>
+  </data>
+  <data name="Av_Old" xml:space="preserve">
+    <value>verouderd</value>
+  </data>
+  <data name="Av_Ok" xml:space="preserve">
+    <value>aan en bijgewerkt</value>
+  </data>
+  <data name="Av_Warn" xml:space="preserve">
+    <value>Er is geen antivirusprogramma dat aan staat en bijgewerkt is. Een keylogger of virus kan uw wachtwoorden en bestanden zien. Schakel uw antivirusprogramma in of werk het bij voordat u containers gebruikt.</value>
+  </data>
+  <data name="Sig_Valid" xml:space="preserve">
+    <value>Digitale handtekening van MaxaVault: geldig.</value>
+  </data>
+  <data name="Sig_Unsigned" xml:space="preserve">
+    <value>Digitale handtekening van MaxaVault: deze versie is niet ondertekend – een wijziging van het programma kan niet worden ontdekt. Download alleen van de officiële site.</value>
+  </data>
+  <data name="Sig_Invalid" xml:space="preserve">
+    <value>Digitale handtekening van MaxaVault: ONGELDIG – het programma is na het ondertekenen gewijzigd.</value>
+  </data>
+  <data name="Sig_Unknown" xml:space="preserve">
+    <value>Digitale handtekening van MaxaVault: kan niet worden gecontroleerd.</value>
+  </data>
+  <data name="Sig_InvalidWarn" xml:space="preserve">
+    <value>De digitale handtekening van MaxaVault is ONGELDIG – de programmabestanden zijn na het ondertekenen gewijzigd. Voer geen wachtwoorden in. Download MaxaVault opnieuw van de officiële site.</value>
+  </data>
+  <data name="Wiz_KeyfileTip" xml:space="preserve">
+    <value>Voor belangrijke containers: voeg een sleutelbestand toe van een USB-stick die u apart bewaart – dan is alleen het wachtwoord niet genoeg.</value>
+  </data>
+  <data name="Wiz_KeyfileLocal" xml:space="preserve">
+    <value>Het sleutelbestand staat op deze computer. Het is veiliger op een USB-stick die u apart bewaart.</value>
+  </data>
+  <data name="Film_ModeKeep" xml:space="preserve">
+    <value>Zonder opnieuw coderen – de film behoudt zijn kwaliteit</value>
+  </data>
+  <data name="Film_ModeTranscode" xml:space="preserve">
+    <value>Met opnieuw coderen – tot de totale grootte die ik kies</value>
+  </data>
+  <data name="Help_FilmModeKeep" xml:space="preserve">
+    <value>De video wordt ongewijzigd naar MP4 omgezet (H.264, HEVC/H.265 of AV1) – snel (minuten) en zonder verlies. Het voltooide bestand is zo groot als de film plus de container. HEVC speelt af in VLC, PotPlayer, op tv's en in Windows met de gratis HEVC-extensie. Geluid dat MP4 niet accepteert (DTS, TrueHD) wordt AAC; 5.1 blijft 5.1.</value>
+  </data>
+  <data name="Help_FilmModeTranscode" xml:space="preserve">
+    <value>De film wordt opnieuw gecodeerd naar H.264, zodat het voltooide bestand precies zo groot is als u kiest (bijvoorbeeld de grootte van het origineel). Speelt overal af, maar duurt lang (ongeveer een uur op deze computer) en de kwaliteit is iets lager.</value>
+  </data>
+  <data name="Film_ErrProbeEmpty" xml:space="preserve">
+    <value>De ingebouwde ffmpeg gaf geen gegevens terug. Misschien blokkeert een antivirusprogramma het – sta de map van MaxaVault (ffmpeg\ffmpeg.exe en ffprobe.exe) toe in het antivirusprogramma en probeer het opnieuw.</value>
+  </data>
+  <data name="Set_ExitOnPanic" xml:space="preserve">
+    <value>Het programma afsluiten na paniek</value>
+  </data>
+  <data name="Help_ExitOnPanic" xml:space="preserve">
+    <value>Na paniek sluit MaxaVault ook zichzelf, zodat niets op het scherm laat zien dat het actief was. Uit – het programma blijft open na het sluiten van de containers.</value>
+  </data>
+  <data name="Film_ErrContained" xml:space="preserve">
+    <value>Uw antivirusprogramma heeft de ingebouwde ffmpeg geïsoleerd (bijvoorbeeld COMODO "Auto-Containment"): het draait, maar de bestanden komen in de sandbox van het antivirusprogramma terecht (C:\VTRoot), niet waar MaxaVault ze nodig heeft. Voeg de map van MaxaVault (C:\Program Files\MaxaVault of de map van de draagbare versie) toe aan de vertrouwde programma's of de uitsluitingen van het antivirusprogramma en probeer het opnieuw.</value>
+  </data>
+  <data name="Pw_Lower" xml:space="preserve">
+    <value>kleine letters</value>
+  </data>
+  <data name="Pw_Upper" xml:space="preserve">
+    <value>hoofdletters</value>
+  </data>
+  <data name="Pw_Digits" xml:space="preserve">
+    <value>cijfers</value>
+  </data>
+  <data name="Pw_Symbols" xml:space="preserve">
+    <value>symbolen</value>
+  </data>
+  <data name="Pw_Other" xml:space="preserve">
+    <value>Cyrillisch/overig</value>
+  </data>
+  <data name="Pw_TimeInstant" xml:space="preserve">
+    <value>onmiddellijk</value>
+  </data>
+  <data name="Pw_TimeSec" xml:space="preserve">
+    <value>{0} s</value>
+  </data>
+  <data name="Pw_TimeMin" xml:space="preserve">
+    <value>{0} min</value>
+  </data>
+  <data name="Pw_TimeHour" xml:space="preserve">
+    <value>{0} u</value>
+  </data>
+  <data name="Pw_TimeDay" xml:space="preserve">
+    <value>{0} dagen</value>
+  </data>
+  <data name="Pw_TimeYear" xml:space="preserve">
+    <value>{0} jaar</value>
+  </data>
+  <data name="Pw_TimeHuge" xml:space="preserve">
+    <value>meer dan een miljard jaar</value>
+  </data>
+  <data name="Ff_Title" xml:space="preserve">
+    <value>ffmpeg voor de filmcontainer</value>
+  </data>
+  <data name="Ff_Intro" xml:space="preserve">
+    <value>Voor een filmcontainer is ffmpeg nodig – een gratis videoprogramma (LGPL-licentie). Het zit niet in MaxaVault.</value>
+  </data>
+  <data name="Ff_Note" xml:space="preserve">
+    <value>MaxaVault accepteert alleen precies deze versie: het bestand wordt gecontroleerd aan de hand van de controlesom, en een andere versie of een gewijzigd bestand wordt geweigerd. Een ffmpeg die al op de computer staat, wordt niet gebruikt (die kan een andere versie of gewijzigd zijn).</value>
+  </data>
+  <data name="Ff_Failed" xml:space="preserve">
+    <value>Het bestand kon niet worden ingesteld.</value>
+  </data>
+  <data name="Ff_Step1" xml:space="preserve">
+    <value>1. Download de gecontroleerde versie van ffmpeg in uw browser (één bestand, ongeveer {0}).</value>
+  </data>
+  <data name="Ff_OpenPage" xml:space="preserve">
+    <value>De downloadpagina openen</value>
+  </data>
+  <data name="Ff_Step2" xml:space="preserve">
+    <value>2. Selecteer het bestand wanneer de download klaar is. MaxaVault controleert het en zet het naast het programma.</value>
+  </data>
+  <data name="Ff_PickFile" xml:space="preserve">
+    <value>Selecteer het gedownloade bestand…</value>
+  </data>
+  <data name="Ff_AfterOpen" xml:space="preserve">
+    <value>De download is in uw browser gestart. Druk op “Selecteer het gedownloade bestand…” wanneer die klaar is.</value>
+  </data>
+  <data name="Ff_Checking" xml:space="preserve">
+    <value>Het bestand wordt gecontroleerd…</value>
+  </data>
+  <data name="Ff_WrongFile" xml:space="preserve">
+    <value>Dit is niet het verwachte ffmpeg-bestand (de controlesom klopt niet) – het kan een andere versie of gewijzigd zijn, dus MaxaVault gebruikt het niet. Download het opnieuw met de knop “De downloadpagina openen”.</value>
+  </data>
+  <data name="Fl_Title" xml:space="preserve">
+    <value>Een USB-stick versleutelen</value>
+  </data>
+  <data name="Fl_Head" xml:space="preserve">
+    <value>De hele USB-stick versleutelen</value>
+  </data>
+  <data name="Fl_Disk" xml:space="preserve">
+    <value>USB-stick:</value>
+  </data>
+  <data name="Fl_Refresh" xml:space="preserve">
+    <value>Vernieuwen</value>
+  </data>
+  <data name="Fl_NoDisk" xml:space="preserve">
+    <value>Geen USB-stick of geheugenkaart gevonden. Plaats er een en druk op “Vernieuwen”. Interne schijven en systeemschijven worden nooit getoond.</value>
+  </data>
+  <data name="Fl_Portable" xml:space="preserve">
+    <value>Een kleine onversleutelde partitie met draagbare MaxaVault maken</value>
+  </data>
+  <data name="Help_FlPortable" xml:space="preserve">
+    <value>Ja – de stick krijgt een kleine onversleutelde partitie (ongeveer 320 MB) met MaxaVault, gekopieerd van deze installatie (dezelfde versie, zonder internet), en een versleutelde partitie voor de rest. Handig: de stick gaat op elke computer open. Maar het laat zien dat de stick met MaxaVault is versleuteld. Nee – de hele stick wordt versleuteld en er blijft geen zichtbaar spoor van MaxaVault over (u hebt MaxaVault op de computer nodig om hem te openen).</value>
+  </data>
+  <data name="Fl_Quick" xml:space="preserve">
+    <value>Snel (wist de oude gegevens niet)</value>
+  </data>
+  <data name="Help_FlQuick" xml:space="preserve">
+    <value>Uit (aanbevolen): de hele stick wordt eerst met willekeurige gegevens gevuld – de oude bestanden worden vernietigd en niemand kan zien hoeveel van de stick in gebruik is. Langzaam (ongeveer 1–2 minuten per GB). Aan: alleen het begin en het einde worden geschreven – snel, maar de oude inhoud blijft leesbaar in de ongebruikte ruimte totdat die wordt overschreven.</value>
+  </data>
+  <data name="Fl_Start" xml:space="preserve">
+    <value>De stick versleutelen</value>
+  </data>
+  <data name="Fl_Confirm" xml:space="preserve">
+    <value>ALLES op {0} wordt verwijderd. Dit kan niet ongedaan worden gemaakt. Doorgaan?</value>
+  </data>
+  <data name="Fl_Stage_partition" xml:space="preserve">
+    <value>De partities worden gemaakt…</value>
+  </data>
+  <data name="Fl_Stage_copy" xml:space="preserve">
+    <value>Draagbare MaxaVault wordt gekopieerd…</value>
+  </data>
+  <data name="Fl_Stage_fill" xml:space="preserve">
+    <value>Versleutelen (vullen met willekeurige gegevens)…</value>
+  </data>
+  <data name="Fl_Stage_format" xml:space="preserve">
+    <value>Het versleutelde deel wordt geformatteerd…</value>
+  </data>
+  <data name="Fl_Done" xml:space="preserve">
+    <value>De stick is versleuteld. Open hem met “Openen” → “USB-stick…”.</value>
+  </data>
+  <data name="Fl_DonePortable" xml:space="preserve">
+    <value>De stick is versleuteld. De kleine partitie bevat draagbare MaxaVault; open het versleutelde deel met “Openen” → “USB-stick…”.</value>
+  </data>
+  <data name="Fl_Failed" xml:space="preserve">
+    <value>De stick kon niet worden versleuteld.</value>
+  </data>
+  <data name="Fl_Whole" xml:space="preserve">
+    <value>hele stick</value>
+  </data>
+  <data name="Fl_PartitionN" xml:space="preserve">
+    <value>partitie {0} ({1})</value>
+  </data>
+  <data name="Fl_NoneToOpen" xml:space="preserve">
+    <value>Er is geen USB-stick met een versleuteld deel gevonden.</value>
+  </data>
+  <data name="Fl_UpdatePortable" xml:space="preserve">
+    <value>Op de USB-stick staat een oudere draagbare MaxaVault ({0}) dan deze ({1}). De draagbare versie op de stick bijwerken?</value>
+  </data>
+  <data name="Fl_Updated" xml:space="preserve">
+    <value>De draagbare versie op de stick is bijgewerkt.</value>
+  </data>
+  <data name="Fl_UpdateFailed" xml:space="preserve">
+    <value>De draagbare versie kon niet worden bijgewerkt.</value>
+  </data>
+  <data name="Item_Flash" xml:space="preserve">
+    <value>USB-stick ({0})</value>
+  </data>
+  <data name="Btn_Flash" xml:space="preserve">
+    <value>USB-stick…</value>
+  </data>
+  <data name="Kind_Flash" xml:space="preserve">
+    <value>Hele USB-stick</value>
+  </data>
+  <data name="Help_KindFlash" xml:space="preserve">
+    <value>Versleutelt de hele USB-stick of geheugenkaart (alles erop wordt verwijderd). U kiest of er een kleine onversleutelde partitie met draagbare MaxaVault wordt gemaakt. Gaat open als elke container – “Openen” → “USB-stick…” – en ook met VeraCrypt.</value>
+  </data>
+  <data name="Fl_HiddenPercent" xml:space="preserve">
+    <value>Grootte van de verborgen container (aandeel van het versleutelde deel):</value>
+  </data>
+  <data name="Fl_Stage_recovery" xml:space="preserve">
+    <value>De herstelsleutel(s) worden geschreven…</value>
+  </data>
+  <data name="Fl_Stage_decoy" xml:space="preserve">
+    <value>Het buitenste deel wordt met bescherming geopend…</value>
+  </data>
+  <data name="Pw_Stats2" xml:space="preserve">
+    <value>{0} tekens · {1}</value>
+  </data>
+  <data name="Pw_CrackHead" xml:space="preserve">
+    <value>Tijd om te kraken (gemiddeld, bij benadering):</value>
+  </data>
+  <data name="Pw_CrackOneGpu" xml:space="preserve">
+    <value>1 grafische kaart – {0}</value>
+  </data>
+  <data name="Pw_CrackFarm" xml:space="preserve">
+    <value>1000 grafische kaarten – {0}</value>
+  </data>
+  <data name="Pw_CrackState" xml:space="preserve">
+    <value>een staat met enorme middelen – {0}</value>
+  </data>
+  <data name="Pw_KeyfileNote" xml:space="preserve">
+    <value>Met een sleutelbestand is het kraken van het wachtwoord praktisch onmogelijk – zolang het sleutelbestand apart van de container wordt bewaard.</value>
+  </data>
+  <data name="Pw_Approx" xml:space="preserve">
+    <value>De schatting is bij benadering. Niets van wat u typt wordt opgeslagen.</value>
+  </data>
+  <data name="Zx_StraightRows" xml:space="preserve">
+    <value>Rechte rijen toetsen zijn makkelijk te raden.</value>
+  </data>
+  <data name="Zx_ShortKeyboard" xml:space="preserve">
+    <value>Korte toetsenbordpatronen zijn makkelijk te raden.</value>
+  </data>
+  <data name="Zx_LongerKeyboard" xml:space="preserve">
+    <value>Gebruik een langer toetsenbordpatroon met meer bochten.</value>
+  </data>
+  <data name="Zx_RepeatsPattern" xml:space="preserve">
+    <value>Herhalingen als “abcabcabc” zijn maar iets moeilijker te raden dan “abc”.</value>
+  </data>
+  <data name="Zx_RepeatsChar" xml:space="preserve">
+    <value>Herhalingen als “aaa” zijn makkelijk te raden.</value>
+  </data>
+  <data name="Zx_AvoidRepeats" xml:space="preserve">
+    <value>Vermijd herhaalde woorden en tekens.</value>
+  </data>
+  <data name="Zx_Sequences" xml:space="preserve">
+    <value>Reeksen als abc of 6543 zijn makkelijk te raden.</value>
+  </data>
+  <data name="Zx_AvoidSequences" xml:space="preserve">
+    <value>Vermijd reeksen.</value>
+  </data>
+  <data name="Zx_RecentYears" xml:space="preserve">
+    <value>Recente jaartallen zijn makkelijk te raden.</value>
+  </data>
+  <data name="Zx_AvoidRecentYears" xml:space="preserve">
+    <value>Vermijd recente jaartallen.</value>
+  </data>
+  <data name="Zx_AvoidYearsYou" xml:space="preserve">
+    <value>Vermijd jaartallen die met u te maken hebben.</value>
+  </data>
+  <data name="Zx_AvoidDates" xml:space="preserve">
+    <value>Vermijd datums en jaartallen die met u te maken hebben.</value>
+  </data>
+  <data name="Zx_Dates" xml:space="preserve">
+    <value>Datums zijn vaak makkelijk te raden.</value>
+  </data>
+  <data name="Zx_Top10" xml:space="preserve">
+    <value>Dit is een van de 10 meestgebruikte wachtwoorden.</value>
+  </data>
+  <data name="Zx_Top100" xml:space="preserve">
+    <value>Dit is een van de 100 meestgebruikte wachtwoorden.</value>
+  </data>
+  <data name="Zx_VeryCommon" xml:space="preserve">
+    <value>Dit is een veelgebruikt wachtwoord.</value>
+  </data>
+  <data name="Zx_SimilarCommon" xml:space="preserve">
+    <value>Dit lijkt op een veelgebruikt wachtwoord.</value>
+  </data>
+  <data name="Zx_SingleWord" xml:space="preserve">
+    <value>Eén enkel woord is makkelijk te raden.</value>
+  </data>
+  <data name="Zx_NamesAlone" xml:space="preserve">
+    <value>Alleen voor- of achternamen zijn makkelijk te raden.</value>
+  </data>
+  <data name="Zx_CommonNames" xml:space="preserve">
+    <value>Veelvoorkomende voor- en achternamen zijn makkelijk te raden.</value>
+  </data>
+  <data name="Zx_FewWords" xml:space="preserve">
+    <value>Gebruik een paar woorden en vermijd bekende uitdrukkingen.</value>
+  </data>
+  <data name="Zx_NoNeedSymbols" xml:space="preserve">
+    <value>Symbolen, cijfers of hoofdletters zijn niet nodig – lengte is belangrijker.</value>
+  </data>
+  <data name="Zx_AddWords" xml:space="preserve">
+    <value>Voeg nog een of twee woorden toe – ongebruikelijke woorden zijn beter.</value>
+  </data>
+  <data name="Zx_Capitalization" xml:space="preserve">
+    <value>Hoofdletters helpen niet veel.</value>
+  </data>
+  <data name="Zx_AllUpper" xml:space="preserve">
+    <value>Alles in hoofdletters is bijna even makkelijk te raden als alles in kleine letters.</value>
+  </data>
+  <data name="Zx_Reversed" xml:space="preserve">
+    <value>Omgekeerde woorden zijn niet veel moeilijker te raden.</value>
+  </data>
+  <data name="Zx_Substitutions" xml:space="preserve">
+    <value>Voorspelbare vervangingen als “@” in plaats van “a” helpen niet veel.</value>
+  </data>
+  <data name="Set_AutoUpdate" xml:space="preserve">
+    <value>Automatisch bijwerken</value>
+  </data>
+  <data name="Help_AutoUpdate" xml:space="preserve">
+    <value>Eén keer per dag, wanneer MaxaVault start, controleert het op maxasoft.app of er een nieuwere versie is. Alleen de naam en de versie van het programma worden verzonden – niets over u of uw containers. De nieuwe versie wordt op de achtergrond gedownload, de digitale handtekening wordt gecontroleerd en ze wordt geïnstalleerd wanneer u MaxaVault afsluit met alle containers gesloten. Ze wordt nooit geïnstalleerd zolang een container open is of na paniek. Schakel dit uit als u niet wilt dat het netwerk ziet dat MaxaVault op deze computer wordt gebruikt.</value>
+  </data>
+  <data name="Btn_CheckUpdate" xml:space="preserve">
+    <value>Controleren op updates</value>
+  </data>
+  <data name="Upd_Checking" xml:space="preserve">
+    <value>Controleren…</value>
+  </data>
+  <data name="Upd_UpToDate" xml:space="preserve">
+    <value>U hebt de nieuwste versie.</value>
+  </data>
+  <data name="Upd_Ready" xml:space="preserve">
+    <value>Versie {0} staat klaar. Ze wordt geïnstalleerd wanneer u MaxaVault afsluit met alle containers gesloten.</value>
+  </data>
+  <data name="Upd_Available" xml:space="preserve">
+    <value>Versie {0} is beschikbaar op GitHub.</value>
+  </data>
+  <data name="Upd_Failed" xml:space="preserve">
+    <value>De controle is niet gelukt. Probeer het later opnieuw.</value>
+  </data>
+</root>

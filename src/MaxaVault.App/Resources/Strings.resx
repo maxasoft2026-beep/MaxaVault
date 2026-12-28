@@ -204,7 +204,7 @@ Cancel – go back.</value>
     <value>Program language:</value>
   </data>
   <data name="Help_Language" xml:space="preserve">
-    <value>The language changes immediately, without restart. Languages: English, Bulgarian, German, French, Spanish, Italian, Portuguese, Polish.</value>
+    <value>The language changes immediately, without restart.</value>
   </data>
   <data name="Set_CloseOnSleep" xml:space="preserve">
     <value>Close containers on sleep and hibernation</value>

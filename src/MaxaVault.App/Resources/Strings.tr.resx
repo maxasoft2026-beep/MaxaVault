@@ -1,0 +1,1063 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Английски текстове (по подразбиране). Всеки ключ трябва да има превод в Strings.bg.resx. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>MaxaVault</value>
+  </data>
+  <data name="Menu_Settings" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="Menu_Help" xml:space="preserve">
+    <value>Yardım</value>
+  </data>
+  <data name="Menu_RemoveFromList" xml:space="preserve">
+    <value>Listeden kaldır</value>
+  </data>
+  <data name="Btn_Open" xml:space="preserve">
+    <value>Aç</value>
+  </data>
+  <data name="Btn_Close" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="Btn_NewContainer" xml:space="preserve">
+    <value>Yeni kapsayıcı</value>
+  </data>
+  <data name="Btn_Panic" xml:space="preserve">
+    <value>PANİK</value>
+  </data>
+  <data name="Btn_Browse" xml:space="preserve">
+    <value>Gözat…</value>
+  </data>
+  <data name="Btn_AddKeyfile" xml:space="preserve">
+    <value>Ekle…</value>
+  </data>
+  <data name="Btn_Cancel" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="Btn_Save" xml:space="preserve">
+    <value>Kaydet</value>
+  </data>
+  <data name="List_Empty" xml:space="preserve">
+    <value>Kapsayıcı yok. “Aç” düğmesine basın. Program kapandıktan sonra kapsayıcıları hatırlamaz.</value>
+  </data>
+  <data name="Lang_Label" xml:space="preserve">
+    <value>Dil:</value>
+  </data>
+  <data name="Status_Version" xml:space="preserve">
+    <value>Sürüm {0} {1}</value>
+  </data>
+  <data name="Kind_Closed" xml:space="preserve">
+    <value>Kapalı</value>
+  </data>
+  <data name="Kind_Normal" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+  <data name="Kind_Hidden" xml:space="preserve">
+    <value>Açık (gizli)</value>
+  </data>
+  <data name="Err_NoDriver" xml:space="preserve">
+    <value>Şifreleme sürücüsü bulunamadı. MaxaVault'u yeniden yükleyin.</value>
+  </data>
+  <data name="Err_SettingsSave" xml:space="preserve">
+    <value>Ayarlar kaydedilemedi.</value>
+  </data>
+  <data name="Ask_ForceClose" xml:space="preserve">
+    <value>{0} sürücüsünde açık dosyalar veya programlar var. Zorla kapatılsın mı? Kaydedilmemiş değişiklikler kaybolur.</value>
+  </data>
+  <data name="Err_CloseFailed" xml:space="preserve">
+    <value>Kapsayıcı kapatılamadı (kod {0}).</value>
+  </data>
+  <data name="Info_WizardLater" xml:space="preserve">
+    <value>Yeni kapsayıcı sihirbazı bir sonraki sürümde gelecek.</value>
+  </data>
+  <data name="Ask_CloseOnExit" xml:space="preserve">
+    <value>Açık kapsayıcılar var ({0}).
+
+Evet – kapat ve çık.
+Hayır – açık kalsınlar; program, Windows kapanırken onları kapatmak için sağ altta simge olarak kalır.
+İptal – geri dön.</value>
+  </data>
+  <data name="Open_Title" xml:space="preserve">
+    <value>Kapsayıcı aç</value>
+  </data>
+  <data name="Open_File" xml:space="preserve">
+    <value>Kapsayıcı (dosya):</value>
+  </data>
+  <data name="Open_Password" xml:space="preserve">
+    <value>Parola:</value>
+  </data>
+  <data name="Open_Keyfiles" xml:space="preserve">
+    <value>Anahtar dosyaları (isteğe bağlı):</value>
+  </data>
+  <data name="Open_Letter" xml:space="preserve">
+    <value>Sürücü harfi:</value>
+  </data>
+  <data name="Open_ReadOnly" xml:space="preserve">
+    <value>Salt okunur</value>
+  </data>
+  <data name="Open_Advanced" xml:space="preserve">
+    <value>Gelişmiş</value>
+  </data>
+  <data name="Open_ProtectHidden" xml:space="preserve">
+    <value>Gizli kapsayıcıyı koru (gizli parola):</value>
+  </data>
+  <data name="Open_Pim" xml:space="preserve">
+    <value>PIM (yalnızca VeraCrypt kapsayıcıları):</value>
+  </data>
+  <data name="Open_Progress" xml:space="preserve">
+    <value>Açılıyor… (yaklaşık 5 saniye, gizli kapsayıcı için yaklaşık 10)</value>
+  </data>
+  <data name="Filter_All" xml:space="preserve">
+    <value>Tüm dosyalar</value>
+  </data>
+  <data name="Err_FileNotFound" xml:space="preserve">
+    <value>Dosya bulunamadı.</value>
+  </data>
+  <data name="Err_NoLetter" xml:space="preserve">
+    <value>Boş sürücü harfi yok.</value>
+  </data>
+  <data name="Err_BadPim" xml:space="preserve">
+    <value>PIM bir tam sayı olmalıdır (0 veya daha büyük).</value>
+  </data>
+  <data name="Err_EmptyPassword" xml:space="preserve">
+    <value>Bir parola girin.</value>
+  </data>
+  <data name="Err_Keyfile" xml:space="preserve">
+    <value>Anahtar dosyası okunamıyor.</value>
+  </data>
+  <data name="Err_WrongPassword" xml:space="preserve">
+    <value>Yanlış parola veya anahtar dosyası – ya da dosya bir kapsayıcı değil.</value>
+  </data>
+  <data name="Err_AlreadyMounted" xml:space="preserve">
+    <value>Bu kapsayıcı zaten açık.</value>
+  </data>
+  <data name="Err_LetterInUse" xml:space="preserve">
+    <value>Harf kullanımda. Başka bir tane seçin.</value>
+  </data>
+  <data name="Err_FileInUse" xml:space="preserve">
+    <value>Dosya başka bir program tarafından kullanılıyor.</value>
+  </data>
+  <data name="Err_DriverLoad" xml:space="preserve">
+    <value>Şifreleme sürücüsü yüklenemedi ({0}). Kapsayıcılar açılamaz.</value>
+  </data>
+  <data name="Err_DriverVersion" xml:space="preserve">
+    <value>Şifreleme sürücüsünün sürümü desteklenmiyor. MaxaVault'u yeniden yükleyin.</value>
+  </data>
+  <data name="Err_MountFailed" xml:space="preserve">
+    <value>Kapsayıcı açılamadı.</value>
+  </data>
+  <data name="Help_Panic" xml:space="preserve">
+    <value>1) Kapsayıcının dosyalarını Excel ve Word'de kaydedip kapatır (en fazla 5 sn; diğer programlarda Ctrl+S denemesi). 2) Kapsayıcının dosyalarını hâlâ kullanan programları zorla kapatır. 3) Tüm kapsayıcıları kapatır. 4) Office'in geçici kopyalarını ve izlerini siler, Geri Dönüşüm Kutusu'nu boşaltır ve panoyu temizler. Kaydetme, Ayarlar → Panik bölümünden kapatılabilir – o zaman her şey hemen olur.</value>
+  </data>
+  <data name="Help_OpenFile" xml:space="preserve">
+    <value>Kapsayıcı dosyası. Program kapandıktan sonra onu hatırlamaz ve Windows'un “Son Kullanılanlar” listesine eklemez.</value>
+  </data>
+  <data name="Help_Password" xml:space="preserve">
+    <value>Kapsayıcının parolası. Gizli kapsayıcının parolasını girerseniz gizli olan açılır. Parola hatırlanmaz ve açıldıktan hemen sonra bellekten silinir.</value>
+  </data>
+  <data name="Help_Keyfiles" xml:space="preserve">
+    <value>Kapsayıcı bir anahtar dosyasıyla oluşturulduysa aynı dosyayı seçin (örn. bir fotoğraf). Onsuz kapsayıcı açılmaz. Çift tıklama dosyayı listeden kaldırır. Risk: anahtar dosyası değişir veya kaybolursa kapsayıcı açılamaz.</value>
+  </data>
+  <data name="Help_Letter" xml:space="preserve">
+    <value>Kapsayıcı, bu harfle “Bu bilgisayar” altında bir sürücü olarak görünür.</value>
+  </data>
+  <data name="Help_ReadOnly" xml:space="preserve">
+    <value>Dosyalar görüntülenebilir ama değiştirilemez. Yalnızca bir şeye bakacaksanız kullanışlıdır.</value>
+  </data>
+  <data name="Help_ProtectHidden" xml:space="preserve">
+    <value>Dış bölümü (yemi) açıp içine yazacaksanız, yazma işleminin gizli dosyaların üzerine yazmaması için gizli kapsayıcının parolasını da girin. Biri sizi izliyorsa girmeyin – o zaman dış bölüme hiç yazmayın.</value>
+  </data>
+  <data name="Help_Pim" xml:space="preserve">
+    <value>MaxaVault kapsayıcıları için boş bırakın. VeraCrypt ile PIM olmadan oluşturulmuş bir kapsayıcı için 0 girin; PIM'i varsa o sayıyı girin.</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="Tab_General" xml:space="preserve">
+    <value>Genel</value>
+  </data>
+  <data name="Tab_Panic" xml:space="preserve">
+    <value>Panik</value>
+  </data>
+  <data name="Tab_Blur" xml:space="preserve">
+    <value>Bulanıklaştırma</value>
+  </data>
+  <data name="Tab_Autosave" xml:space="preserve">
+    <value>Otomatik kaydetme</value>
+  </data>
+  <data name="Tab_Security" xml:space="preserve">
+    <value>Güvenlik</value>
+  </data>
+  <data name="Set_Language" xml:space="preserve">
+    <value>Program dili:</value>
+  </data>
+  <data name="Help_Language" xml:space="preserve">
+    <value>Dil, yeniden başlatmaya gerek kalmadan hemen değişir.</value>
+  </data>
+  <data name="Set_CloseOnSleep" xml:space="preserve">
+    <value>Uyku ve hazırda bekletmede kapsayıcıları kapat</value>
+  </data>
+  <data name="Help_CloseOnSleep" xml:space="preserve">
+    <value>Bilgisayar uykuya geçtiğinde kapsayıcılar kapatılır. Daha güvenlidir (biri dizüstü bilgisayarı alırsa), ama uyandıktan sonra yeniden açmanız gerekir. Kaydedilmemiş değişiklikler kaybolur.</value>
+  </data>
+  <data name="Set_AlwaysCloseOnShutdown" xml:space="preserve">
+    <value>Windows kapanırken veya yeniden başlarken kapsayıcılar her zaman kapatılır.</value>
+  </data>
+  <data name="Set_SaveOnPanic" xml:space="preserve">
+    <value>Panikten önce kapsayıcıdaki dosyaları kaydet</value>
+  </data>
+  <data name="Help_SaveOnPanic" xml:space="preserve">
+    <value>Panikte program önce kapsayıcıdaki açık dosyaları en fazla 5 saniye boyunca kaydeder (Excel ve Word – güvenilir, diğer programlar – deneme), sonra kapatır. Kapalıysa panik kaydetmeden hemen kapatır.</value>
+  </data>
+  <data name="Set_PanicHotkey" xml:space="preserve">
+    <value>Panik kısayolu:</value>
+  </data>
+  <data name="Help_Hotkey" xml:space="preserve">
+    <value>Alana tıklayıp birleşimi basın (Ctrl, Alt veya Win ile). Delete onu siler. Birleşimi başka bir program kullanıyorsa uyarılırsınız.</value>
+  </data>
+  <data name="Set_SecureWipe" xml:space="preserve">
+    <value>Geri Dönüşüm Kutusu boşaltılırken güvenli silme</value>
+  </data>
+  <data name="Help_SecureWipe" xml:space="preserve">
+    <value>Geri Dönüşüm Kutusu'ndaki dosyaların üzerine silinmeden önce yazılır. Daha yavaştır. SSD'de güvenli silme garanti edilmez.</value>
+  </data>
+  <data name="Set_BlurHotkey" xml:space="preserve">
+    <value>Bulanıklaştırma kısayolu:</value>
+  </data>
+  <data name="Help_Blur" xml:space="preserve">
+    <value>Yalnızca kapsayıcıdaki dosyaların pencerelerini bulanıklaştırır – örn. arkanızda biri dururken. Aynı birleşim onları netleştirir.</value>
+  </data>
+  <data name="Set_BlurInfo" xml:space="preserve">
+    <value>Kayan düğme: tek tıklama bulanıklaştırır/netleştirir, çift tıklama – panik.</value>
+  </data>
+  <data name="Set_Autosave" xml:space="preserve">
+    <value>Kapsayıcıdaki dosyaları otomatik kaydet</value>
+  </data>
+  <data name="Help_Autosave" xml:space="preserve">
+    <value>Program, kapsayıcıdaki açık dosyaları kapsayıcıdaki yerlerine kaydeder. Her dosyanın son 3 sürümü saklanır. Bir hücreye yazıyorsanız bekler. Hiç kaydedilmemiş yeni dosyalar otomatik kaydedilmez.</value>
+  </data>
+  <data name="Set_AutosaveInterval" xml:space="preserve">
+    <value>Aralık:</value>
+  </data>
+  <data name="Set_Minutes" xml:space="preserve">
+    <value>dk</value>
+  </data>
+  <data name="Set_DisableAutoRecover" xml:space="preserve">
+    <value>Bir kapsayıcı açıkken Office Otomatik Kurtarma'yı kapat</value>
+  </data>
+  <data name="Help_AutoRecover" xml:space="preserve">
+    <value>Excel ve Word Otomatik Kurtarma, dosyaların kopyalarını kapsayıcının dışında, C: sürücüsünde tutar. Yalnızca bir kapsayıcı açıkken kapatılır, sonra eski hâline getirilir. Yerine MaxaVault'un otomatik kaydetmesi çalışır.</value>
+  </data>
+  <data name="Set_ClearPagefile" xml:space="preserve">
+    <value>Windows kapanırken disk belleği dosyasını temizle</value>
+  </data>
+  <data name="Help_Pagefile" xml:space="preserve">
+    <value>Windows bazen belleğin bölümlerini (açık dosyalar dâhil) diskteki disk belleği dosyasına yazar. Bu seçenekle dosya kapanışta temizlenir. Kapanış yavaşlar (birkaç dakikaya kadar).</value>
+  </data>
+  <data name="Set_CleanTraces" xml:space="preserve">
+    <value>Windows'taki kapsayıcı izlerini temizle</value>
+  </data>
+  <data name="Help_CleanTraces" xml:space="preserve">
+    <value>Kapsayıcının harfi ve dosyalarıyla ilgili kayıtları kaldırır: Windows ve Office son kullanılanları, Atlama Listeleri, Aç/Kaydet pencereleri, adres çubuğu, shellbags (gezilen klasörler), Prefetch, Mount Manager kayıtları. Kapsayıcı açıkken, kapandıktan sonra ve çıkışta temizler. Diğer dosya ve kayıtlarınıza dokunulmaz. Küçük resimler: bir kapsayıcı açıkken Windows bunları önbelleğine kaydetmez (gösterilir ama saklanmaz); kapandıktan sonra küçük resim ve simge önbelleğinin tamamı silinir (Windows yeniden oluşturur; kilitli dosyalar – Windows'un bir sonraki başlangıcında).</value>
+  </data>
+  <data name="Set_NoMemory" xml:space="preserve">
+    <value>Program parolaları, kapsayıcıları veya dosyaları hatırlamaz ve günlük tutmaz. Yalnızca bu ayarlar saklanır.</value>
+  </data>
+  <data name="Err_SameHotkey" xml:space="preserve">
+    <value>Panik ve bulanıklaştırma kısayolları farklı olmalıdır.</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>Yardım ve bilgi</value>
+  </data>
+  <data name="About_Help" xml:space="preserve">
+    <value>Bir kapsayıcı seçip “Aç” düğmesine basın – sürücü olarak görünür. “Kapat” onu yeniden kilitler. Kırmızı PANİK düğmesi her şeyi bir anda kapatır. Her ayarın yanında açıklamalı bir (?) vardır.</value>
+  </data>
+  <data name="About_EngineTitle" xml:space="preserve">
+    <value>Motor ve lisans</value>
+  </data>
+  <data name="About_Donate" xml:space="preserve">
+    <value>MaxaVault'u destekleyin</value>
+  </data>
+  <data name="About_DonateSoon" xml:space="preserve">
+    <value> (yakında)</value>
+  </data>
+  <data name="Warn_HotkeyBusy" xml:space="preserve">
+    <value>{0} kısayolunu başka bir program kullanıyor, bu yüzden MaxaVault'ta çalışmıyor. Ayarlar → Panik bölümünden başka bir birleşim seçin.</value>
+  </data>
+  <data name="Set_EmptyBin" xml:space="preserve">
+    <value>Panikte Geri Dönüşüm Kutusu'nu boşalt</value>
+  </data>
+  <data name="Help_EmptyBin" xml:space="preserve">
+    <value>Panikte Windows Geri Dönüşüm Kutusu boşaltılır (tüm sürücülerde) – içinde kapsayıcıdan silinmiş dosyalar veya kopyalar olabilir. Dikkat: Geri Dönüşüm Kutusu'ndaki diğer her şey de silinir.</value>
+  </data>
+  <data name="Traces_Title" xml:space="preserve">
+    <value>Windows'taki kapsayıcı izleri</value>
+  </data>
+  <data name="Traces_Clean" xml:space="preserve">
+    <value>Temizle</value>
+  </data>
+  <data name="Traces_ColKind" xml:space="preserve">
+    <value>Tür</value>
+  </data>
+  <data name="Traces_ColWhat" xml:space="preserve">
+    <value>Ne</value>
+  </data>
+  <data name="Traces_ColWhere" xml:space="preserve">
+    <value>Nerede</value>
+  </data>
+  <data name="Traces_Scanning" xml:space="preserve">
+    <value>Aranıyor…</value>
+  </data>
+  <data name="Traces_Info" xml:space="preserve">
+    <value>Şu kapsayıcı harflerinin izleri aranıyor: {0}. “Temizle” düğmesine basana kadar hiçbir şey silinmez. Diğer dosya ve kayıtlarınıza dokunulmaz.</value>
+  </data>
+  <data name="Traces_None" xml:space="preserve">
+    <value>İz bulunamadı.</value>
+  </data>
+  <data name="Traces_Found" xml:space="preserve">
+    <value>Temizlenecek bulunanlar: {0}.</value>
+  </data>
+  <data name="Traces_FoundInfo" xml:space="preserve">
+    <value>Yalnızca bilgi için: {0} (bilinmeyen bir programın Atlama Listesi – görev çubuğunda programa sağ tıklayarak kaydı elle kaldırın).</value>
+  </data>
+  <data name="Traces_Done" xml:space="preserve">
+    <value>Temizlenen: {0}. Başarısız: {1}.</value>
+  </data>
+  <data name="Set_ShowTraces" xml:space="preserve">
+    <value>İzleri göster…</value>
+  </data>
+  <data name="Help_ShowTraces" xml:space="preserve">
+    <value>Şu anda Windows'ta hangi kapsayıcı izlerinin bulunduğunu gösterir – geçmiş oturumlardan kalanlar dâhil. Önce yalnızca bir liste; silme “Temizle” düğmesinden sonra yapılır.</value>
+  </data>
+  <data name="Tray_Show" xml:space="preserve">
+    <value>Göster</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Tüm kapsayıcıları kapat ve çık</value>
+  </data>
+  <data name="Wiz_Title" xml:space="preserve">
+    <value>Yeni kapsayıcı</value>
+  </data>
+  <data name="Wiz_Back" xml:space="preserve">
+    <value>Geri</value>
+  </data>
+  <data name="Wiz_Next" xml:space="preserve">
+    <value>İleri</value>
+  </data>
+  <data name="Wiz_Create" xml:space="preserve">
+    <value>Oluştur</value>
+  </data>
+  <data name="Wiz_Step" xml:space="preserve">
+    <value>Adım {0} / {1}</value>
+  </data>
+  <data name="Wiz_P1" xml:space="preserve">
+    <value>Ne tür bir kapsayıcı?</value>
+  </data>
+  <data name="Kind_Normal_File" xml:space="preserve">
+    <value>Sıradan dosya</value>
+  </data>
+  <data name="Kind_Game" xml:space="preserve">
+    <value>Oyun verisi kılığında</value>
+  </data>
+  <data name="Kind_Vhd" xml:space="preserve">
+    <value>Sanal disk görüntüsü kılığında</value>
+  </data>
+  <data name="Kind_Archive" xml:space="preserve">
+    <value>Arşiv kılığında</value>
+  </data>
+  <data name="Kind_Movie" xml:space="preserve">
+    <value>Film kapsayıcısı</value>
+  </data>
+  <data name="Help_KindNormal" xml:space="preserve">
+    <value>Tarafsız bir adı olan sıradan bir şifreli dosya (örn. backup.dat). Ne zaman: kendi bilgisayarınızdaki günlük özel dosyalar için. İçindeki her şey şifrelidir, ama dosya rastgele veri gibi görünür – bir uzman bunun kapsayıcı olduğunu tahmin edebilir. En hızlı ve en basit tür.</value>
+  </data>
+  <data name="Help_KindMovie" xml:space="preserve">
+    <value>Her oynatıcıda gerçek bir film olarak oynayan, ama MaxaVault ve parolayla kapsayıcı olarak açılan bir dosya. Ne zaman: dosyanın daha yakından bir incelemeye dayanması gerektiğinde – gerçekten oynar. Gerçek bir film seçersiniz – özgün dosyaya dokunulmaz, yeni bir .mp4 dosyası oluşturulur (ad .mp4 ile bitmelidir). Filmin yeniden kodlanması gerekirse oluşturma bir saat veya daha uzun sürebilir. Yem filmin kendisidir, bu yüzden ayrı bir gizli kapsayıcı eklenmez. Dikkat: başka bir program (düzenleyici, dönüştürücü) filmi yeniden yazarsa kapsayıcı kaybolur. Bir gün onu doğrudan VeraCrypt ile açarsanız SHA-512 ve PIM 1415 seçin – yoksa VeraCrypt tüm algoritmaları dener ve açılış dakikalar sürer.</value>
+  </data>
+  <data name="Wiz_P4Film" xml:space="preserve">
+    <value>Filmdeki kapsayıcının parolası</value>
+  </data>
+  <data name="Film_Source" xml:space="preserve">
+    <value>Film:</value>
+  </data>
+  <data name="Help_FilmSource" xml:space="preserve">
+    <value>Gerçek bir film seçin (MP4, MKV, AVI, MOV, WMV ve daha fazlası – H.265/HEVC, AV1, 10 bit de olur). Özgün dosya değişmez. ffmpeg gerekir (ilk seferde onayınızla indirilir). Filmin yeniden kodlanmasını mı yoksa kalitesini korumasını mı istediğinizi siz seçersiniz. Altyazılar, bölümler ve başlık bilgileri aktarılmaz. Yeni dosya, özgün filmin tarihlerini alır.</value>
+  </data>
+  <data name="Film_Filter" xml:space="preserve">
+    <value>Filmler</value>
+  </data>
+  <data name="Film_Probing" xml:space="preserve">
+    <value>Film okunuyor…</value>
+  </data>
+  <data name="Film_Info" xml:space="preserve">
+    <value>Süre {0}, kare {1}, boyut {2}</value>
+  </data>
+  <data name="Film_ErrProbe" xml:space="preserve">
+    <value>Bu dosya film olarak okunamıyor.</value>
+  </data>
+  <data name="Film_ErrNoSource" xml:space="preserve">
+    <value>Bir film seçin.</value>
+  </data>
+  <data name="Film_ErrSameFile" xml:space="preserve">
+    <value>Yeni dosya özgün filmden farklı olmalıdır.</value>
+  </data>
+  <data name="Film_ContainerSize" xml:space="preserve">
+    <value>Kapsayıcı boyutu:</value>
+  </data>
+  <data name="Help_FilmContainerSize" xml:space="preserve">
+    <value>Filmin içinde dosyalarınız için ne kadar yer olacağı.</value>
+  </data>
+  <data name="Film_TotalSize" xml:space="preserve">
+    <value>Toplam dosya boyutu:</value>
+  </data>
+  <data name="Help_FilmTotalSize" xml:space="preserve">
+    <value>Bitmiş dosyanın büyüklüğü (program onu tam bu boyutta yapar). En inandırıcı olanı yaklaşık olarak özgün dosyanın boyutudur. Kapsayıcıdan kalan yer filme gider – yetmezse film daha düşük bit hızıyla yeniden kodlanır.</value>
+  </data>
+  <data name="Film_PlanCopy" xml:space="preserve">
+    <value>Filme {0} kalıyor. Film yeniden kodlanmadan sığıyor – kalite değişmez.</value>
+  </data>
+  <data name="Film_PlanTranscode" xml:space="preserve">
+    <value>Filme {0} kalıyor. Film yeniden kodlanacak: video yaklaşık {1} kbit/sn (bu çözünürlük için en az {2} kbit/sn önerilir).</value>
+  </data>
+  <data name="Film_WarnImpossible" xml:space="preserve">
+    <value>Film için yeterli yer kalmıyor. Kapsayıcıyı küçültün veya toplam boyutu büyütün.</value>
+  </data>
+  <data name="Film_WarnLowQuality" xml:space="preserve">
+    <value>Uyarı: bit hızı düşük – film kötü görünecek, bu da şüphe çekebilir.</value>
+  </data>
+  <data name="Film_WarnRatio" xml:space="preserve">
+    <value>Uyarı: kapsayıcı dosyanın büyük bir bölümü (yüzde 25'ten fazla). MP4 çözümleyicisi olan bir uzman uyumsuzluğu daha kolay fark eder. En fazla yüzde 20 önerilir.</value>
+  </data>
+  <data name="Film_ErrImpossible" xml:space="preserve">
+    <value>Bu boyutlar olmuyor – yukarıdaki nota bakın.</value>
+  </data>
+  <data name="Film_AskContinue" xml:space="preserve">
+    <value>Yine de devam edilsin mi?</value>
+  </data>
+  <data name="Film_StageTranscode" xml:space="preserve">
+    <value>Film yeniden kodlanıyor: %{0}, yaklaşık {1} kaldı. "İptal" ile durdurabilirsiniz.</value>
+  </data>
+  <data name="Film_StageRemux" xml:space="preserve">
+    <value>Film MP4'e aktarılıyor (yeniden kodlama yok): %{0}, yaklaşık {1} kaldı. "İptal" ile durdurabilirsiniz.</value>
+  </data>
+  <data name="Film_ErrNoFfmpeg" xml:space="preserve">
+    <value>ffmpeg eksik veya bozuk – indirmek için filmi yeniden seçin.</value>
+  </data>
+  <data name="Film_Done" xml:space="preserve">
+    <value>Film kapsayıcısı hazır. Oynatıcıda sıradan bir film olarak oynar, MaxaVault'ta parolayla açılır.</value>
+  </data>
+  <data name="Wiz_WithHidden" xml:space="preserve">
+    <value>İçinde gizli kapsayıcıyla (yem + gerçek dosyalar)</value>
+  </data>
+  <data name="Help_Hidden" xml:space="preserve">
+    <value>Kapsayıcının iki parolası vardır. Birincisi dış bölümü açar – baskı altında gösterebileceğiniz, inandırıcı kişisel dosyalar içeren bir yem. İkincisi gerçek dosyaların bulunduğu gizli kapsayıcıyı açar. Gizli olanın var olduğunu kimse kanıtlayamaz. Ne zaman: biri sizi parola vermeye zorlayabilecekse. Risk: gizli kapsayıcı koruması olmadan dış bölüme yazmak gizli dosyaların üzerine yazabilir.</value>
+  </data>
+  <data name="Wiz_HiddenNote" xml:space="preserve">
+    <value>Uyarı: koruma açık değilse dış bölüme yazmak gizli dosyaların üzerine yazabilir. Bu yüzden program, oluşturduktan sonra dış bölümü korumayla açar – yemi o zaman ekleyin. Daha sonra dış bölüme yalnızca korumayla yazın (“Aç” → “Gelişmiş”).</value>
+  </data>
+  <data name="Wiz_P2" xml:space="preserve">
+    <value>Nereye ve hangi adla?</value>
+  </data>
+  <data name="Wiz_File" xml:space="preserve">
+    <value>Kapsayıcı dosyası:</value>
+  </data>
+  <data name="Help_WizFile" xml:space="preserve">
+    <value>“Gizli” veya “şifreli” gibi sözcükler içermeyen tarafsız bir ad seçin. Var olan bir dosyanın üzerine asla yazılmaz.</value>
+  </data>
+  <data name="Wiz_NameIdeas" xml:space="preserve">
+    <value>Ad önerileri:</value>
+  </data>
+  <data name="Wiz_FreeSpace" xml:space="preserve">
+    <value>{0} üzerinde boş yer – {1}</value>
+  </data>
+  <data name="Wiz_P3" xml:space="preserve">
+    <value>Ne kadar büyük?</value>
+  </data>
+  <data name="Wiz_Size" xml:space="preserve">
+    <value>Kapsayıcı boyutu:</value>
+  </data>
+  <data name="Help_Size" xml:space="preserve">
+    <value>Boyutun tamamı diskte hemen ayrılır. Program, kapsayıcıyı ele vermemesi için boyutu yuvarlak olmayan bir değere getirir (en fazla ± %3). Büyük bir kapsayıcı oluşturmak zaman alır – dosya rastgele verilerle doldurulur.</value>
+  </data>
+  <data name="Wiz_HiddenSize" xml:space="preserve">
+    <value>Gizli kapsayıcının boyutu:</value>
+  </data>
+  <data name="Help_HiddenSize" xml:space="preserve">
+    <value>Gizli olan, kapsayıcının sonundadır. Yeme yer kalması için boyutun en fazla yüzde 70'i olabilir.</value>
+  </data>
+  <data name="Wiz_NaturalNote" xml:space="preserve">
+    <value>En az 10 MB. Kesin boyut biraz farklı olacaktır (doğal, yuvarlak olmayan).</value>
+  </data>
+  <data name="Wiz_P4" xml:space="preserve">
+    <value>Parola</value>
+  </data>
+  <data name="Wiz_P4Outer" xml:space="preserve">
+    <value>Dış bölümün parolası (yem)</value>
+  </data>
+  <data name="Wiz_Confirm" xml:space="preserve">
+    <value>Parolayı yineleyin:</value>
+  </data>
+  <data name="Help_NewPassword" xml:space="preserve">
+    <value>Önerilen: en az 20 karakter, örn. rakam içeren bir cümle. Unutulan parola KURTARILAMAZ – yalnızca son adımdaki kurtarma anahtarıyla kurtarılır.</value>
+  </data>
+  <data name="Wiz_P5" xml:space="preserve">
+    <value>Gizli kapsayıcının parolası</value>
+  </data>
+  <data name="Help_HiddenPassword" xml:space="preserve">
+    <value>Yemin parolasından farklı olsun. Bu parolayı asla kimseye söylemeyin.</value>
+  </data>
+  <data name="Wiz_HiddenPwNote" xml:space="preserve">
+    <value>Önceki adımdaki anahtar dosyaları gizli kapsayıcı için de geçerlidir.</value>
+  </data>
+  <data name="Wiz_P6" xml:space="preserve">
+    <value>Kurtarma anahtarı</value>
+  </data>
+  <data name="Wiz_MakeRecovery" xml:space="preserve">
+    <value>Kurtarma anahtarı oluştur (önerilir)</value>
+  </data>
+  <data name="Help_Recovery" xml:space="preserve">
+    <value>Parolayı unutursanız bu anahtarla yenisini belirlersiniz. Anahtar kapsayıcının içine gömülüdür ve parola değiştikten sonra da geçerli kalır. Kâğıda yazın – bilgisayara değil. Risk: kâğıdı ve kapsayıcıyı bulan içeri girer.</value>
+  </data>
+  <data name="Wiz_RecoveryMain" xml:space="preserve">
+    <value>Kurtarma anahtarı – kâğıda yazın:</value>
+  </data>
+  <data name="Wiz_RecoveryOuter" xml:space="preserve">
+    <value>Dış bölümün anahtarı (yem):</value>
+  </data>
+  <data name="Wiz_RecoveryHidden" xml:space="preserve">
+    <value>Gizli kapsayıcının anahtarı (ayrı saklayın):</value>
+  </data>
+  <data name="Wiz_Written" xml:space="preserve">
+    <value>Anahtarı/anahtarları kâğıda yazdım</value>
+  </data>
+  <data name="Wiz_OpenDecoy" xml:space="preserve">
+    <value>Oluşturduktan sonra yemi ekleyebilmem için dış bölümü korumayla aç</value>
+  </data>
+  <data name="Help_Decoy" xml:space="preserve">
+    <value>Yem kullanılıyor gibi görünmelidir: inandırıcı boyutta kişisel dosyalar ekleyin (fotoğraflar, belgeler). Program şu anda iki parolayı da biliyor ve siz yazarken gizli kapsayıcıyı koruyor.</value>
+  </data>
+  <data name="Wiz_Working" xml:space="preserve">
+    <value>Oluşturuluyor…</value>
+  </data>
+  <data name="Wiz_DontClose" xml:space="preserve">
+    <value>Bilgisayarı kapatmayın.</value>
+  </data>
+  <data name="Wiz_ErrFolder" xml:space="preserve">
+    <value>Klasör yok.</value>
+  </data>
+  <data name="Wiz_ErrExists" xml:space="preserve">
+    <value>Böyle bir dosya zaten var. Başka bir ad seçin – var olan bir dosyanın üzerine asla yazılmaz.</value>
+  </data>
+  <data name="Wiz_ErrSize" xml:space="preserve">
+    <value>En az 10 MB'lık bir boyut girin.</value>
+  </data>
+  <data name="Wiz_ErrNoSpace" xml:space="preserve">
+    <value>Diskte yeterli yer yok (boş: {0}).</value>
+  </data>
+  <data name="Wiz_ErrHiddenSize" xml:space="preserve">
+    <value>Gizli boyut 5 MB ile {0} arasında olmalıdır.</value>
+  </data>
+  <data name="Wiz_ErrTooLong" xml:space="preserve">
+    <value>Parola çok uzun (en fazla 128 bayt).</value>
+  </data>
+  <data name="Wiz_ErrMismatch" xml:space="preserve">
+    <value>İki parola eşleşmiyor.</value>
+  </data>
+  <data name="Wiz_ErrSameAsOuter" xml:space="preserve">
+    <value>Gizli parola, yemin parolasından farklı olmalıdır.</value>
+  </data>
+  <data name="Wiz_AskWeak" xml:space="preserve">
+    <value>Parola zayıf ve kırılabilir. Yine de devam edilsin mi?</value>
+  </data>
+  <data name="Wiz_ErrWritten" xml:space="preserve">
+    <value>Anahtarı yazdığınızı onaylayın – ya da kutunun işaretini kaldırın.</value>
+  </data>
+  <data name="Strength_Weak" xml:space="preserve">
+    <value>Zayıf</value>
+  </data>
+  <data name="Strength_Medium" xml:space="preserve">
+    <value>Orta</value>
+  </data>
+  <data name="Strength_Strong" xml:space="preserve">
+    <value>Güçlü</value>
+  </data>
+  <data name="Strength_VeryStrong" xml:space="preserve">
+    <value>Çok güçlü</value>
+  </data>
+  <data name="Wiz_StageFill" xml:space="preserve">
+    <value>Dosya oluşturuluyor ve biçimlendiriliyor…</value>
+  </data>
+  <data name="Wiz_StageRecovery" xml:space="preserve">
+    <value>Kurtarma anahtarı yazılıyor…</value>
+  </data>
+  <data name="Wiz_StageDecoy" xml:space="preserve">
+    <value>Dış bölüm korumayla açılıyor…</value>
+  </data>
+  <data name="Wiz_Failed" xml:space="preserve">
+    <value>Kapsayıcı oluşturulmadı.</value>
+  </data>
+  <data name="Wiz_Done" xml:space="preserve">
+    <value>Kapsayıcı oluşturuldu. “Aç” ile açın.</value>
+  </data>
+  <data name="Wiz_DoneDecoy" xml:space="preserve">
+    <value>Kapsayıcı oluşturuldu. Dış bölüm korumayla açık – yemi ekleyin ve kapatın.</value>
+  </data>
+  <data name="Help_KindGame" xml:space="preserve">
+    <value>Kapsayıcı bir oyun veri dosyası gibi görünür (örn. textures_02.pak) ve program onu bir oyunun klasörüne koymayı önerir (Steam, Epic, C:\Games). Ne zaman: oyunlar yüklüyse – orada büyük, bilinmeyen dosyalar olağandır. Riskler: oyunun güncellenmesi, dosya denetimi veya kaldırılması bilinmeyen dosyayı silebilir veya değiştirebilir – yedek bulundurun. Bir uzman dosyanın oyuna ait olmadığını fark edebilir.</value>
+  </data>
+  <data name="Help_KindVhd" xml:space="preserve">
+    <value>Kapsayıcı bir sanal disk görüntüsü gibi görünür (örn. eski_laptop.vhdx) – eski bir yedek veya sanal makine. Ne zaman: büyük kapsayıcılar için (birkaç GB), çünkü bu tür görüntüler genellikle büyüktür. Riskler: biri .vhdx dosyasına çift tıklarsa Windows onu bağlamayı dener ve bozuk olduğunu bildirir. Bir uzman içinde gerçek bir disk olmadığını denetleyebilir.</value>
+  </data>
+  <data name="Help_KindArchive" xml:space="preserve">
+    <value>Kapsayıcı bir arşiv gibi görünür (örn. fotolar_2019.7z). Ne zaman: orta boyutlar için, belge veya yedek bulunan bir klasörde. Riskler: bir arşiv programı (7-Zip, WinRAR) arşivin bozuk olduğunu söyler – eski bir arşiv için inandırıcıdır, ama meraklı biri şüphelenebilir. Onu asla bir arşiv programıyla “onarmayın” – bu, kapsayıcıyı yok eder.</value>
+  </data>
+  <data name="Film_ErrExtension" xml:space="preserve">
+    <value>Film kapsayıcısının uzantısı .mp4 olmalıdır (içi her zaman MP4'tür). Başka bir uzantı, örn. .mkv, dosyayı ilk denetimde ele verir.</value>
+  </data>
+  <data name="Tr_Title" xml:space="preserve">
+    <value>Filmi yeniden kodlama</value>
+  </data>
+  <data name="Tr_Warning" xml:space="preserve">
+    <value>Filmin yeniden kodlanması gerekiyor. Bu, işlemciyi uzun süre meşgul eder. Zayıf veya eski bir bilgisayarda (özellikle soğutması tozlu eski bir dizüstünde) yapmamak daha iyidir: aşırı ısınıp yarıda yeniden başlayabilir veya kapanabilir.</value>
+  </data>
+  <data name="Tr_Measuring" xml:space="preserve">
+    <value>Filmin kısa bir örneğiyle hız ölçülüyor…</value>
+  </data>
+  <data name="Tr_Measured" xml:space="preserve">
+    <value>Beklenen süre (bu bilgisayarda, bu filmle ölçüldü):</value>
+  </data>
+  <data name="Tr_MeasureFailed" xml:space="preserve">
+    <value>Hız ölçülemedi.</value>
+  </data>
+  <data name="Tr_Fast" xml:space="preserve">
+    <value>Hızlı – {0} ({2} çekirdeğin tümü, ~%100)</value>
+  </data>
+  <data name="Tr_Balanced" xml:space="preserve">
+    <value>Dengeli – {0} ({2} çekirdekten {1} tanesi; bilgisayar kullanılabilir kalır)</value>
+  </data>
+  <data name="Tr_Gentle" xml:space="preserve">
+    <value>Hafif – {0} ({2} çekirdekten {1} tanesi, düşük öncelik; eski bilgisayarlar için)</value>
+  </data>
+  <data name="Tr_TimeHM" xml:space="preserve">
+    <value>~{0} sa {1} dk</value>
+  </data>
+  <data name="Tr_TimeM" xml:space="preserve">
+    <value>~{0} dk</value>
+  </data>
+  <data name="Tr_Note" xml:space="preserve">
+    <value>Çalışma sırasında ilerlemeyi ve kalan süreyi görürsünüz, istediğiniz zaman durdurabilirsiniz. Özgün film değişmez.</value>
+  </data>
+  <data name="Tr_Start" xml:space="preserve">
+    <value>Başlat</value>
+  </data>
+  <data name="Help_LoadFast" xml:space="preserve">
+    <value>İşlemcinin tamamını kullanır. En kısa süre, ama bu sırada bilgisayar yavaşlar ve ısınır. Yalnızca soğutması iyi olan bilgisayarlar için.</value>
+  </data>
+  <data name="Help_LoadBalanced" xml:space="preserve">
+    <value>İşlemcinin yaklaşık yarısını daha düşük öncelikle kullanır. Daha uzun sürer, ama çalışmaya devam edebilirsiniz. Önerilir.</value>
+  </data>
+  <data name="Help_LoadGentle" xml:space="preserve">
+    <value>İşlemcinin yaklaşık dörtte birini en düşük öncelikle kullanır. En uzun süren budur, ama bilgisayarı en az ısıtır. Eski dizüstü bilgisayarlar için.</value>
+  </data>
+  <data name="Film_WarnName" xml:space="preserve">
+    <value>Ad, içeriğe uymayan sözcükler içeriyor: {0}. Filmin içi her zaman MP4 içinde H.264 + AAC'dir – MediaInfo gibi bir araç uyumsuzluğu hemen gösterir.
+
+Bu ad yine de kalsın mı?</value>
+  </data>
+  <data name="Set_SecureDesktop" xml:space="preserve">
+    <value>Parolaları güvenli ekranda gir</value>
+  </data>
+  <data name="Help_SecureDesktop" xml:space="preserve">
+    <value>“Aç” düğmesinden sonra ekran ayrı, korumalı bir masaüstüne geçer (Windows UAC istemi gibi) ve parola orada yazılır. Sıradan tuş kaydediciler ve ekran yakalama programları normal masaüstünüzde çalışır ve onu göremez. Yönetici haklarına sahip bir virüse karşı KORUMAZ. Ekran 2 dakika sonra kendiliğinden kapanır.</value>
+  </data>
+  <data name="Open_SecureNote" xml:space="preserve">
+    <value>Parola, “Aç” düğmesine bastıktan sonra güvenli ekranda girilir.</value>
+  </data>
+  <data name="Open_HiddenSecureNote" xml:space="preserve">
+    <value>Gizli kapsayıcının parolası da güvenli ekranda sorulur.</value>
+  </data>
+  <data name="Err_SecureDesktop" xml:space="preserve">
+    <value>Güvenli ekran kullanılamıyor – parolayı buraya yazın.</value>
+  </data>
+  <data name="Sec_Info" xml:space="preserve">
+    <value>Güvenli ekran: diğer programlar burada ne yazdığınızı göremez. Enter – aç, Esc – iptal.</value>
+  </data>
+  <data name="Set_ClearClipboard" xml:space="preserve">
+    <value>Panikte ve çıkışta panoyu temizle</value>
+  </data>
+  <data name="Help_ClearClipboard" xml:space="preserve">
+    <value>Panoda, kapsayıcıdaki bir dosyadan kopyalanmış metin bulunabilir. Panikte ve programdan çıkarken temizlenir. Parola alanına yapıştırılan bir parola her zaman hemen panodan kaldırılır. Parola alanları kopyalanamaz.</value>
+  </data>
+  <data name="Set_CheckAntivirus" xml:space="preserve">
+    <value>Başlangıçta virüsten korumayı denetle</value>
+  </data>
+  <data name="Help_CheckAntivirus" xml:space="preserve">
+    <value>Windows'a hangi virüsten koruma programının kayıtlı olduğunu (Defender, Kaspersky, ESET, Avast ve diğerleri), açık ve güncel olup olmadığını sorar. Değilse – yalnızca uyarır. MaxaVault bir virüsten koruma programı değildir: bilgisayardaki bir tuş kaydedici veya virüs, program ne olursa olsun yaptıklarınızı görür.</value>
+  </data>
+  <data name="Av_Unknown" xml:space="preserve">
+    <value>Virüsten koruma: bu Windows'ta denetlenemiyor.</value>
+  </data>
+  <data name="Av_None" xml:space="preserve">
+    <value>Virüsten koruma: Windows'ta kayıtlı program yok.</value>
+  </data>
+  <data name="Av_Label" xml:space="preserve">
+    <value>Virüsten koruma:</value>
+  </data>
+  <data name="Av_Off" xml:space="preserve">
+    <value>kapalı</value>
+  </data>
+  <data name="Av_Old" xml:space="preserve">
+    <value>güncel değil</value>
+  </data>
+  <data name="Av_Ok" xml:space="preserve">
+    <value>açık ve güncel</value>
+  </data>
+  <data name="Av_Warn" xml:space="preserve">
+    <value>Açık ve güncel bir virüsten koruma programı yok. Bir tuş kaydedici veya virüs parolalarınızı ve dosyalarınızı görebilir. Kapsayıcıları kullanmadan önce virüsten korumayı açın veya güncelleyin.</value>
+  </data>
+  <data name="Sig_Valid" xml:space="preserve">
+    <value>MaxaVault'un dijital imzası: geçerli.</value>
+  </data>
+  <data name="Sig_Unsigned" xml:space="preserve">
+    <value>MaxaVault'un dijital imzası: bu sürüm imzalı değil – programda yapılan bir değişiklik saptanamaz. Yalnızca resmî siteden indirin.</value>
+  </data>
+  <data name="Sig_Invalid" xml:space="preserve">
+    <value>MaxaVault'un dijital imzası: GEÇERSİZ – program imzalandıktan sonra değiştirilmiş.</value>
+  </data>
+  <data name="Sig_Unknown" xml:space="preserve">
+    <value>MaxaVault'un dijital imzası: denetlenemiyor.</value>
+  </data>
+  <data name="Sig_InvalidWarn" xml:space="preserve">
+    <value>MaxaVault'un dijital imzası GEÇERSİZ – program dosyaları imzalandıktan sonra değiştirilmiş. Parola girmeyin. MaxaVault'u resmî siteden yeniden indirin.</value>
+  </data>
+  <data name="Wiz_KeyfileTip" xml:space="preserve">
+    <value>Önemli kapsayıcılar için: ayrı sakladığınız bir USB bellekten anahtar dosyası ekleyin – o zaman parola tek başına yetmez.</value>
+  </data>
+  <data name="Wiz_KeyfileLocal" xml:space="preserve">
+    <value>Anahtar dosyası bu bilgisayarda. Ayrı sakladığınız bir USB bellekte daha güvenlidir.</value>
+  </data>
+  <data name="Film_ModeKeep" xml:space="preserve">
+    <value>Yeniden kodlamadan – film kalitesini korur</value>
+  </data>
+  <data name="Film_ModeTranscode" xml:space="preserve">
+    <value>Yeniden kodlayarak – seçtiğim toplam boyuta</value>
+  </data>
+  <data name="Help_FilmModeKeep" xml:space="preserve">
+    <value>Video, MP4'e değiştirilmeden aktarılır (H.264, HEVC/H.265 veya AV1) – hızlı (dakikalar) ve kayıpsız. Bitmiş dosya, film artı kapsayıcı boyutundadır. HEVC; VLC'de, PotPlayer'da, televizyonlarda ve ücretsiz HEVC uzantısıyla Windows'ta oynar. MP4'ün kabul etmediği ses (DTS, TrueHD) AAC olur; 5.1, 5.1 olarak kalır.</value>
+  </data>
+  <data name="Help_FilmModeTranscode" xml:space="preserve">
+    <value>Film, bitmiş dosya tam seçtiğiniz boyutta olsun diye H.264'e yeniden kodlanır (örneğin özgün dosyanın boyutu). Her yerde oynar, ama uzun sürer (bu bilgisayarda yaklaşık bir saat) ve kalite biraz düşer.</value>
+  </data>
+  <data name="Film_ErrProbeEmpty" xml:space="preserve">
+    <value>Yerleşik ffmpeg veri döndürmedi. Virüsten koruma programı onu engelliyor olabilir – programda MaxaVault klasörüne (ffmpeg\ffmpeg.exe ve ffprobe.exe) izin verip yeniden deneyin.</value>
+  </data>
+  <data name="Set_ExitOnPanic" xml:space="preserve">
+    <value>Panikten sonra programdan çık</value>
+  </data>
+  <data name="Help_ExitOnPanic" xml:space="preserve">
+    <value>Panikten sonra MaxaVault kendini de kapatır, böylece ekranda çalıştığını gösteren hiçbir şey kalmaz. Kapalı – program, kapsayıcılar kapandıktan sonra açık kalır.</value>
+  </data>
+  <data name="Film_ErrContained" xml:space="preserve">
+    <value>Virüsten koruma programınız yerleşik ffmpeg'i yalıttı (örneğin COMODO "Auto-Containment"): çalışıyor, ama dosyaları MaxaVault'un gereksindiği yere değil, virüsten korumanın korumalı alanına (C:\VTRoot) gidiyor. MaxaVault klasörünü (C:\Program Files\MaxaVault veya taşınabilir sürümün klasörü) güvenilen programlara veya yalıtım dışlamalarına ekleyip yeniden deneyin.</value>
+  </data>
+  <data name="Pw_Lower" xml:space="preserve">
+    <value>küçük harf</value>
+  </data>
+  <data name="Pw_Upper" xml:space="preserve">
+    <value>büyük harf</value>
+  </data>
+  <data name="Pw_Digits" xml:space="preserve">
+    <value>rakam</value>
+  </data>
+  <data name="Pw_Symbols" xml:space="preserve">
+    <value>simge</value>
+  </data>
+  <data name="Pw_Other" xml:space="preserve">
+    <value>Kiril/diğer</value>
+  </data>
+  <data name="Pw_TimeInstant" xml:space="preserve">
+    <value>anında</value>
+  </data>
+  <data name="Pw_TimeSec" xml:space="preserve">
+    <value>{0} sn</value>
+  </data>
+  <data name="Pw_TimeMin" xml:space="preserve">
+    <value>{0} dk</value>
+  </data>
+  <data name="Pw_TimeHour" xml:space="preserve">
+    <value>{0} sa</value>
+  </data>
+  <data name="Pw_TimeDay" xml:space="preserve">
+    <value>{0} gün</value>
+  </data>
+  <data name="Pw_TimeYear" xml:space="preserve">
+    <value>{0} yıl</value>
+  </data>
+  <data name="Pw_TimeHuge" xml:space="preserve">
+    <value>bir milyar yıldan fazla</value>
+  </data>
+  <data name="Ff_Title" xml:space="preserve">
+    <value>Film kapsayıcısı için ffmpeg</value>
+  </data>
+  <data name="Ff_Intro" xml:space="preserve">
+    <value>Film kapsayıcısı için ffmpeg gerekir – ücretsiz bir video programı (LGPL lisansı). MaxaVault'a dâhil değildir.</value>
+  </data>
+  <data name="Ff_Note" xml:space="preserve">
+    <value>MaxaVault yalnızca tam olarak bu sürümü kabul eder: dosya sağlama toplamıyla denetlenir; farklı bir sürüm veya değiştirilmiş bir dosya reddedilir. Bilgisayarda bulunan bir ffmpeg kullanılmaz (başka bir sürüm veya değiştirilmiş olabilir).</value>
+  </data>
+  <data name="Ff_Failed" xml:space="preserve">
+    <value>Dosya hazırlanamadı.</value>
+  </data>
+  <data name="Ff_Step1" xml:space="preserve">
+    <value>1. ffmpeg'in denetlenmiş sürümünü tarayıcınızda indirin (tek dosya, yaklaşık {0}).</value>
+  </data>
+  <data name="Ff_OpenPage" xml:space="preserve">
+    <value>İndirme sayfasını aç</value>
+  </data>
+  <data name="Ff_Step2" xml:space="preserve">
+    <value>2. İndirme bitince dosyayı seçin. MaxaVault onu denetler ve programın yanına koyar.</value>
+  </data>
+  <data name="Ff_PickFile" xml:space="preserve">
+    <value>İndirilen dosyayı seç…</value>
+  </data>
+  <data name="Ff_AfterOpen" xml:space="preserve">
+    <value>İndirme tarayıcınızda başladı. Bitince “İndirilen dosyayı seç…” düğmesine basın.</value>
+  </data>
+  <data name="Ff_Checking" xml:space="preserve">
+    <value>Dosya denetleniyor…</value>
+  </data>
+  <data name="Ff_WrongFile" xml:space="preserve">
+    <value>Bu, beklenen ffmpeg dosyası değil (sağlama toplamı uyuşmuyor) – başka bir sürüm veya değiştirilmiş olabilir, bu yüzden MaxaVault onu kullanmaz. “İndirme sayfasını aç” düğmesiyle yeniden indirin.</value>
+  </data>
+  <data name="Fl_Title" xml:space="preserve">
+    <value>USB belleği şifrele</value>
+  </data>
+  <data name="Fl_Head" xml:space="preserve">
+    <value>USB belleğin tamamını şifrele</value>
+  </data>
+  <data name="Fl_Disk" xml:space="preserve">
+    <value>USB bellek:</value>
+  </data>
+  <data name="Fl_Refresh" xml:space="preserve">
+    <value>Yenile</value>
+  </data>
+  <data name="Fl_NoDisk" xml:space="preserve">
+    <value>USB bellek veya bellek kartı bulunamadı. Birini takıp “Yenile” düğmesine basın. İç diskler ve sistem diskleri asla gösterilmez.</value>
+  </data>
+  <data name="Fl_Portable" xml:space="preserve">
+    <value>Taşınabilir MaxaVault içeren küçük, şifresiz bir bölüm oluştur</value>
+  </data>
+  <data name="Help_FlPortable" xml:space="preserve">
+    <value>Evet – bellekte, bu yüklemeden kopyalanan MaxaVault'u içeren küçük bir şifresiz bölüm (yaklaşık 320 MB; aynı sürüm, internet gerekmez) ve geri kalan her şey için şifreli bir bölüm oluşur. Kullanışlıdır: bellek her bilgisayarda açılır. Ama belleğin MaxaVault ile şifrelendiğini gösterir. Hayır – belleğin tamamı şifrelenir ve MaxaVault'un görünür bir izi kalmaz (açmak için bilgisayarda MaxaVault gerekir).</value>
+  </data>
+  <data name="Fl_Quick" xml:space="preserve">
+    <value>Hızlı (eski verileri silmez)</value>
+  </data>
+  <data name="Help_FlQuick" xml:space="preserve">
+    <value>Kapalı (önerilir): belleğin tamamı önce rastgele verilerle doldurulur – eski dosyalar yok edilir ve belleğin ne kadarının kullanıldığını kimse anlayamaz. Yavaş (GB başına yaklaşık 1–2 dakika). Açık: yalnızca başı ve sonu yazılır – hızlı, ama eski içerik üzerine yazılana kadar kullanılmayan alanda okunabilir kalır.</value>
+  </data>
+  <data name="Fl_Start" xml:space="preserve">
+    <value>Belleği şifrele</value>
+  </data>
+  <data name="Fl_Confirm" xml:space="preserve">
+    <value>{0} üzerindeki HER ŞEY silinecek. Bu geri alınamaz. Devam edilsin mi?</value>
+  </data>
+  <data name="Fl_Stage_partition" xml:space="preserve">
+    <value>Bölümler oluşturuluyor…</value>
+  </data>
+  <data name="Fl_Stage_copy" xml:space="preserve">
+    <value>Taşınabilir MaxaVault kopyalanıyor…</value>
+  </data>
+  <data name="Fl_Stage_fill" xml:space="preserve">
+    <value>Şifreleniyor (rastgele verilerle dolduruluyor)…</value>
+  </data>
+  <data name="Fl_Stage_format" xml:space="preserve">
+    <value>Şifreli bölüm biçimlendiriliyor…</value>
+  </data>
+  <data name="Fl_Done" xml:space="preserve">
+    <value>Bellek şifrelendi. “Aç” → “USB bellek…” ile açın.</value>
+  </data>
+  <data name="Fl_DonePortable" xml:space="preserve">
+    <value>Bellek şifrelendi. Küçük bölümünde taşınabilir MaxaVault var; şifreli bölümü “Aç” → “USB bellek…” ile açın.</value>
+  </data>
+  <data name="Fl_Failed" xml:space="preserve">
+    <value>Bellek şifrelenemedi.</value>
+  </data>
+  <data name="Fl_Whole" xml:space="preserve">
+    <value>belleğin tamamı</value>
+  </data>
+  <data name="Fl_PartitionN" xml:space="preserve">
+    <value>bölüm {0} ({1})</value>
+  </data>
+  <data name="Fl_NoneToOpen" xml:space="preserve">
+    <value>Şifreli bölümü olan bir USB bellek bulunamadı.</value>
+  </data>
+  <data name="Fl_UpdatePortable" xml:space="preserve">
+    <value>USB bellekteki taşınabilir MaxaVault ({0}) bundan ({1}) daha eski. Bellekteki taşınabilir sürüm güncellensin mi?</value>
+  </data>
+  <data name="Fl_Updated" xml:space="preserve">
+    <value>Bellekteki taşınabilir sürüm güncellendi.</value>
+  </data>
+  <data name="Fl_UpdateFailed" xml:space="preserve">
+    <value>Taşınabilir sürüm güncellenemedi.</value>
+  </data>
+  <data name="Item_Flash" xml:space="preserve">
+    <value>USB bellek ({0})</value>
+  </data>
+  <data name="Btn_Flash" xml:space="preserve">
+    <value>USB bellek…</value>
+  </data>
+  <data name="Kind_Flash" xml:space="preserve">
+    <value>USB belleğin tamamı</value>
+  </data>
+  <data name="Help_KindFlash" xml:space="preserve">
+    <value>USB belleğin veya bellek kartının tamamını şifreler (üzerindeki her şey silinir). Taşınabilir MaxaVault içeren küçük, şifresiz bir bölüm oluşturulup oluşturulmayacağını siz seçersiniz. Her kapsayıcı gibi açılır – “Aç” → “USB bellek…” – ve VeraCrypt ile de açılır.</value>
+  </data>
+  <data name="Fl_HiddenPercent" xml:space="preserve">
+    <value>Gizli kapsayıcının boyutu (şifreli bölümün payı):</value>
+  </data>
+  <data name="Fl_Stage_recovery" xml:space="preserve">
+    <value>Kurtarma anahtarları yazılıyor…</value>
+  </data>
+  <data name="Fl_Stage_decoy" xml:space="preserve">
+    <value>Dış bölüm korumayla açılıyor…</value>
+  </data>
+  <data name="Pw_Stats2" xml:space="preserve">
+    <value>{0} karakter · {1}</value>
+  </data>
+  <data name="Pw_CrackHead" xml:space="preserve">
+    <value>Kırma süresi (ortalama, yaklaşık):</value>
+  </data>
+  <data name="Pw_CrackOneGpu" xml:space="preserve">
+    <value>1 ekran kartı – {0}</value>
+  </data>
+  <data name="Pw_CrackFarm" xml:space="preserve">
+    <value>1000 ekran kartı – {0}</value>
+  </data>
+  <data name="Pw_CrackState" xml:space="preserve">
+    <value>çok büyük kaynaklara sahip bir devlet – {0}</value>
+  </data>
+  <data name="Pw_KeyfileNote" xml:space="preserve">
+    <value>Anahtar dosyasıyla parolayı kırmak neredeyse olanaksızdır – anahtar dosyası kapsayıcıdan ayrı saklandığı sürece.</value>
+  </data>
+  <data name="Pw_Approx" xml:space="preserve">
+    <value>Tahmin yaklaşıktır. Yazdığınız hiçbir şey kaydedilmez.</value>
+  </data>
+  <data name="Zx_StraightRows" xml:space="preserve">
+    <value>Düz tuş sıraları kolay tahmin edilir.</value>
+  </data>
+  <data name="Zx_ShortKeyboard" xml:space="preserve">
+    <value>Kısa klavye desenleri kolay tahmin edilir.</value>
+  </data>
+  <data name="Zx_LongerKeyboard" xml:space="preserve">
+    <value>Daha çok dönüşü olan, daha uzun bir klavye deseni kullanın.</value>
+  </data>
+  <data name="Zx_RepeatsPattern" xml:space="preserve">
+    <value>“abcabcabc” gibi yinelemeleri tahmin etmek “abc”den yalnızca biraz daha zordur.</value>
+  </data>
+  <data name="Zx_RepeatsChar" xml:space="preserve">
+    <value>“aaa” gibi yinelemeler kolay tahmin edilir.</value>
+  </data>
+  <data name="Zx_AvoidRepeats" xml:space="preserve">
+    <value>Yinelenen sözcüklerden ve karakterlerden kaçının.</value>
+  </data>
+  <data name="Zx_Sequences" xml:space="preserve">
+    <value>abc veya 6543 gibi diziler kolay tahmin edilir.</value>
+  </data>
+  <data name="Zx_AvoidSequences" xml:space="preserve">
+    <value>Dizilerden kaçının.</value>
+  </data>
+  <data name="Zx_RecentYears" xml:space="preserve">
+    <value>Yakın yıllar kolay tahmin edilir.</value>
+  </data>
+  <data name="Zx_AvoidRecentYears" xml:space="preserve">
+    <value>Yakın yıllardan kaçının.</value>
+  </data>
+  <data name="Zx_AvoidYearsYou" xml:space="preserve">
+    <value>Sizinle bağlantılı yıllardan kaçının.</value>
+  </data>
+  <data name="Zx_AvoidDates" xml:space="preserve">
+    <value>Sizinle bağlantılı tarihlerden ve yıllardan kaçının.</value>
+  </data>
+  <data name="Zx_Dates" xml:space="preserve">
+    <value>Tarihler çoğu zaman kolay tahmin edilir.</value>
+  </data>
+  <data name="Zx_Top10" xml:space="preserve">
+    <value>Bu, en yaygın 10 paroladan biri.</value>
+  </data>
+  <data name="Zx_Top100" xml:space="preserve">
+    <value>Bu, en yaygın 100 paroladan biri.</value>
+  </data>
+  <data name="Zx_VeryCommon" xml:space="preserve">
+    <value>Bu çok yaygın bir parola.</value>
+  </data>
+  <data name="Zx_SimilarCommon" xml:space="preserve">
+    <value>Bu, sık kullanılan bir parolaya benziyor.</value>
+  </data>
+  <data name="Zx_SingleWord" xml:space="preserve">
+    <value>Tek bir sözcük kolay tahmin edilir.</value>
+  </data>
+  <data name="Zx_NamesAlone" xml:space="preserve">
+    <value>Tek başına adlar ve soyadları kolay tahmin edilir.</value>
+  </data>
+  <data name="Zx_CommonNames" xml:space="preserve">
+    <value>Yaygın adlar ve soyadları kolay tahmin edilir.</value>
+  </data>
+  <data name="Zx_FewWords" xml:space="preserve">
+    <value>Birkaç sözcük kullanın, yaygın deyişlerden kaçının.</value>
+  </data>
+  <data name="Zx_NoNeedSymbols" xml:space="preserve">
+    <value>Simge, rakam veya büyük harf gerekmez – uzunluk daha önemlidir.</value>
+  </data>
+  <data name="Zx_AddWords" xml:space="preserve">
+    <value>Bir iki sözcük daha ekleyin – az kullanılan sözcükler daha iyidir.</value>
+  </data>
+  <data name="Zx_Capitalization" xml:space="preserve">
+    <value>Büyük harflerin pek yararı olmaz.</value>
+  </data>
+  <data name="Zx_AllUpper" xml:space="preserve">
+    <value>Tümü büyük harf, neredeyse tümü küçük harf kadar kolay tahmin edilir.</value>
+  </data>
+  <data name="Zx_Reversed" xml:space="preserve">
+    <value>Ters yazılmış sözcükleri tahmin etmek çok daha zor değildir.</value>
+  </data>
+  <data name="Zx_Substitutions" xml:space="preserve">
+    <value>“a” yerine “@” gibi öngörülebilir değişikliklerin pek yararı olmaz.</value>
+  </data>
+  <data name="Set_AutoUpdate" xml:space="preserve">
+    <value>Otomatik güncelle</value>
+  </data>
+  <data name="Help_AutoUpdate" xml:space="preserve">
+    <value>MaxaVault günde bir kez, başlarken maxasoft.app üzerinde daha yeni bir sürüm olup olmadığını denetler. Yalnızca programın adı ve sürümü gönderilir – siz veya kapsayıcılarınız hakkında hiçbir şey gönderilmez. Yeni sürüm arka planda indirilir, dijital imzası denetlenir ve tüm kapsayıcılar kapalıyken MaxaVault'tan çıktığınızda yüklenir. Bir kapsayıcı açıkken veya panikten sonra asla yüklenmez. Bu bilgisayarda MaxaVault kullanıldığının ağdan görülmesini istemiyorsanız bunu kapatın.</value>
+  </data>
+  <data name="Btn_CheckUpdate" xml:space="preserve">
+    <value>Güncellemeleri denetle</value>
+  </data>
+  <data name="Upd_Checking" xml:space="preserve">
+    <value>Denetleniyor…</value>
+  </data>
+  <data name="Upd_UpToDate" xml:space="preserve">
+    <value>En son sürümü kullanıyorsunuz.</value>
+  </data>
+  <data name="Upd_Ready" xml:space="preserve">
+    <value>{0} sürümü hazır. Tüm kapsayıcılar kapalıyken MaxaVault'tan çıktığınızda yüklenecek.</value>
+  </data>
+  <data name="Upd_Available" xml:space="preserve">
+    <value>{0} sürümü GitHub'da kullanılabilir.</value>
+  </data>
+  <data name="Upd_Failed" xml:space="preserve">
+    <value>Denetleme başarısız oldu. Daha sonra yeniden deneyin.</value>
+  </data>
+</root>

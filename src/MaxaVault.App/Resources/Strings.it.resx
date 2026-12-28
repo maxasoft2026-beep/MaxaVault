@@ -204,7 +204,7 @@ Annulla – torna indietro.</value>
     <value>Lingua del programma:</value>
   </data>
   <data name="Help_Language" xml:space="preserve">
-    <value>La lingua cambia subito, senza riavvio. Lingue: inglese, bulgaro, tedesco, francese, spagnolo, italiano, portoghese, polacco.</value>
+    <value>La lingua cambia subito, senza riavvio.</value>
   </data>
   <data name="Set_CloseOnSleep" xml:space="preserve">
     <value>Chiudi i contenitori in sospensione e ibernazione</value>

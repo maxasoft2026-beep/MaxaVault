@@ -10,7 +10,8 @@ namespace MaxaVault.Tests;
 /// </summary>
 public class LanguageTests
 {
-    private static readonly string[] Codes = ["bg", "de", "fr", "es", "it", "pt", "pl"];
+    private static readonly string[] Codes = ["bg", "de", "fr", "es", "it", "pt", "pt-BR", "nl", "pl", "cs", "hu", "ro",
+        "ru", "el", "tr", "sv", "ja", "ko", "zh-CN", "id"];
 
     private static string ResDir
     {
@@ -59,4 +60,34 @@ public class LanguageTests
             Assert.Empty(dup);
         }
     }
+}
+
+public class LanguageDetectionTests
+{
+    [Theory]
+    [InlineData("bg-BG", "bg")]
+    [InlineData("pt-BR", "pt-BR")]
+    [InlineData("pt-PT", "pt")]
+    [InlineData("de-AT", "de")]
+    [InlineData("zh-CN", "zh-CN")]
+    [InlineData("zh-SG", "zh-CN")]
+    [InlineData("zh-TW", "en")]
+    [InlineData("zh-HK", "en")]
+    [InlineData("uk-UA", "en")]
+    [InlineData("ar-SA", "en")]
+    public void WindowsLanguage(string windows, string expected) =>
+        Assert.Equal(expected, MaxaVault.App.Localization.Loc.FromWindows(new System.Globalization.CultureInfo(windows)));
+
+    [Theory]
+    [InlineData("pt-br", "pt-BR")]
+    [InlineData("ZH-cn", "zh-CN")]
+    [InlineData("EN", "en")]
+    [InlineData("uk", null)]
+    [InlineData("", null)]
+    [InlineData(null, null)]
+    public void InstallerCode(string? code, string? expected) =>
+        Assert.Equal(expected, MaxaVault.App.Localization.Loc.Canonical(code));
+
+    [Fact]
+    public void Exactly21Languages() => Assert.Equal(21, MaxaVault.App.Localization.Loc.Languages.Length);
 }
