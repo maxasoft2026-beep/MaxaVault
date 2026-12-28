@@ -15,15 +15,29 @@ namespace MaxaVault.Media;
 public static class Ffmpeg
 {
     /// <summary>SHA-256 на ffmpeg.exe (попълва се от tools\pin-ffmpeg.ps1). Празно = само в Debug.</summary>
-    public const string FfmpegSha256 = "6D90CA5D926AD3C1E9C7D86B40CE780AE771342A49D36EA8D3D1087B5AC9663D";
+    public const string FfmpegSha256 = "4924D3C588793824472614CAA2F081BDF59C76BCEC7FD9F2943B5A70858F6722";
     /// <summary>SHA-256 на ffprobe.exe (попълва се от tools\pin-ffmpeg.ps1). Празно = само в Debug.</summary>
-    public const string FfprobeSha256 = "0C1A4E2439A66CD3DAF123435FF6691328CCAA0A11909B0AA7BD802CE378B1FD";
+    public const string FfprobeSha256 = "E37E57A0D53700409361302F3559EA75E410786EAAF5962020E90A04DDA739D8";
 
-    /// <summary>Постоянен адрес на закрепената сборка (издание „autobuild“, не „latest“ – той се сменя всеки ден).</summary>
+    /// <summary>
+    /// По-стари закрепени сборки, които още се приемат, ако вече са поставени (ffmpeg.exe, ffprobe.exe) –
+    /// за да не се тегли ffmpeg наново след обновяване на MaxaVault. v1.3.0–1.6.0: n9.1-6-gb2efecda3d.
+    /// </summary>
+    private static readonly (string Mpeg, string Probe)[] EarlierPins =
+    [
+        ("6D90CA5D926AD3C1E9C7D86B40CE780AE771342A49D36EA8D3D1087B5AC9663D",
+         "0C1A4E2439A66CD3DAF123435FF6691328CCAA0A11909B0AA7BD802CE378B1FD"),
+    ];
+
+    /// <summary>
+    /// Адрес на закрепената сборка. BtbN трие дневните сборки след 14 дни; САМО последната за месеца остава (две
+    /// години) – затова тук винаги е сборка от последния ден на месеца (пази го FfmpegPinTests). До v1.6.0 беше
+    /// от 28.11.2026 и връзката спря да работи. Тази (30.11.2026) се пази до края на 11.2028 – да се смени преди това.
+    /// </summary>
     public const string DownloadUrl =
-        "https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-11-28-13-45/ffmpeg-n9.1-6-gb2efecda3d-win64-lgpl-9.1.zip";
-    public const string DownloadSha256 = "6C8DA3E2EB3CD3F9260C54789A555292B69594E08C8198D0C73D8CBAC1E75EE2";
-    public const long DownloadSize = 178_485_301;
+        "https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-11-30-12-45/ffmpeg-n9.1-7-gb19b76de55-win64-lgpl-9.1.zip";
+    public const string DownloadSha256 = "B6542FBB6D391BAB3C52F77210E2403B3804B90241C3099F8497D8F4CA772536";
+    public const long DownloadSize = 178_485_182;
 
     /// <summary>Папката с ffmpeg до програмата (тестовете могат да я сменят).</summary>
     public static string Folder
@@ -44,7 +58,7 @@ public static class Ffmpeg
     public static bool IsReady()
     {
         if (_verified) return true;
-        try { Check(FfmpegPath, FfmpegSha256); Check(FfprobePath, FfprobeSha256); return true; }
+        try { CheckInstalled(); return true; }
         catch { return false; }
     }
 
@@ -123,14 +137,19 @@ public static class Ffmpeg
         try
         {
             if (_verified) return;
-            await Task.Run(() =>
-            {
-                Check(FfmpegPath, FfmpegSha256);
-                Check(FfprobePath, FfprobeSha256);
-            });
+            await Task.Run(CheckInstalled);
             _verified = true;
         }
         finally { VerifyLock.Release(); }
+    }
+
+    /// <summary>Поставеният ffmpeg е закрепената сборка или по-стара наша (двата файла – от една и съща).</summary>
+    private static void CheckInstalled()
+    {
+        foreach (var (mpeg, probe) in EarlierPins)
+            if (IsPinned(FfmpegPath, mpeg) && IsPinned(FfprobePath, probe)) return;
+        Check(FfmpegPath, FfmpegSha256);
+        Check(FfprobePath, FfprobeSha256);
     }
 
     private static void Check(string path, string expected)

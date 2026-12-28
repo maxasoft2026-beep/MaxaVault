@@ -89,6 +89,15 @@ it.LaunchApp=Avvia MaxaVault
 pt.LaunchApp=Iniciar o MaxaVault
 pl.LaunchApp=Uruchom MaxaVault
 
+en.ContainersOpen=Close the open containers in MaxaVault first, then uninstall again.
+bg.ContainersOpen=Първо затворете отворените контейнери в MaxaVault и после деинсталирайте отново.
+de.ContainersOpen=Schließen Sie zuerst die geöffneten Container in MaxaVault und deinstallieren Sie dann erneut.
+fr.ContainersOpen=Fermez d'abord les conteneurs ouverts dans MaxaVault, puis relancez la désinstallation.
+es.ContainersOpen=Cierre primero los contenedores abiertos en MaxaVault y vuelva a desinstalar.
+it.ContainersOpen=Chiudere prima i contenitori aperti in MaxaVault, poi disinstallare di nuovo.
+pt.ContainersOpen=Feche primeiro os contentores abertos no MaxaVault e volte a desinstalar.
+pl.ContainersOpen=Najpierw zamknij otwarte kontenery w MaxaVault, a następnie odinstaluj ponownie.
+
 [Tasks]
 Name: "desktopicon"; Description: "{cm:DesktopIcon}"; Flags: unchecked
 
@@ -127,5 +136,19 @@ begin
       R := -1;
     if R <> 0 then
       SuppressibleMsgBox(FmtMessage(CustomMessage('DriverFailed'), [IntToStr(R)]), mbError, MB_OK, IDOK);
+  end;
+end;
+
+// Преди проверката дали програмата работи (AppMutex): тя се затваря сама. При отворен контейнер махането спира.
+procedure CurUninstallStepChanged(CurUninstallStep: TUninstallStep);
+var
+  R: Integer;
+begin
+  if CurUninstallStep <> usAppMutexCheck then Exit;
+  if not Exec(ExpandConstant('{app}\MaxaVault.exe'), '--krai', '', SW_HIDE, ewWaitUntilTerminated, R) then Exit;
+  if R = 4 then
+  begin
+    SuppressibleMsgBox(CustomMessage('ContainersOpen'), mbError, MB_OK, IDOK);
+    Abort;
   end;
 end;

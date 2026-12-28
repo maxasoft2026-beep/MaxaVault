@@ -178,10 +178,19 @@ public class FfmpegTests(ITestOutputHelper log) : IDisposable
     {
         if (!Present) return;
         var hevc = Path.Combine(_dir, "hevc флак.mkv");
-        var r = await Ffmpeg.RunAsync(Ffmpeg.FfmpegPath,
-            ["-hide_banner", "-nostdin", "-loglevel", "error", "-i", Clip, "-t", "8", "-c:v", "libkvazaar",
-             "-c:a", "flac", "-ac", "6", hevc], null, default);
-        Assert.True(r.ExitCode == 0, r.StdErr);
+        // Пробният HEVC клип – с първия кодер, който работи тук. libkvazaar се срива в сборката от 30.11.2026
+        // (MaxaVault не го ползва – само този тест), затова има и кодерите на Windows и на видеокартата.
+        string errors = "";
+        bool made = false;
+        foreach (var enc in new[] { "libkvazaar", "hevc_mf", "hevc_nvenc", "hevc_amf", "hevc_qsv" })
+        {
+            var r = await Ffmpeg.RunAsync(Ffmpeg.FfmpegPath,
+                ["-hide_banner", "-nostdin", "-loglevel", "error", "-y", "-i", Clip, "-t", "8", "-c:v", enc,
+                 "-pix_fmt", enc == "libkvazaar" ? "yuv420p" : "nv12", "-c:a", "flac", "-ac", "6", hevc], null, default);
+            if (r.ExitCode == 0) { made = true; log.WriteLine("HEVC клип: " + enc); break; }
+            errors += $"{enc} ({r.ExitCode}): {r.StdErr}\n";
+        }
+        Assert.True(made, errors);
 
         var info = await Transcoder.ProbeAsync(hevc);
         Assert.Equal("hevc", info.VideoCodec);

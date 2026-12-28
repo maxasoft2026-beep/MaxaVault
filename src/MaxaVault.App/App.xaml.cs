@@ -32,12 +32,16 @@ public partial class App : Application
     {
         base.OnStartup(e);
 
+        // Деинсталаторът моли работещата програма да се затвори.
+        if (e.Args is ["--krai"]) { Environment.Exit(UninstallHelper.CloseRunning()); return; }
+
         // Команди от инсталатора (без прозорци): постоянна инсталация/махане на драйвера.
         if (e.Args.Length == 1 && e.Args[0] is "--install-driver" or "--uninstall-driver")
         {
             var r = e.Args[0] == "--install-driver"
                 ? Core.Driver.DriverService.Install(AppContext.BaseDirectory)
                 : Core.Driver.DriverService.Uninstall();
+            if (e.Args[0] == "--uninstall-driver") UninstallHelper.RestoreWindows();
             Shutdown(r is Core.Driver.DriverSetupResult.Ok or Core.Driver.DriverSetupResult.AlreadyPresent
                 or Core.Driver.DriverSetupResult.NotOurs ? 0 : 10 + (int)r);
             return;
@@ -115,6 +119,8 @@ public partial class App : Application
         main.Show();
         _ = StartupChecksAsync(main);
         _running = true;
+        // При махане на програмата не се слага свалено обновяване.
+        UninstallHelper.Listen(this, () => { _windowsEnding = true; main.ExitForUninstall(); });
         SessionEnding += (_, _) => _windowsEnding = true;
         if (CanInstallUpdates && Settings.AutoUpdate) _ = Task.Run(() => Updates.RunQuietAsync());
     }

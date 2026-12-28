@@ -295,6 +295,13 @@ public partial class MainWindow : Window
         RefreshList();
     }
 
+    /// <summary>Молба от деинсталатора – само когато няма отворени контейнери (проверява UninstallHelper).</summary>
+    public void ExitForUninstall()
+    {
+        _exiting = true;
+        Close();
+    }
+
     /// <summary>„Изход“ от иконата: затваря всички контейнери насила и излиза.</summary>
     private void ExitApp()
     {
